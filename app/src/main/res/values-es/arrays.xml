@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="dark_mode_entries">
+        <item>Sistemə uyğun</item>
+        <item>Açıq Rejim</item>
+        <item>Tünd Rejim</item>
+    </string-array>
+    <string-array name="dark_mode_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <string-array name="theme_color_entries">
+        <item>Cihaz Rejimi (Default)</item> <item>Açıq Rejim</item> <item>Tünd Rejim</item> <item>Mavi Tema</item>
+        <item>Yaşıl Tema</item>
+        <item>Çəhrayı/Magenta Tema</item>
+        <item>Bənövşəyi Tema</item>
+        <item>Narıncı Tema</item>
+        <item>Qırmızı Tema</item>
+    </string-array>
+
+    <string-array name="theme_color_values">
+        <item>system</item> <item>light</item> <item>dark</item> <item>blue</item>   <item>green</item>  <item>pink</item>   <item>purple</item> <item>orange</item> <item>red</item>    </string-array>
+//maraqli hisse
+    <string-array name="music_quotes_or_facts">
+        <item>La música es el alimento del alma.</item>
+        <item>Una canción vale más que mil palabras.</item>
+        <item>La vida sin música sería un error. - Nietzsche</item>
+        <item>El silencio entre las notas también es música.</item>
+        <item>¡Descubre un nuevo género hoy!</item>
+        <item>La música pop se originó en la década de 1950.</item>
+        <item>El álbum más vendido del mundo es "Thriller" de Michael Jackson.</item>
+        <item>Aygün Kazımova – la diva de Azerbaiyán.</item>
+        <item>¿Quién es Paster, quién es Qazanar?</item> <item>Respeckt Epi – la voz del rap de Bakú.</item>
+        <item>Brilliant – la elegante energía del escenario.</item>
+        <item>Miri Yusif – la voz que trajo el Reggae a Bakú.</item>
+        <item>Röya – el ritmo de la emoción.</item>
+        <item>"Baku Rap" – espíritu callejero en el micrófono.</item>
+        <item>Sevda – el símbolo del romance.</item>
+        <item>Çingiz Mustafayev – la voz que habla con una guitarra.</item>
+        <item>"Música azerbaiyana – una síntesis de mugham y modernidad."</item>
+        <item>Beyoncé – reina del escenario mundial.</item>
+        <item>Eminem – maestro del micrófono.</item>
+        <item>K-pop – la melodía transformada en danza.</item>
+        <item>Ed Sheeran – emociones escritas con una guitarra.</item>
+        <item>Billie Eilish – un eco en el silencio.</item>
+        <item>Shakira – el ritmo está en la sangre latina.</item>
+        <item>Rihanna – una ola de Barbados al mundo.</item>
+        <item>Travis Scott – un efecto de explosión en el escenario.</item>
+        <item>Adele – himno de los corazones rotos.</item>
+        <item>Música – el lenguaje común del mundo.</item>
+        <item>Nusrat Fateh Ali Khan – el alma de la música Qawwali.</item>
+        <item>Runa Laila – leyenda del mundo bengalí e hindi.</item>
+        <item>Angelique Kidjo – la voz del escenario africano.</item>
+        <item>Youssou N’Dour – una voz en Senegal, un símbolo en el mundo.</item>
+        <item>Oumou Sangaré – reina de la música maliense.</item>
+        <item>Dimash Kudaibergen – fenómeno vocal kazajo.</item>
+        <item>Munisa Rizayeva – el rostro del pop uzbeko.</item>
+        <item>Sevara Nazarkhan – electro-mugham y cuento nacional.</item>
+        <item>Alla Pugacheva – leyenda de la música de la URSS.</item>
+        <item>Miyagi &amp; Andy Panda – pioneros de la escena rap y urbana rusa.</item>
+
+
+    </string-array>
+
+</resources>

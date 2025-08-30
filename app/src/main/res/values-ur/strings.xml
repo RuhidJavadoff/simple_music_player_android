@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">سادہ میوزک پلیئر</string>
+
+    <string name="cd_donate">عطیہ کریں</string>
+    <string name="cd_settings">ترتیبات</string>
+
+    <string name="cd_music_list">موسیقی کی فہرست</string>
+    <string name="cd_podcast_thumbnail">پوڈکاسٹ کا تھمب نیل</string>
+    <string name="filter_all_sources">سب</string>
+    <string name="cd_blurred_background_art">دھندلی پس منظر کی تصویر</string>
+    <string name="cd_rewind_10_seconds">10 سیکنڈ پیچھے کریں</string>
+    <string name="cd_forward_10_seconds">10 سیکنڈ آگے کریں</string>
+    <string name="cd_expand_player">پلیئر کو پھیلائیں</string>
+    <string name="cd_collapse_player">پلیئر کو سکیڑیں</string>
+    <string name="cd_open_in_browser">براؤزر میں کھولیں</string>
+    <string name="unknown_title">کوئی عنوان نہیں</string>
+    <string name="online_player_notification_title">آن لائن پلیئر</string>
+    <string name="online_audio_notification_channel_name">آن لائن آڈیو سلسلہ</string>
+    <string name="online_audio_notification_channel_desc">پوڈکاسٹ اور ریڈیو کے لیے پس منظر میں آڈیو پلے بیک سروس</string>
+    <string name="now_playing">اب چل رہا ہے</string>
+    <string name="paused_playback">موقوف</string>
+    <string name="action_play">چلائیں</string>
+    <string name="action_pause">وقفہ</string>
+    <string name="action_stop">روکیں</string>
+    <string name="error_url_not_found">لنک کے لیے یو آر ایل نہیں ملا۔</string>
+    <string name="error_no_app_to_open_link">اس لنک کو کھولنے کے لیے کوئی مناسب ایپ نہیں ملی۔</string>
+    <string name="error_opening_link">لنک کھولتے وقت ایک خرابی پیش آئی۔</string>
+    <string name="message_no_podcasts_found">کوئی پوڈکاسٹ نہیں ملا۔</string>
+    <string name="message_unknown_error">ایک نامعلوم خرابی پیش آئی۔ براہ کرم بعد میں دوبارہ کوشش کریں۔</string>
+    <string name="share_audio_title">آڈیو شیئر کریں</string>
+    <string name="error_no_app_for_sharing">شیئرنگ کے لیے کوئی مناسب ایپ نہیں ملی۔</string>
+    <string name="message_no_podcasts_found_for_query">\'%1$s\' کے لیے کوئی نتیجہ نہیں ملا۔</string>
+    <string name="radio_station_artwork_description">ریڈیو اسٹیشن کی تصویر</string>
+    <string name="play_pause_button_description">چلائیں یا وقفہ بٹن</string>
+    <string name="message_no_radio_stations_found">کوئی ریڈیو اسٹیشن نہیں ملا</string>
+    <string name="play_this_station_description">یہ اسٹیشن چلائیں</string>
+    <string name="no_station_selected">کوئی ریڈیو نہیں</string>
+    <string name="radio_notification_channel_name">ریڈیو پلے بیک</string>
+    <string name="radio_notification_channel_desc">ریڈیو اسٹیشنز کے لیے نوٹیفکیشن چینل</string>
+    <string name="unknown_radio_station">نامعلوم ریڈیو اسٹیشن</string>
+    <string name="unknown_broadcaster">نامعلوم براڈکاسٹر</string>
+    <string name="now_playing_radio">اب چل رہا ہے (ریڈیو)</string>
+    <string name="paused_radio">ریڈیو موقوف</string>
+    <string name="radio_player_notification_title">ریڈیو پلیئر</string>
+    <string name="buffering">بفرنگ...</string>
+    <string name="radio_is_playing">ریڈیو چل رہا ہے</string>
+    <string name="radio_mini_player_default_title">ریڈیو خالی ہے</string>
+    <string name="unknown_radio_station_name">بلا عنوان</string>
+    <string name="setting_appearance_title">ظاہری شکل کی ترتیبات</string>
+    <string name="tab_themes">تھیمز</string>
+    <string name="tab_backgrounds">پس منظر</string>
+    <string name="cd_gallery_indicator">گیلری سے شامل کردہ تصویر کا اشارے</string>
+    <string name="error_copying_image">تصویر کاپی نہیں ہو سکی</string>
+    <string name="error_opening_image_picker">تصویر چننے والا نہیں کھل سکا</string>
+    <string name="add_from_gallery">گیلری سے شامل کریں</string>
+    <string name="setting_background_blur_label">پس منظر کا دھندلاپن</string>
+    <string name="setting_background_blur_description">پس منظر کی تصویر کے دھندلے پن کی سطح کو ایڈجسٹ کریں</string>
+    <string name="label_blur_value_dynamic">دھندلاپن: %d</string>
+    <string name="toast_blur_applied_restarting">دھندلاپن %d لاگو ہوا۔ دوبارہ شروع ہو رہا ہے...</string>
+    <string name="setting_show_album_art_in_list">فہرست میں البم آرٹ دکھائیں</string>
+    <string name="theme_entry_cosmic_night_dark">کائناتی رات (تاریک)</string>
+    <string name="theme_entry_morning_fog_light">صبح کی دھند (ہلکا)</string>
+    <string name="theme_entry_green_harmony_light">سبز ہم آہنگی (ہلکا)</string>
+    <string name="theme_entry_green_harmony_dark">سبز ہم آہنگی (تاریک)</string>
+    <string name="theme_entry_golden_dawn_light">سنہری صبح (ہلکا)</string>
+    <string name="theme_entry_deep_waters_dark">گہرے پانی (تاریک)</string>
+    <string name="social">ہمیں فالو کریں!</string>
+    <string name="setting_theme_title">تھیم</string>
+    <string name="setting_theme_status_default">سسٹم ڈیفالٹ</string>
+    <string name="setting_timer_title">سلیپ ٹائمر</string>
+    <string name="setting_timer_status_off">آف</string>
+    <string name="title_podcasts">پوڈکاسٹ</string>
+    <string name="title_radio">ریڈیو</string>
+    <string name="setting_language_title">زبان</string>
+    <string name="setting_playback_time_text">پلے بیک کا وقت</string>
+    <string name="setting_hidden_files_text">پوشیدہ فائلیں</string>
+    <string name="setting_recently_deleted_text">حال ہی میں حذف شدہ</string>
+    <string name="setting_playback_settings_title">پلے بیک کی ترتیبات</string>
+
+    <string name="setting_category_more">مزید</string>
+
+    <string name="setting_version_info">ورژن</string>
+
+    <string name="pref_category_appearance">ظاہری شکل</string>
+    <string name="pref_dark_mode_title">ڈارک موڈ</string>
+    <string name="pref_dark_mode_summary">خودکار / ہمیشہ روشن / ہمیشہ تاریک</string>
+    <string name="pref_category_links">اضافی معلومات</string>
+    <string name="pref_other_apps_summary">ہماری دیگر ایپس دریافت کریں</string>
+    <string name="pref_privacy_summary">ہماری پرائیویسی پالیسی پڑھیں</string>
+    <string name="pref_about_summary">ایپ ورژن اور معلومات</string>
+    <string name="pref_follow_summary">ٹیلیگرام پر ہمیں فالو کریں</string>
+    <string name="pref_version_title">ورژن</string>
+
+    <string name="menu_donate">عطیہ کریں</string>
+    <string name="menu_settings">ترتیبات</string>
+    <string name="menu_other_apps">دیگر ایپس</string>
+    <string name="menu_privacy">پرائیویسی پالیسی</string>
+    <string name="menu_about">ایپ کے بارے میں</string>
+    <string name="menu_follow">ٹیلیگرام پر ہمیں فالو کریں</string>
+    <string name="title_activity_settings">ترتیبات</string>
+
+    <string name="cd_logo">ایپ کا لوگو</string>
+    <string name="cd_album_art">البم آرٹ</string>
+    <string name="cd_more_options">مزید اختیارات</string>
+    <string name="cd_previous">پچھلا گانا</string>
+    <string name="cd_play_pause">چلائیں / روکیں</string>
+    <string name="cd_next">اگلا گانا</string>
+    <string name="loading">لوڈ ہو رہا ہے…</string>
+    <string name="error_loading">موسیقی لوڈ نہیں ہو سکی۔</string>
+    <string name="no_music_found">کوئی موسیقی نہیں ملی۔</string>
+    <string name="permission_rationale">موسیقی دکھانے کے لیے اسٹوریج تک رسائی کی اجازت درکار ہے۔</string>
+    <string name="permission_denied_message">موسیقی فائلوں تک رسائی کی اجازت ضروری ہے۔</string>
+    <string name="channel_name">موسیقی پلے بیک</string>
+    <string name="channel_description">پس منظر میں موسیقی پلے بیک کے لیے اطلاعات</string>
+    <string name="unknown_song">نامعلوم گانا</string>
+    <string name="unknown_artist">نامعلوم فنکار</string>
+
+    <string name="setting_theme_dialog_title">تھیم منتخب کریں</string>
+    <string name="confirm">تصدیق کریں</string>
+
+    <string name="theme_entry_system">ڈیوائس موڈ (پہلے سے طے شدہ)</string>
+    <string name="theme_entry_light">لائٹ موڈ</string>
+    <string name="theme_entry_dark">ڈارک موڈ</string>
+    <string name="theme_entry_blue">نیلا تھیم</string>
+    <string name="theme_entry_green">سبز تھیم</string>
+    <string name="theme_entry_pink">گلابی تھیم</string>
+    <string name="theme_entry_purple">جامنی تھیم</string>
+    <string name="theme_entry_orange">نارنجی تھیم</string>
+    <string name="theme_entry_red">سرخ تھیم</string>
+
+    <string name="notification_title">موسیقی چل رہی ہے</string>
+    <string name="notification_text">سروس فعال ہے</string>
+
+    <string name="theme_status_system">سسٹم ڈیفالٹ</string>
+    <string name="theme_status_light">ہلکا</string>
+    <string name="theme_status_dark">تاریک</string>
+    <string name="theme_status_blue">نیلا</string>
+    <string name="theme_status_green">سبز</string>
+    <string name="theme_status_pink">گلابی</string>
+    <string name="theme_status_purple">جامنی</string>
+    <string name="theme_status_orange">نارنجی</string>
+    <string name="theme_status_red">سرخ</string>
+
+    <string name="setting_share_app_title">ایپ شیئر کریں</string>
+    <string name="setting_feedback_title">رائے بھیجیں</string>
+    <string name="share_chooser_title">اس کے ذریعے شیئر کریں</string>
+    <string name="feedback_chooser_title">ای میل بھیجیں</string>
+    <string name="share_failed">شیئر نہیں کیا جا سکا۔</string>
+    <string name="feedback_failed_no_app">رائے بھیجنے کے لیے کوئی ای میل ایپ نہیں ملی۔</string>
+    <string name="feedback_failed_generic">ای میل بھیجتے وقت خرابی ہوئی۔</string>
+    <string name="url_open_failed_no_app">اس لنک کو کھولنے کے لیے کوئی ایپ نہیں ملی۔</string>
+    <string name="url_open_failed_generic">لنک کھولتے وقت خرابی ہوئی۔</string>
+
+    <string name="setting_version_info_dynamic">ورژن %s</string>
+    <string name="setting_version_info_static">ورژن</string>
+
+    <string name="playback_error_message">موسیقی چلاتے وقت ایک خرابی پیش آئی</string>
+
+    <string name="setting_timer_dialog_title">سلیپ ٹائمر</string>
+    <string name="timer_hour_label">گھنٹہ</string>
+    <string name="timer_minute_label">منٹ</string>
+    <string name="timer_set_button">وقت مقرر کریں</string>
+    <string name="timer_reset_button">ری سیٹ کریں</string>
+    <string name="cancel">منسوخ کریں</string>
+
+    <string name="setting_playback_options_title">پلے بیک کے اختیارات</string>
+    <string name="playback_option_play_with_others">دیگر ایپس کے ساتھ چلائیں</string>
+    <string name="playback_option_gapless">بغیر وقفے کے پلے بیک</string>
+    <string name="playback_option_crossfade">کراس فیڈ</string>
+    <string name="crossfade_value_seconds">%d سیکنڈ</string>
+
+    <string name="search">تلاش کریں</string>
+    <string name="search_hint">گانے کا عنوان، فنکار، یا البم...</string>
+    <string name="sort">ترتیب دیں</string>
+
+    <string name="sort_title">موسیقی ترتیب دیں</string>
+    <string name="sort_by_newest">تازہ ترین پہلے</string>
+    <string name="sort_by_most_played">سب سے زیادہ چلائے گئے</string>
+    <string name="sort_by_a_to_z">A سے Z</string>
+    <string name="sort_by_duration">مدت کے لحاظ سے</string>
+
+    <string name="title_home">ہوم</string>
+    <string name="title_albums">البمز</string>
+    <string name="title_online">آن لائن</string>
+
+    <string name="favorites_description">آپ کے پسندیدہ گانے</string>
+    <string name="favorites_album_title">پسندیدہ</string>
+    <string name="favorites_album_description">آپ کے پسندیدہ گانے</string>
+
+    <string name="cd_album_songs_list">البم میں گانوں کی فہرست</string>
+
+    <string name="action_delete_song">گانا حذف کریں</string>
+    <string name="action_share_song">گانا شیئر کریں</string>
+    <string name="action_set_as_ringtone">رنگ ٹون کے طور پر سیٹ کریں</string>
+    <string name="action_add_to_favorites">پسندیدہ میں شامل کریں</string>
+    <string name="action_remove_from_favorites">پسندیدہ سے ہٹائیں</string>
+    <string name="cd_song_options_delete">حذف کریں</string>
+    <string name="cd_song_options_share">شیئر کریں</string>
+    <string name="cd_song_options_ringtone">رنگ ٹون</string>
+    <string name="cd_song_options_favorite">پسندیدہ میں شامل/ہٹائیں</string>
+
+    <string name="share_song_via">اس کے ذریعے گانا شیئر کریں...</string>
+    <string name="no_app_to_share">شیئر کرنے کے لیے کوئی مناسب ایپ نہیں ملی۔</string>
+    <string name="error_sharing_song">گانا شیئر کرتے وقت خرابی ہوئی۔</string>
+
+    <string name="request_write_settings_permission">رنگ ٹون سیٹ کرنے کے لیے سسٹم سیٹنگز میں ترمیم کی اجازت دیں۔</string>
+    <string name="write_settings_permission_denied">رنگ ٹون سیٹ کرنے کی اجازت مسترد کر دی گئی۔</string>
+    <string name="ringtone_file_not_found">گانے کی فائل نہیں ملی۔</string>
+    <string name="set_as_ringtone_success">\'%1$s\' رنگ ٹون کے طور پر سیٹ ہو گیا۔</string>
+    <string name="set_as_ringtone_failed">رنگ ٹون سیٹ کرتے وقت خرابی ہوئی۔</string>
+
+    <string name="delete_song_confirmation_title">گانا حذف کریں</string>
+    <string name="delete_song_confirmation_message">کیا آپ واقعی ڈیوائس سے \'%1$s\' کو حذف کرنا چاہتے ہیں؟</string>
+    <string name="delete_song_success">\'%1$s\' کامیابی سے حذف ہو گیا۔</string>
+    <string name="delete_song_failed">\'%1$s\' کو حذف کرتے وقت خرابی ہوئی۔</string>
+    <string name="action_delete">حذف کریں</string>
+    <string name="action_cancel">منسوخ کریں</string>
+
+    <string name="album_info_songs">%d گانے</string>
+
+    <string name="action_close_selection_mode">انتخاب کا موڈ بند کریں</string>
+    <string name="action_select_all">سبھی منتخب کریں</string>
+    <string name="action_add_to_favorites_multiple">پسندیدہ میں شامل کریں</string>
+    <string name="action_share_multiple">شیئر کریں</string>
+    <string name="action_delete_multiple">حذف کریں</string>
+    <string name="selection_mode_title_selected">%d منتخب</string>
+
+    <string name="share_songs_via">اس کے ذریعے گانے شیئر کریں...</string>
+    <string name="delete_multiple_confirmation_title">گانے حذف کریں</string>
+    <string name="delete_multiple_confirmation_message">کیا آپ واقعی %d گانے حذف کرنا چاہتے ہیں؟</string>
+
+    <string name="action_select_items">آئٹمز منتخب کریں</string>
+
+    <string name="action_back">پیچھے</string>
+    <string name="cd_album_art_full">فل سکرین البم آرٹ</string>
+    <string name="action_playback_speed">پلے بیک کی رفتار</string>
+    <string name="action_sleep_timer">سلیپ ٹائمر</string>
+    <string name="service_not_connected">سروس سے منسلک نہیں ہے۔</string>
+
+    <string name="action_repeat_one">دہرائیں (موجودہ گانا)</string>
+    <string name="action_repeat_all">دہرائیں (پوری فہرست)</string>
+    <string name="action_repeat_off">دہرائیں (آف)</string>
+    <string name="action_shuffle_on">شفل (آن)</string>
+    <string name="action_shuffle_off">شفل (آف)</string>
+    <string name="deletion_confirmed_updating">حذف کی تصدیق ہو گئی، فہرست اپ ڈیٹ ہو رہی ہے...</string>
+    <string name="deletion_cancelled_or_error">گانا حذف نہیں ہوا (صارف نے منسوخ کیا/خرابی)۔</string>
+    <string name="error_loading_queue_items">قطار میں گانے لوڈ نہیں ہو سکے۔</string>
+    <string name="error_creating_media_items">میڈیا آئٹمز بناتے وقت خرابی ہوئی۔</string>
+    <string name="error_restoring_queue_playback">پلے بیک قطار کو بحال کرتے وقت خرابی ہوئی۔</string>
+    <string name="error_setting_playback_speed">پلے بیک کی رفتار تبدیل نہیں کی جا سکی۔</string>
+    <string name="not_connected_error">سروس سے منسلک نہیں ہے۔ براہ کرم دوبارہ کوشش کریں۔</string>
+    <string name="error_setting_sleep_timer">سلیپ ٹائمر سیٹ نہیں کیا جا سکا۔</string>
+    <string name="sleep_timer_set_for_minutes">سلیپ ٹائمر %1$d منٹ کے لیے سیٹ ہے۔</string>
+
+    <string name="connection_error_message">پلے بیک سروس سے منسلک نہیں کیا جا سکا۔</string>
+
+    <string name="notification_channel_name">موسیقی پلے بیک</string>
+    <string name="notification_channel_description">موسیقی پلے بیک کنٹرولز اور معلومات کے لیے چینل</string>
+
+    <string name="music_widget_description">اپنی ہوم اسکرین سے موسیقی کنٹرول کریں</string>
+    <string name="widget_default_title">ٹریک کا عنوان</string>
+    <string name="widget_default_artist">فنکار کا نام</string>
+
+    <string name="search_language_hint">زبان تلاش کریں...</string>
+    <string name="select_language_title">زبان منتخب کریں</string>
+    <string name="cd_language_flag">زبان کا جھنڈا</string>
+    <string name="cd_language_selected">منتخب کردہ زبان</string>
+    <string name="system_language">سسٹم کی زبان</string>
+    <string name="selected_language_prefix">منتخب: %1$s</string>
+    <string name="share_app_subject">%1$s ایپ شیئر کریں</string>
+    <string name="feedback_subject">%1$s - رائے</string>
+    <string name="sleep_timer_set_for_minutes_toast">%1$d منٹ میں رک جائے گا</string>
+    <string name="sleep_timer_reset_toast">ٹائمر دوبارہ ترتیب دیا گیا</string>
+
+</resources>

@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kicheza Muziki Rahisi</string>
+
+    <string name="cd_donate">Toa Mchango</string>
+    <string name="cd_settings">Mipangilio</string>
+    <string name="cd_podcast_thumbnail">Kijipicha cha podcast</string>
+    <string name="filter_all_sources">Zote</string>
+    <string name="cd_blurred_background_art">Sanaa ya mandharinyuma iliyotiwa ukungu</string>
+    <string name="cd_rewind_10_seconds">Rudisha nyuma sekunde 10</string>
+    <string name="cd_forward_10_seconds">Sogeza mbele sekunde 10</string>
+    <string name="cd_expand_player">Panua kichezaji</string>
+    <string name="cd_collapse_player">Kunja kichezaji</string>
+    <string name="cd_open_in_browser">Fungua kwenye kivinjari</string>
+    <string name="unknown_title">Hakuna kichwa</string>
+    <string name="online_player_notification_title">Kichezaji cha Mtandaoni</string>
+    <string name="online_audio_notification_channel_name">Mkondo wa Sauti Mtandaoni</string>
+    <string name="online_audio_notification_channel_desc">Huduma ya uchezaji sauti chinichini kwa podcast na redio</string>
+    <string name="now_playing">Inacheza sasa</string>
+    <string name="paused_playback">Imesitishwa</string>
+    <string name="action_play">Cheza</string>
+    <string name="action_pause">Sitisha</string>
+    <string name="action_stop">Komesha</string>
+    <string name="error_url_not_found">URL ya kiungo haikupatikana.</string>
+    <string name="error_no_app_to_open_link">Hakuna programu inayofaa iliyopatikana kufungua kiungo hiki.</string>
+    <string name="error_opening_link">Hitilafu ilitokea wakati wa kufungua kiungo.</string>
+    <string name="message_no_podcasts_found">Hakuna podcast zilizopatikana.</string>
+    <string name="message_unknown_error">Hitilafu isiyojulikana imetokea. Tafadhali jaribu tena baadaye.</string>
+    <string name="share_audio_title">Shiriki Sauti</string>
+    <string name="error_no_app_for_sharing">Hakuna programu inayofaa iliyopatikana kwa kushiriki.</string>
+    <string name="message_no_podcasts_found_for_query">Hakuna matokeo yaliyopatikana kwa \'%1$s\'.</string>
+    <string name="radio_station_artwork_description">Sanaa ya kituo cha redio</string>
+    <string name="play_pause_button_description">Kitufe cha Cheza au Sitisha</string>
+    <string name="message_no_radio_stations_found">Hakuna vituo vya redio vilivyopatikana</string>
+    <string name="play_this_station_description">Cheza kituo hiki</string>
+    <string name="no_station_selected">Hakuna redio</string>
+    <string name="radio_notification_channel_name">Uchezaji wa Redio</string>
+    <string name="radio_notification_channel_desc">Kituo cha arifa kwa vituo vya redio</string>
+    <string name="unknown_radio_station">Kituo cha Redio Kisichojulikana</string>
+    <string name="unknown_broadcaster">Mtangazaji Asiyejulikana</string>
+    <string name="now_playing_radio">Inacheza Sasa (Redio)</string>
+    <string name="paused_radio">Redio Imesitishwa</string>
+    <string name="radio_player_notification_title">Kichezaji cha Redio</string>
+    <string name="buffering">inapakia...</string>
+    <string name="radio_is_playing">Redio inacheza</string>
+    <string name="radio_mini_player_default_title">Redio haina kitu</string>
+    <string name="unknown_radio_station_name">Haina jina</string>
+    <string name="setting_appearance_title">Mipangilio ya Mwonekano</string>
+    <string name="tab_themes">Mandhari</string>
+    <string name="tab_backgrounds">Mandharinyuma</string>
+    <string name="cd_gallery_indicator">Kiashiria cha picha iliyoongezwa kutoka kwenye ghala</string>
+    <string name="error_copying_image">Haikuweza kunakili picha</string>
+    <string name="error_opening_image_picker">Haikuweza kufungua kichagua picha</string>
+    <string name="add_from_gallery">Ongeza kutoka kwenye Ghala</string>
+    <string name="setting_background_blur_label">Ukungu wa Mandharinyuma</string>
+    <string name="setting_background_blur_description">Rekebisha kiwango cha ukungu cha picha ya mandharinyuma</string>
+    <string name="label_blur_value_dynamic">Ukungu: %d</string>
+    <string name="toast_blur_applied_restarting">Ukungu %d umetumika. Inaanza upya...</string>
+    <string name="setting_show_album_art_in_list">Onyesha sanaa ya albamu kwenye orodha</string>
+    <string name="theme_entry_cosmic_night_dark">Usiku wa Kiulimwengu (Giza)</string>
+    <string name="theme_entry_morning_fog_light">Ukungu wa Asubuhi (Nuru)</string>
+    <string name="theme_entry_green_harmony_light">Uwiano wa Kijani (Nuru)</string>
+    <string name="theme_entry_green_harmony_dark">Uwiano wa Kijani (Giza)</string>
+    <string name="theme_entry_golden_dawn_light">Alfajiri ya Dhahabu (Nuru)</string>
+    <string name="theme_entry_deep_waters_dark">Maji ya Kina (Giza)</string>
+    <string name="social">Tufuate!</string>
+    <string name="cd_music_list">Orodha ya Muziki</string>
+    <string name="title_podcasts">Podikasti</string>
+    <string name="title_radio">Redio</string>
+
+    <string name="setting_theme_title">Mandhari</string>
+    <string name="setting_theme_status_default">Chaguo la Mfumo</string>
+    <string name="setting_timer_title">Kipima Muda cha Kulala</string>
+    <string name="setting_timer_status_off">Imezimwa</string>
+
+    <string name="setting_language_title">Lugha</string>
+    <string name="setting_playback_time_text">Muda wa Uchezaji</string>
+    <string name="setting_hidden_files_text">Faili Zilizofichwa</string>
+    <string name="setting_recently_deleted_text">Zilizofutwa Hivi Karibuni</string>
+    <string name="setting_playback_settings_title">Mipangilio ya Uchezaji</string>
+
+    <string name="setting_category_more">Zaidi</string>
+
+    <string name="setting_version_info">Toleo</string>
+
+    <string name="pref_category_appearance">Muonekano</string>
+    <string name="pref_dark_mode_title">Hali ya Giza</string>
+    <string name="pref_dark_mode_summary">Otomatiki / Mwangaza Daima / Giza Daima</string>
+    <string name="pref_category_links">Taarifa Zaidi</string>
+    <string name="pref_other_apps_summary">Gundua programu zetu zingine</string>
+    <string name="pref_privacy_summary">Soma sera yetu ya faragha</string>
+    <string name="pref_about_summary">Toleo la programu na taarifa</string>
+    <string name="pref_follow_summary">Tufuate kwenye Telegram</string>
+    <string name="pref_version_title">Toleo</string>
+
+    <string name="menu_donate">Toa Mchango</string>
+    <string name="menu_settings">Mipangilio</string>
+    <string name="menu_other_apps">Programu Nyingine</string>
+    <string name="menu_privacy">Sera ya Faragha</string>
+    <string name="menu_about">Kuhusu Programu</string>
+    <string name="menu_follow">Tufuate kwenye Telegram</string>
+    <string name="title_activity_settings">Mipangilio</string>
+
+    <string name="cd_logo">Nembo ya Programu</string>
+    <string name="cd_album_art">Sanaa ya Albamu</string>
+    <string name="cd_more_options">Chaguo Zaidi</string>
+    <string name="cd_previous">Wimbo Uliopita</string>
+    <string name="cd_play_pause">Cheza / Sitisha</string>
+    <string name="cd_next">Wimbo Ufuatao</string>
+    <string name="loading">Inapakia...</string>
+    <string name="error_loading">Imeshindwa kupakia muziki.</string>
+    <string name="no_music_found">Hakuna muziki uliopatikana.</string>
+    <string name="permission_rationale">Ruhusa ya kufikia hifadhi inahitajika kuonyesha muziki.</string>
+    <string name="permission_denied_message">Ruhusa ya kufikia faili za muziki ni muhimu.</string>
+    <string name="channel_name">Uchezaji wa Muziki</string>
+    <string name="channel_description">Arifa za uchezaji wa muziki chinichini</string>
+    <string name="unknown_song">Wimbo Usiojulikana</string>
+    <string name="unknown_artist">Msanii Asiyejulikana</string>
+
+    <string name="setting_theme_dialog_title">Chagua Mandhari</string>
+    <string name="confirm">Thibitisha</string>
+
+    <string name="theme_entry_system">Hali ya Kifaa (Chaguo-msingi)</string>
+    <string name="theme_entry_light">Hali ya Mwangaza</string>
+    <string name="theme_entry_dark">Hali ya Giza</string>
+    <string name="theme_entry_blue">Mandhari ya Bluu</string>
+    <string name="theme_entry_green">Mandhari ya Kijani</string>
+    <string name="theme_entry_pink">Mandhari ya Pinki</string>
+    <string name="theme_entry_purple">Mandhari ya Zambarau</string>
+    <string name="theme_entry_orange">Mandhari ya Chungwa</string>
+    <string name="theme_entry_red">Mandhari Nyekundu</string>
+
+    <string name="notification_title">Muziki unacheza</string>
+    <string name="notification_text">Huduma inafanya kazi</string>
+
+    <string name="theme_status_system">Chaguo la Mfumo</string>
+    <string name="theme_status_light">Mwangaza</string>
+    <string name="theme_status_dark">Giza</string>
+    <string name="theme_status_blue">Bluu</string>
+    <string name="theme_status_green">Kijani</string>
+    <string name="theme_status_pink">Pinki</string>
+    <string name="theme_status_purple">Zambarau</string>
+    <string name="theme_status_orange">Chungwa</string>
+    <string name="theme_status_red">Nyekundu</string>
+
+    <string name="setting_share_app_title">Sambaza Programu</string>
+    <string name="setting_feedback_title">Tuma Maoni</string>
+    <string name="share_chooser_title">Sambaza kupitia</string>
+    <string name="feedback_chooser_title">Tuma barua pepe</string>
+    <string name="share_failed">Imeshindwa kusambaza.</string>
+    <string name="feedback_failed_no_app">Hakuna programu ya barua pepe iliyopatikana kutuma maoni.</string>
+    <string name="feedback_failed_generic">Hitilafu wakati wa kutuma barua pepe.</string>
+    <string name="url_open_failed_no_app">Hakuna programu iliyopatikana kufungua kiungo hiki.</string>
+    <string name="url_open_failed_generic">Hitilafu wakati wa kufungua kiungo.</string>
+
+    <string name="setting_version_info_dynamic">Toleo %s</string>
+    <string name="setting_version_info_static">Toleo</string>
+
+    <string name="playback_error_message">Hitilafu wakati wa kucheza muziki</string>
+
+    <string name="setting_timer_dialog_title">Kipima Muda cha Kulala</string>
+    <string name="timer_hour_label">saa</string>
+    <string name="timer_minute_label">dak</string>
+    <string name="timer_set_button">Weka Muda</string>
+    <string name="timer_reset_button">Weka Upya</string>
+    <string name="cancel">Ghairi</string>
+
+    <string name="setting_playback_options_title">Chaguo za Uchezaji</string>
+    <string name="playback_option_play_with_others">Cheza na programu zingine</string>
+    <string name="playback_option_gapless">Uchezaji bila mapumziko</string>
+    <string name="playback_option_crossfade">Kuvukisha Nyimbo</string>
+    <string name="crossfade_value_seconds">%d sek</string>
+
+    <string name="search">Tafuta</string>
+    <string name="search_hint">Kichwa cha wimbo, msanii, au albamu...</string>
+    <string name="sort">Panga</string>
+
+    <string name="sort_title">Panga Muziki</string>
+    <string name="sort_by_newest">Mpya Kwanza</string>
+    <string name="sort_by_most_played">Zilizochezwa Zaidi</string>
+    <string name="sort_by_a_to_z">A hadi Z</string>
+    <string name="sort_by_duration">Kwa Muda wa Wimbo</string>
+
+    <string name="title_home">Nyumbani</string>
+    <string name="title_albums">Albamu</string>
+    <string name="title_online">Mtandaoni</string>
+
+    <string name="favorites_description">Nyimbo unazopenda</string>
+    <string name="favorites_album_title">Zilizopendwa</string>
+    <string name="favorites_album_description">Nyimbo unazopenda</string>
+
+    <string name="cd_album_songs_list">Orodha ya nyimbo kwenye albamu</string>
+
+    <string name="action_delete_song">Futa wimbo</string>
+    <string name="action_share_song">Sambaza wimbo</string>
+    <string name="action_set_as_ringtone">Weka kama mlio wa simu</string>
+    <string name="action_add_to_favorites">Ongeza kwenye vipendwa</string>
+    <string name="action_remove_from_favorites">Ondoa kwenye vipendwa</string>
+    <string name="cd_song_options_delete">Futa</string>
+    <string name="cd_song_options_share">Sambaza</string>
+    <string name="cd_song_options_ringtone">Mlio wa Simu</string>
+    <string name="cd_song_options_favorite">Ongeza/Ondoa kwenye vipendwa</string>
+
+    <string name="share_song_via">Sambaza wimbo kupitia...</string>
+    <string name="no_app_to_share">Hakuna programu inayofaa iliyopatikana ya kusambaza.</string>
+    <string name="error_sharing_song">Hitilafu wakati wa kusambaza wimbo.</string>
+
+    <string name="request_write_settings_permission">Ruhusu kubadilisha mipangilio ya mfumo ili kuweka mlio wa simu.</string>
+    <string name="write_settings_permission_denied">Ruhusa ya kuweka mlio wa simu imekataliwa.</string>
+    <string name="ringtone_file_not_found">Faili ya wimbo haikupatikana.</string>
+    <string name="set_as_ringtone_success">\'%1$s\' imewekwa kama mlio wa simu.</string>
+    <string name="set_as_ringtone_failed">Hitilafu wakati wa kuweka mlio wa simu.</string>
+
+    <string name="delete_song_confirmation_title">Futa Wimbo</string>
+    <string name="delete_song_confirmation_message">Una uhakika unataka kufuta \'%1$s\' kutoka kwenye kifaa?</string>
+    <string name="delete_song_success">\'%1$s\' imefutwa kikamilifu.</string>
+    <string name="delete_song_failed">Hitilafu wakati wa kufuta \'%1$s\'.</string>
+    <string name="action_delete">Futa</string>
+    <string name="action_cancel">Ghairi</string>
+
+    <string name="album_info_songs">%d nyimbo</string>
+
+    <string name="action_close_selection_mode">Funga hali ya kuchagua</string>
+    <string name="action_select_all">Chagua zote</string>
+    <string name="action_add_to_favorites_multiple">Ongeza kwenye vipendwa</string>
+    <string name="action_share_multiple">Sambaza</string>
+    <string name="action_delete_multiple">Futa</string>
+    <string name="selection_mode_title_selected">%d zimechaguliwa</string>
+
+    <string name="share_songs_via">Sambaza nyimbo kupitia...</string>
+    <string name="delete_multiple_confirmation_title">Futa Nyimbo</string>
+    <string name="delete_multiple_confirmation_message">Una uhakika unataka kufuta nyimbo %d?</string>
+
+    <string name="action_select_items">Chagua vipengee</string>
+
+    <string name="action_back">Rudi Nyuma</string>
+    <string name="cd_album_art_full">Sanaa kamili ya albamu</string>
+    <string name="action_playback_speed">Kasi ya Uchezaji</string>
+    <string name="action_sleep_timer">Kipima Muda cha Kulala</string>
+    <string name="service_not_connected">Haijaunganishwa na huduma.</string>
+
+    <string name="action_repeat_one">Rudia (wimbo wa sasa)</string>
+    <string name="action_repeat_all">Rudia (orodha yote)</string>
+    <string name="action_repeat_off">Rudia (imezimwa)</string>
+    <string name="action_shuffle_on">Changanya (Imewashwa)</string>
+    <string name="action_shuffle_off">Changanya (Imezimwa)</string>
+    <string name="deletion_confirmed_updating">Ufutaji umethibitishwa, orodha inasasishwa...</string>
+    <string name="deletion_cancelled_or_error">Wimbo haujafutwa (mtumiaji ameghairi/hitilafu).</string>
+    <string name="error_loading_queue_items">Imeshindwa kupakia nyimbo kwenye foleni.</string>
+    <string name="error_creating_media_items">Hitilafu wakati wa kuunda vipengee vya muziki.</string>
+    <string name="error_restoring_queue_playback">Hitilafu wakati wa kurejesha foleni ya uchezaji.</string>
+    <string name="error_setting_playback_speed">Imeshindwa kubadilisha kasi ya uchezaji.</string>
+    <string name="not_connected_error">Haijaunganishwa na huduma. Tafadhali jaribu tena.</string>
+    <string name="error_setting_sleep_timer">Imeshindwa kuweka kipima muda cha kulala.</string>
+    <string name="sleep_timer_set_for_minutes">Kipima muda cha kulala kimewekwa kwa dakika %1$d.</string>
+
+    <string name="connection_error_message">Imeshindwa kuunganisha na huduma ya uchezaji.</string>
+
+    <string name="notification_channel_name">Uchezaji wa Muziki</string>
+    <string name="notification_channel_description">Chaneli ya arifa na vidhibiti vya uchezaji wa muziki</string>
+
+    <string name="music_widget_description">Dhibiti muziki kutoka skrini yako ya nyumbani</string>
+    <string name="widget_default_title">Kichwa cha Wimbo</string>
+    <string name="widget_default_artist">Jina la Msanii</string>
+
+    <string name="search_language_hint">Tsvaga mutauro...</string>
+    <string name="select_language_title">Sarudza Mutauro</string>
+    <string name="cd_language_flag">Mureza wemutauro</string>
+    <string name="cd_language_selected">Mutauro wakasarudzwa</string>
+    <string name="system_language">Mutauro weSystem</string>
+    <string name="selected_language_prefix">Zvakarongwa: %1$s</string>
+    <string name="share_app_subject">Goverana %1$s App</string>
+    <string name="feedback_subject">%1$s - Pfungwa</string>
+    <string name="sleep_timer_set_for_minutes_toast">Ichamira mumaminitsi %1$d</string>
+    <string name="sleep_timer_reset_toast">Nguva yaiswazve patsva</string>
+
+</resources>

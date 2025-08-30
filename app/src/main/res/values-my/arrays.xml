@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="dark_mode_entries">
+        <item>Sistemə uyğun</item>
+        <item>Açıq Rejim</item>
+        <item>Tünd Rejim</item>
+    </string-array>
+    <string-array name="dark_mode_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <string-array name="theme_color_entries">
+        <item>Cihaz Rejimi (Default)</item> <item>Açıq Rejim</item> <item>Tünd Rejim</item> <item>Mavi Tema</item>
+        <item>Yaşıl Tema</item>
+        <item>Çəhrayı/Magenta Tema</item>
+        <item>Bənövşəyi Tema</item>
+        <item>Narıncı Tema</item>
+        <item>Qırmızı Tema</item>
+    </string-array>
+
+    <string-array name="theme_color_values">
+        <item>system</item> <item>light</item> <item>dark</item> <item>blue</item>   <item>green</item>  <item>pink</item>   <item>purple</item> <item>orange</item> <item>red</item>    </string-array>
+//maraqli hisse
+    <string-array name="music_quotes_or_facts">
+        <item>ဂီတသည် စိတ်ဝိညာဉ်၏ အစာဖြစ်သည်။</item>
+        <item>သီချင်းတစ်ပုဒ်သည် စကားလုံးတစ်ထောင် တန်ဖိုးရှိသည်။</item>
+        <item>ဂီတမရှိသောဘဝသည် အမှားတစ်ခုဖြစ်ပေလိမ့်မည်။ - နီရှေး</item>
+        <item>နုတ်စ်များကြားမှ တိတ်ဆိတ်ခြင်းသည်လည်း ဂီတပင်ဖြစ်သည်။</item>
+        <item>ယနေ့ ဂီတအမျိုးအစားသစ်တစ်ခု ရှာဖွေလိုက်ပါ။</item>
+        <item>ပေါ့ပ်ဂီတသည် ၁၉၅၀ ပြည့်နှစ်များတွင် စတင်ခဲ့သည်။</item>
+        <item>ကမ္ဘာပေါ်တွင် အရောင်းရဆုံးအယ်လ်ဘမ်မှာ မိုက်ကယ်ဂျက်ဆင်၏ "Thriller" ဖြစ်သည်။</item>
+        <item>အေဂွန် ကာဇီမိုဗာ – အဇာဘိုင်ဂျန်၏ ဒိုင်ဗာ။</item>
+        <item>ပက်စတာက ဘယ်သူလဲ၊ ကာဇာနာက ဘယ်သူလဲ။</item> <item>ရက်စ်ပက် အီပီ – ဘာကူ ရက်ပ်ဂီတ၏ အသံ။</item>
+        <item>ဘရီလီယံ – စင်မြင့်၏ ကျက်သရေရှိသော စွမ်းအင်။</item>
+        <item>မီရီ ယူސစ်ဖ် – ရက်ဂေးဂီတကို ဘာကူသို့ ယူဆောင်လာခဲ့သောအသံ။</item>
+        <item>ရိုယာ – ခံစားချက်၏ စည်းချက်။</item>
+        <item>"ဘာကူ ရက်ပ်" – မိုက်ခရိုဖုန်းပေါ်မှ လမ်းဘေးစိတ်ဓာတ်။</item>
+        <item>ဆယ်ဗ်ဒါ – အချစ်ဇာတ်လမ်း၏ သင်္ကေတ။</item>
+        <item>ချင်းဂစ်ဇ် မူစတာဖာယဗ် – ဂစ်တာဖြင့် စကားပြောသောအသံ။</item>
+        <item>"အဇာဘိုင်ဂျန်ဂီတ – မူဂမ်နှင့် ခေတ်သစ်တို့၏ ပေါင်းစပ်မှု။"</item>
+        <item>ဘီယွန်းစေး – ကမ္ဘာ့စင်မြင့်၏ ဘုရင်မ။</item>
+        <item>အမ်မီနမ် – မိုက်ခရိုဖုန်း၏ သခင်။</item>
+        <item>ကေ-ပေါ့ပ် – အကအဖြစ် ပြောင်းလဲထားသော တေးသွား။</item>
+        <item>အက်ဒ် ရှီရန် – ဂစ်တာဖြင့် ရေးဖွဲ့ထားသော ခံစားချက်များ။</item>
+        <item>ဘီလီ အိုင်းလစ်ရှ် – တိတ်ဆိတ်ခြင်းထဲမှ ပဲ့တင်သံ။</item>
+        <item>ရှာကီရာ – လက်တင်သွေးထဲမှ စည်းချက်။</item>
+        <item>ရီဟာနာ – ဘာဘေးဒိုးစ်မှ ကမ္ဘာသို့ လှိုင်း။</item>
+        <item>ထရာဗစ် စ콧 – စင်မြင့်ပေါ်မှ ပေါက်ကွဲမှုအကျိုးသက်ရောက်မှု။</item>
+        <item>အဒဲလ် – ကျိုးပဲ့သောနှလုံးသားများ၏ သီချင်း။</item>
+        <item>ဂီတ – ကမ္ဘာ့ဘုံဘာသာစကား။</item>
+        <item>နူဆရတ် ဖာတေး အလီ ခန် – ကာဝါလီဂီတ၏ စိတ်ဝိညာဉ်။</item>
+        <item>ရူနာ လိုင်လာ – ဘင်္ဂါလီနှင့် ဟိန္ဒီကမ္ဘာ၏ ဒဏ္ဍာရီ။</item>
+        <item>အန်ဂျလီကް ကစ်ဂျို – အာဖရိကစင်မြင့်၏ အသံ။</item>
+        <item>ယူဆူ အန်ဒူး – ဆီနီဂေါလ်မှ အသံ၊ ကမ္ဘာ့သင်္ကေတ။</item>
+        <item>အိုမို ဆန်ဂါရေ – မာလီဂီတ၏ ဘုရင်မ။</item>
+        <item>ဒီမက်ရှ် ကူဒိုင်ဘာဂန် – ကာဇက်စတန်၏ အသံပိုင်းဆိုင်ရာ ဖြစ်စဉ်။</item>
+        <item>မူနီဆာ ရီဇာယဗာ – ဥဇဘက်ပေါ့ပ်ဂီတ၏ မျက်နှာ။</item>
+        <item>ဆယ်ဗာရာ နာဇာခန်း – အီလက်ထရို-မူဂမ်နှင့် အမျိုးသားပုံပြင်။</item>
+        <item>အလာ ပူဂါချိုဗာ – ဆိုဗီယက်ယူနီယံဂီတ၏ ဒဏ္ဍာရီ။</item>
+        <item>မီယာဂီနှင့် အန်ဒီ ပန်ဒါ – ရုရှားရက်ပ်နှင့် မြို့ပြမြင်ကွင်း၏ ရှေ့ဆောင်များ။</item>
+
+
+
+    </string-array>
+
+</resources>

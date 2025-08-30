@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="dark_mode_entries">
+        <item>Sistemə uyğun</item>
+        <item>Açıq Rejim</item>
+        <item>Tünd Rejim</item>
+    </string-array>
+    <string-array name="dark_mode_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <string-array name="theme_color_entries">
+        <item>Cihaz Rejimi (Default)</item> <item>Açıq Rejim</item> <item>Tünd Rejim</item> <item>Mavi Tema</item>
+        <item>Yaşıl Tema</item>
+        <item>Çəhrayı/Magenta Tema</item>
+        <item>Bənövşəyi Tema</item>
+        <item>Narıncı Tema</item>
+        <item>Qırmızı Tema</item>
+    </string-array>
+
+    <string-array name="theme_color_values">
+        <item>system</item> <item>light</item> <item>dark</item> <item>blue</item>   <item>green</item>  <item>pink</item>   <item>purple</item> <item>orange</item> <item>red</item>    </string-array>
+//maraqli hisse
+    <string-array name="music_quotes_or_facts">
+        <item>Nnwom yɛ ɔkra aduane.</item>
+        <item>Nnwom baako bo yɛ nsɛm apem.</item>
+        <item>Nkwammoaa a nnwom nni mu bɛyɛ mfomsoɔ. - Nietzsche</item>
+        <item>Komm a ɛda nnwom nnyigyei ntam nso yɛ nnwom.</item>
+        <item>Hunu nnwom su foforɔ nnɛ!</item>
+        <item>Pop nnwom hyɛɛ aseɛ wɔ 1950 mfeɛ no mu.</item>
+        <item>Album a wɔtɔɔ no paa wɔ wiase nyinaa ne Michael Jackson deɛ "Thriller".</item>
+        <item>Aygün Kazımova – Azerbaijanfoɔ diva.</item>
+        <item>Paster ne hwan, Qazanar ne hwan?</item> <item>Respeckt Epi – Baku rap nne.</item>
+        <item>Brilliant – asɛnka agua so ahoɔfɛ tumi.</item>
+        <item>Miri Yusif – nne a ɛde Reggae baa Baku.</item>
+        <item>Röya – nkateɛ nkatedeɛ.</item>
+        <item>"Baku Rap" – mmɔnten so honhom a ɛwɔ mikurofɔn mu.</item>
+        <item>Sevda – ɔdɔ ho agyiraehyɛdeɛ.</item>
+        <item>Çingiz Mustafayev – nne a ɛne sanku kasa.</item>
+        <item>"Azerbaijan nnwom – mugham ne nnɛyi nnwom nkabom."</item>
+        <item>Beyoncé – wiase asɛnka agua so ɔhemmaa.</item>
+        <item>Eminem – mikurofɔn wura.</item>
+        <item>K-pop – nnyigyei a wɔadan no asa.</item>
+        <item>Ed Sheeran – nkateɛ a wɔde sanku akyerɛw.</item>
+        <item>Billie Eilish – nnyigyei a ɛwɔ komm mu.</item>
+        <item>Shakira – nkatedeɛ wɔ Latin mogya mu.</item>
+        <item>Rihanna – asorɔkye a ɛfiri Barbados kɔ wiase.</item>
+        <item>Travis Scott – ɔtopaeɛ a ɛpae asɛnka agua so.</item>
+        <item>Adele – akoma a abubɔ nnwom.</item>
+        <item>Nnwom – wiase kasa a wɔka no baakofoɔ.</item>
+        <item>Nusrat Fateh Ali Khan – Qawwali nnwom honhom.</item>
+        <item>Runa Laila – Bengal ne Hindi wiase anansesɛm.</item>
+        <item>Angelique Kidjo – Abibiman asɛnka agua so nne.</item>
+        <item>Youssou N’Dour – nne wɔ Senegal, agyiraehyɛdeɛ wɔ wiase.</item>
+        <item>Oumou Sangaré – Mali nnwom ɔhemmaa.</item>
+        <item>Dimash Kudaibergen – Kazakh nnwomtoni a ɔwɔ nne soronko.</item>
+        <item>Munisa Rizayeva – Uzbek pop nnwom anim.</item>
+        <item>Sevara Nazarkhan – elektro-mugham ne ɔman anansesɛm.</item>
+        <item>Alla Pugacheva – USSR nnwom anansesɛm.</item>
+        <item>Miyagi &amp; Andy Panda – Russia rap ne kuropɔn mu nnwom akwankyerɛfoɔ.</item>
+
+    </string-array>
+
+</resources>

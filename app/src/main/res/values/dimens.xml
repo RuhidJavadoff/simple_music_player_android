@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="widget_corner_radius">16dp</dimen>
+    <dimen name="widget_padding">8dp</dimen>
+
+    <dimen name="widget_text_margin_start">12dp</dimen>
+    <dimen name="widget_text_margin_end">8dp</dimen>
+
+    <dimen name="widget_button_size">56dp</dimen>
+    <dimen name="widget_button_size_large">56dp</dimen>
+    <dimen name="widget_album_art_size">56dp</dimen>
+    <dimen name="widget_album_art_corner_radius">8dp</dimen>
+
+    <dimen name="list_item_parent_horizontal_padding">4dp</dimen> <dimen name="list_item_parent_vertical_padding">12dp</dimen> <dimen name="album_art_margin_start_from_checkbox">4dp</dimen>
+
+    <dimen name="title_margin_from_art">16dp</dimen>
+
+    <dimen name="title_margin_from_checkbox_when_art_gone">@dimen/album_art_margin_start_from_checkbox</dimen>
+
+    <dimen name="title_margin_from_parent_start_edge_when_art_and_checkbox_gone">8dp</dimen>
+
+
+
+
+
+</resources>

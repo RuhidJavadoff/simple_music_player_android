@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Musik Pleya Isi</string>
+
+    <string name="cd_donate">Givim Mani</string>
+    <string name="cd_settings">Seting</string>
+
+    <string name="cd_music_list">Lis Bilong Musik</string>
+    <string name="cd_podcast_thumbnail">Piksa liklik bilong podcast</string>
+    <string name="filter_all_sources">Olgeta</string>
+    <string name="cd_blurred_background_art">Piksa bilong baksait i tudak liklik</string>
+    <string name="cd_rewind_10_seconds">Go bek 10 seken</string>
+    <string name="cd_forward_10_seconds">Go het 10 seken</string>
+    <string name="cd_expand_player">Opim pleya bikpela</string>
+    <string name="cd_collapse_player">Pasim pleya liklik</string>
+    <string name="cd_open_in_browser">Opim long brausa</string>
+    <string name="unknown_title">Nogat nem</string>
+    <string name="online_player_notification_title">Pleya bilong Intanet</string>
+    <string name="online_audio_notification_channel_name">Strim bilong Singaut long Intanet</string>
+    <string name="online_audio_notification_channel_desc">Sevis bilong pleim singaut long baksait bilong podcast na redio</string>
+    <string name="now_playing">Ple nau</string>
+    <string name="paused_playback">I stap isi</string>
+    <string name="action_play">Ple</string>
+    <string name="action_pause">Stap isi</string>
+    <string name="action_stop">Pinis</string>
+    <string name="error_url_not_found">URL bilong link i no stap.</string>
+    <string name="error_no_app_to_open_link">Nogat app i stret long opim dispela link.</string>
+    <string name="error_opening_link">Problem i kamap taim yu opim link.</string>
+    <string name="message_no_podcasts_found">Nogat podcast i stap.</string>
+    <string name="message_unknown_error">Wanpela problem i kamap we mipela i no save. Plis traim gen bihain.</string>
+    <string name="share_audio_title">Serim Singaut</string>
+    <string name="error_no_app_for_sharing">Nogat app i stret long serim.</string>
+    <string name="message_no_podcasts_found_for_query">Nogat samting i kamap long \'%1$s\'.</string>
+    <string name="radio_station_artwork_description">Piksa bilong redio stesin</string>
+    <string name="play_pause_button_description">Baten bilong Ple o Stap isi</string>
+    <string name="message_no_radio_stations_found">Nogat redio stesin i stap</string>
+    <string name="play_this_station_description">Pleim dispela stesin</string>
+    <string name="no_station_selected">Nogat redio</string>
+    <string name="radio_notification_channel_name">Pleim Redio</string>
+    <string name="radio_notification_channel_desc">Notifikasin lain bilong redio stesin</string>
+    <string name="unknown_radio_station">Redio Stesin i No Save Long Em</string>
+    <string name="unknown_broadcaster">Man bilong Toktok i No Save Long Em</string>
+    <string name="now_playing_radio">Ple Nau (Redio)</string>
+    <string name="paused_radio">Redio i Stap Isi</string>
+    <string name="radio_player_notification_title">Pleya bilong Redio</string>
+    <string name="buffering">wetim...</string>
+    <string name="radio_is_playing">Redio i ple</string>
+    <string name="radio_mini_player_default_title">Redio i emti</string>
+    <string name="unknown_radio_station_name">I No Gat Nem</string>
+    <string name="setting_appearance_title">Lukluk Bilong Em</string>
+    <string name="tab_themes">Stail</string>
+    <string name="tab_backgrounds">Baksait</string>
+    <string name="cd_gallery_indicator">Mak bilong piksa i kam long galeri</string>
+    <string name="error_copying_image">No ken kopyim piksa</string>
+    <string name="error_opening_image_picker">No ken opim bokis bilong piksa</string>
+    <string name="add_from_gallery">Putim long Galeri</string>
+    <string name="setting_background_blur_label">Tudaklik Bilong Baksait</string>
+    <string name="setting_background_blur_description">Senisim hamas tudaklik bilong piksa bilong baksait</string>
+    <string name="label_blur_value_dynamic">Tudaklik: %d</string>
+    <string name="toast_blur_applied_restarting">Tudaklik %d i wokแล้ว. Stat gen...</string>
+    <string name="setting_show_album_art_in_list">Soim piksa bilong album long lista</string>
+    <string name="theme_entry_cosmic_night_dark">Nait bilong Kosmik (Tudak)</string>
+    <string name="theme_entry_morning_fog_light">Smok bilong Moning (Lait)</string>
+    <string name="theme_entry_green_harmony_light">Gutpela Grin (Lait)</string>
+    <string name="theme_entry_green_harmony_dark">Gutpela Grin (Tudak)</string>
+    <string name="theme_entry_golden_dawn_light">San Kamaap bilong Gol (Lait)</string>
+    <string name="theme_entry_deep_waters_dark">Drip Wara (Tudak)</string>
+    <string name="social">Bihainim mipela!</string>
+    <string name="setting_theme_title">Stail</string>
+    <string name="setting_theme_status_default">Olsem Sistem</string>
+    <string name="setting_timer_title">Taim Bilong Slip</string>
+    <string name="setting_timer_status_off">Tambu</string>
+    <string name="title_podcasts">Podcast</string>
+    <string name="title_radio">Redio</string>
+    <string name="setting_language_title">Tokples</string>
+    <string name="setting_playback_time_text">Taim Bilong Plei</string>
+    <string name="setting_hidden_files_text">Fail I Stap Haid</string>
+    <string name="setting_recently_deleted_text">Fail Yu Bin Rausim Nau Tasol</string>
+    <string name="setting_playback_settings_title">Seting Bilong Plei</string>
+
+    <string name="setting_category_more">Moa</string>
+
+    <string name="setting_version_info">Vesin</string>
+
+    <string name="pref_category_appearance">Luksave</string>
+    <string name="pref_dark_mode_title">Dakpela Stail</string>
+    <string name="pref_dark_mode_summary">Otomatik / Oltaim Lait / Oltaim Dak</string>
+    <string name="pref_category_links">Moa Save</string>
+    <string name="pref_other_apps_summary">Lukim Ol Narapela App Bilong Mipela</string>
+    <string name="pref_privacy_summary">Ridim Lo Bilong Haid</string>
+    <string name="pref_about_summary">Vesin na Save Bilong App</string>
+    <string name="pref_follow_summary">Kam Bihainim Mipela Long Telegram</string>
+    <string name="pref_version_title">Vesin</string>
+
+    <string name="menu_donate">Givim Mani</string>
+    <string name="menu_settings">Seting</string>
+    <string name="menu_other_apps">Ol Narapela App</string>
+    <string name="menu_privacy">Lo Bilong Haid</string>
+    <string name="menu_about">Long App</string>
+    <string name="menu_follow">Kam Bihainim Mipela Long Telegram</string>
+    <string name="title_activity_settings">Seting</string>
+
+    <string name="cd_logo">Piksa Bilong App</string>
+    <string name="cd_album_art">Piksa Bilong Album</string>
+    <string name="cd_more_options">Moa Samting</string>
+    <string name="cd_previous">Musik I Go Pas</string>
+    <string name="cd_play_pause">Plei / Stop Liklik</string>
+    <string name="cd_next">Musik I Kam Bihain</string>
+    <string name="loading">Wet Liklik...</string>
+    <string name="error_loading">Ino Ken Kisim Musik.</string>
+    <string name="no_music_found">Nogat Musik.</string>
+    <string name="permission_rationale">Mas Givim Rot Bilong Lukim Stoa Bilong Soim Musik.</string>
+    <string name="permission_denied_message">Mas Tru Givim Rot Bilong Lukim Ol Fail Musik.</string>
+    <string name="channel_name">Plei Bilong Musik</string>
+    <string name="channel_description">Notis Bilong Musik I Plei Long Baksait</string>
+    <string name="unknown_song">Musik Ino Save Long Nem</string>
+    <string name="unknown_artist">Man Bilong Singaut Ino Save Long Nem</string>
+
+    <string name="setting_theme_dialog_title">Makim Stail</string>
+    <string name="confirm">Oke</string>
+
+    <string name="theme_entry_system">Stail Bilong Fon (Normal)</string>
+    <string name="theme_entry_light">Laitpela Stail</string>
+    <string name="theme_entry_dark">Dakpela Stail</string>
+    <string name="theme_entry_blue">Blupela Stail</string>
+    <string name="theme_entry_green">Grinpela Stail</string>
+    <string name="theme_entry_pink">Pinkpela Stail</string>
+    <string name="theme_entry_purple">Pepelpela Stail</string>
+    <string name="theme_entry_orange">Arispela Stail</string>
+    <string name="theme_entry_red">Retpela Stail</string>
+
+    <string name="notification_title">Musik I Plei</string>
+    <string name="notification_text">Sevis I Stap Wok</string>
+
+    <string name="theme_status_system">Olsem Sistem</string>
+    <string name="theme_status_light">Lait</string>
+    <string name="theme_status_dark">Dak</string>
+    <string name="theme_status_blue">Blu</string>
+    <string name="theme_status_green">Grin</string>
+    <string name="theme_status_pink">Pink</string>
+    <string name="theme_status_purple">Pepel</string>
+    <string name="theme_status_orange">Aris</string>
+    <string name="theme_status_red">Ret</string>
+
+    <string name="setting_share_app_title">Serim App</string>
+    <string name="setting_feedback_title">Salim Tingting</string>
+    <string name="share_chooser_title">Serim Long</string>
+    <string name="feedback_chooser_title">Salim Imel</string>
+    <string name="share_failed">Ino Ken Serim.</string>
+    <string name="feedback_failed_no_app">Nogat Imel App Bilong Salim Tingting.</string>
+    <string name="feedback_failed_generic">Problem Long Salim Imel.</string>
+    <string name="url_open_failed_no_app">Nogat App Bilong Opim Dispela Link.</string>
+    <string name="url_open_failed_generic">Problem Long Opim Link.</string>
+
+    <string name="setting_version_info_dynamic">Vesin %s</string>
+    <string name="setting_version_info_static">Vesin</string>
+
+    <string name="playback_error_message">Problem Long Plei Musik</string>
+
+    <string name="setting_timer_dialog_title">Taim Bilong Slip</string>
+    <string name="timer_hour_label">au</string>
+    <string name="timer_minute_label">min</string>
+    <string name="timer_set_button">Putim Taim</string>
+    <string name="timer_reset_button">Kliaim</string>
+    <string name="cancel">Kensel</string>
+
+    <string name="setting_playback_options_title">Seting Bilong Plei</string>
+    <string name="playback_option_play_with_others">Plei Wantaim Narapela App</string>
+    <string name="playback_option_gapless">Plei I No Gat Bruk</string>
+    <string name="playback_option_crossfade">Krosfet</string>
+    <string name="crossfade_value_seconds">%d sek</string>
+
+    <string name="search">Painim</string>
+    <string name="search_hint">Nem bilong musik, man bilong singaut, o album...</string>
+    <string name="sort">Sotim</string>
+
+    <string name="sort_title">Sotim Musik</string>
+    <string name="sort_by_newest">Nupela Taim Bipo</string>
+    <string name="sort_by_most_played">Plei Planti Taim</string>
+    <string name="sort_by_a_to_z">A i go Z</string>
+    <string name="sort_by_duration">Long Taim Bilong Musik</string>
+
+    <string name="title_home">Hom</string>
+    <string name="title_albums">Album</string>
+    <string name="title_online">Long Intanet</string>
+
+    <string name="favorites_description">Musik Yu Laikim Tru</string>
+    <string name="favorites_album_title">Ol Laik</string>
+    <string name="favorites_album_description">Musik Yu Laikim Tru</string>
+
+    <string name="cd_album_songs_list">Lis Bilong Musik Long Album</string>
+
+    <string name="action_delete_song">Rausim Musik</string>
+    <string name="action_share_song">Serim Musik</string>
+    <string name="action_set_as_ringtone">Mekim Ring Ton</string>
+    <string name="action_add_to_favorites">Putim Long Ol Laik</string>
+    <string name="action_remove_from_favorites">Rausim Long Ol Laik</string>
+    <string name="cd_song_options_delete">Rausim</string>
+    <string name="cd_song_options_share">Serim</string>
+    <string name="cd_song_options_ringtone">Ring Ton</string>
+    <string name="cd_song_options_favorite">Putim/Rausim Long Ol Laik</string>
+
+    <string name="share_song_via">Serim musik long...</string>
+    <string name="no_app_to_share">Nogat App Bilong Serim.</string>
+    <string name="error_sharing_song">Problem Long Serim Musik.</string>
+
+    <string name="request_write_settings_permission">Givim Rot Bilong Senisim Seting Bilong Mekim Ring Ton.</string>
+    <string name="write_settings_permission_denied">Rot I Tambu Bilong Mekim Ring Ton.</string>
+    <string name="ringtone_file_not_found">Fail Bilong Musik Ino Stap.</string>
+    <string name="set_as_ringtone_success">\'%1$s\' em i ring ton nau.</string>
+    <string name="set_as_ringtone_failed">Problem Long Mekim Ring Ton.</string>
+
+    <string name="delete_song_confirmation_title">Rausim Musik</string>
+    <string name="delete_song_confirmation_message">Yu Tru Yu Laik Rausim \'%1$s\' Long Fon?</string>
+    <string name="delete_song_success">\'%1$s\' Em I Go Pinis.</string>
+    <string name="delete_song_failed">Problem Long Rausim \'%1$s\'.</string>
+    <string name="action_delete">Rausim</string>
+    <string name="action_cancel">Kensel</string>
+
+    <string name="album_info_songs">%d musik</string>
+
+    <string name="action_close_selection_mode">Pasim Taim Bilong Makim</string>
+    <string name="action_select_all">Makim Olgeta</string>
+    <string name="action_add_to_favorites_multiple">Putim Long Ol Laik</string>
+    <string name="action_share_multiple">Serim</string>
+    <string name="action_delete_multiple">Rausim</string>
+    <string name="selection_mode_title_selected">%d yu makim</string>
+
+    <string name="share_songs_via">Serim ol musik long...</string>
+    <string name="delete_multiple_confirmation_title">Rausim Ol Musik</string>
+    <string name="delete_multiple_confirmation_message">Yu Tru Yu Laik Rausim %d musik?</string>
+
+    <string name="action_select_items">Makim Ol Samting</string>
+
+    <string name="action_back">Go Bek</string>
+    <string name="cd_album_art_full">Bigpela Piksa Bilong Album</string>
+    <string name="action_playback_speed">Spit Bilong Plei</string>
+    <string name="action_sleep_timer">Taim Bilong Slip</string>
+    <string name="service_not_connected">Ino Konek Long Sevis.</string>
+
+    <string name="action_repeat_one">Plei Gen (Dispela Musik)</string>
+    <string name="action_repeat_all">Plei Gen (Olgeta Lis)</string>
+    <string name="action_repeat_off">Plei Gen (Tambu)</string>
+    <string name="action_shuffle_on">Sakim (On)</string>
+    <string name="action_shuffle_off">Sakim (Tambu)</string>
+    <string name="deletion_confirmed_updating">Oke Long Rausim, Lis I Senis Nau...</string>
+    <string name="deletion_cancelled_or_error">Musik Ino Go Pinis (yu kensel o problem).</string>
+    <string name="error_loading_queue_items">Ino Ken Kisim Ol Musik Long Lis.</string>
+    <string name="error_creating_media_items">Problem Long Mekim Ol Samting Bilong Musik.</string>
+    <string name="error_restoring_queue_playback">Problem Long Kamapim Bek Lis Bilong Plei.</string>
+    <string name="error_setting_playback_speed">Ino Ken Senisim Spit Bilong Plei.</string>
+    <string name="not_connected_error">Ino Konek Long Sevis. Traim Gen.</string>
+    <string name="error_setting_sleep_timer">Ino Ken Putim Taim Bilong Slip.</string>
+    <string name="sleep_timer_set_for_minutes">Taim bilong slip em %1$d minit.</string>
+
+    <string name="connection_error_message">Ino Ken Konek Long Sevis Bilong Plei.</string>
+
+    <string name="notification_channel_name">Plei Bilong Musik</string>
+    <string name="notification_channel_description">Rot Bilong Notis Na Kontrol Bilong Musik</string>
+
+    <string name="music_widget_description">Kontrolim Musik Long Hom Skrin</string>
+    <string name="widget_default_title">Nem Bilong Musik</string>
+    <string name="widget_default_artist">Nem Bilong Man Bilong Singaut</string>
+
+    <string name="search_language_hint">Painim tokples...</string>
+    <string name="select_language_title">Makim Tokples</string>
+    <string name="cd_language_flag">Plak bilong tokples</string>
+    <string name="cd_language_selected">Tokples yu makim</string>
+    <string name="system_language">Tokples Bilong Sistem</string>
+    <string name="selected_language_prefix">Yu makim: %1$s</string>
+    <string name="share_app_subject">Serim %1$s App</string>
+    <string name="feedback_subject">%1$s - Tingting</string>
+    <string name="sleep_timer_set_for_minutes_toast">Bai stop bihain long %1$d minit</string>
+    <string name="sleep_timer_reset_toast">Taimer em i klia gen</string>
+
+</resources>

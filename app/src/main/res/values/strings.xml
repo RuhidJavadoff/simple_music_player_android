@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sadə musiqi çalar</string>
+    //bekaram men
+
+    <string name="cd_donate">İanə et</string>
+    <string name="cd_settings">Ayarlar</string>
+
+
+
+
+
+    <string name="cd_music_list">Musiqi siyahısı</string>
+//tema secimi ucun artirdim digerleri ile qarisdirma
+
+
+    <string name="setting_theme_title">Tema</string>
+    <string name="setting_theme_status_default">Sistemə uyğun</string>
+    <string name="setting_timer_title">Yuxu rejmi</string>
+    <string name="setting_timer_status_off">Bağlı</string>
+
+    <string name="setting_language_title">Dil seçimi</string>
+    <string name="setting_playback_time_text">Oxutma müddəti</string>
+    <string name="setting_hidden_files_text">Gizli fayllar</string>
+    <string name="setting_recently_deleted_text">Son silinənlər</string>
+    <string name="setting_playback_settings_title">Oxutma ayarları</string>
+
+    <string name="setting_category_more">Əlavə</string>
+
+    <string name="setting_version_info">Versiya</string>
+
+
+
+//burada uje deli olacam
+
+
+    //yeni funksiyalar
+
+    //menu ile bagli
+
+
+        <string name="pref_category_appearance">Görünüş</string>
+        <string name="pref_dark_mode_title">Tünd Rejim</string>
+        <string name="pref_dark_mode_summary">Avtomatik / Həmişə açıq / Həmişə bağlı</string>
+        <string name="pref_category_links">Əlavə Məlumat</string>
+        <string name="pref_other_apps_summary">Digər proqramlarımızı kəşf edin</string>
+        <string name="pref_privacy_summary">Məxfilik siyasətimizi oxuyun</string>
+        <string name="pref_about_summary">Proqramın versiyası və məlumatlar</string>
+        <string name="pref_follow_summary">Bizi Telegram-da izləyin</string>
+        <string name="pref_version_title">Versiya</string>
+
+        <string name="menu_donate">İanə et</string>
+        <string name="menu_settings">Ayarlar</string>
+        <string name="menu_other_apps">Digər tətbiqlər</string>
+        <string name="menu_privacy">Gizlilik Şərtləri</string>
+        <string name="menu_about">Proqram Haqqında</string>
+        <string name="menu_follow">Bizi Telgramda İzlə</string>
+        <string name="title_activity_settings">Ayarlar</string>
+
+        <string name="cd_logo">Proqram logosu</string>
+        <string name="cd_album_art">Albom şəkli</string>
+        <string name="cd_more_options">Daha çox seçənək</string>
+        <string name="cd_previous">Əvvəlki musiqi</string>
+        <string name="cd_play_pause">Çal / Dayandır</string>
+        <string name="cd_next">Növbəti musiqi</string>
+        <string name="loading">Yüklənir…</string>
+        <string name="error_loading">Musiqiləri yükləmək mümkün olmadı.</string>
+        <string name="no_music_found">Heç bir musiqi tapılmadı.</string>
+        <string name="permission_rationale">Musiqiləri göstərmək üçün fayllara giriş icazəsi tələb olunur.</string>
+        <string name="permission_denied_message">Musiqi fayllarına baxmaq üçün icazə verməyiniz vacibdir.</string>
+        <string name="channel_name">Musiqi Oxutma</string>
+        <string name="channel_description">Arxa planda musiqi oxutma bildirişləri</string>
+        <string name="unknown_song">Naməlum Mahnı</string>
+
+
+    //tema ucun deyisenler
+
+    <string name="setting_theme_dialog_title">Tema Seçin</string>
+    <string name="confirm">Təsdiqlə</string>
+
+    <string name="theme_entry_system">Cihaz Rejimi (Default)</string>
+    <string name="theme_entry_light">Açıq Rejim</string>
+    <string name="theme_entry_dark">Tünd Rejim</string>
+    <string name="theme_entry_blue">Mavi Tema</string>
+    <string name="theme_entry_green">Yaşıl Tema</string>
+    <string name="theme_entry_pink">Çəhrayı Tema</string>
+    <string name="theme_entry_purple">Bənövşəyi Tema</string>
+    <string name="theme_entry_orange">Narıncı Tema</string>
+    <string name="theme_entry_red">Qırmızı Tema</string>
+
+    //bunlar ozel vaxt ucundur
+    <string name="notification_title">Musiqi çalınır</string>
+    <string name="notification_text">Servis aktivdir</string>
+
+    <string name="theme_status_system">Sistemə uyğun</string>
+    <string name="theme_status_light">Açıq</string>
+    <string name="theme_status_dark">Tünd</string>
+    <string name="theme_status_blue">Mavi</string>
+    <string name="theme_status_green">Yaşıl</string>
+    <string name="theme_status_pink">Çəhrayı</string>
+    <string name="theme_status_purple">Bənövşəyi</string>
+    <string name="theme_status_orange">Narıncı</string>
+    <string name="theme_status_red">Qırmızı</string>
+
+    <string name="setting_share_app_title">Proqramı Paylaş</string>
+    <string name="setting_feedback_title">Geri Bildirim Göndər</string>
+    <string name="share_chooser_title">Paylaş</string>
+    <string name="feedback_chooser_title">Email göndər</string>
+    <string name="share_failed">Paylaşmaq mümkün olmadı.</string>
+    <string name="feedback_failed_no_app">Email göndərmək üçün uyğun proqram tapılmadı.</string>
+    <string name="feedback_failed_generic">Email göndərərkən xəta baş verdi.</string>
+    <string name="url_open_failed_no_app">Bu linki açmaq üçün uyğun proqram tapılmadı.</string>
+    <string name="url_open_failed_generic">Link açılarkən xəta baş verdi.</string>
+
+    <string name="setting_version_info_dynamic">Versiya %s</string>
+    <string name="setting_version_info_static">Versiya</string>
+
+    //mainactivity ucun
+
+    <string name="playback_error_message">Musiqi çalınarkən xəta baş verdi</string>
+
+    //seep hissesi ucun
+    <string name="setting_timer_dialog_title">Yuxu Zamanlayıcısı</string>
+    <string name="timer_hour_label">saat</string>
+    <string name="timer_minute_label">Dəq</string>
+    <string name="timer_set_button">Vaxtı Ayarla</string>
+    <string name="timer_reset_button">Sıfırla</string>
+    <string name="cancel">Ləğv et</string>
+
+    //musiqi calma secimi ucun (ayarlarda)
+    <string name="setting_playback_options_title">Oxuma seçimi</string>
+    <string name="playback_option_play_with_others">Digər proqramlarla işləmə</string>
+    <string name="playback_option_gapless">Boşluqsuz oynat</string>
+    <string name="playback_option_crossfade">Keçid funksiyası</string>
+    <string name="crossfade_value_seconds">%d san</string>
+
+    //axtaris ve filter-sort
+
+
+
+    <string name="search">Axtar</string>
+    <string name="search_hint">Mahnı adı, ifaçı və ya albom...</string>
+    <string name="sort">Sırala</string>
+
+    <string name="sort_title">Musiqi sıralaması</string>
+    <string name="sort_by_newest">Ən yeni</string>
+    <string name="sort_by_most_played">Ən çox ifa olunan</string>
+    <string name="sort_by_a_to_z">A-dan Z-ə kimi</string>
+    <string name="sort_by_duration">Musiqi uzunluğuna görə</string>
+
+     //altmenu
+    <string name="title_home">Ana Səhifə</string>
+    <string name="title_albums">Albomlar</string>
+    <string name="title_online">Onlayn</string>
+
+    //sevimli albomlar
+    <string name="favorites_description">Sevimli mahnılarınız</string>
+    <string name="favorites_album_title">Seçilmişlər</string>
+    <string name="favorites_album_description">Sizin sevimli mahnılarınız</string>
+
+    <string name="cd_album_songs_list">Albomdakı mahnıların siyahısı</string>
+
+    //musiqi ayarlari
+
+    <string name="action_delete_song">Mahnını sil</string>
+    <string name="action_share_song">Mahnını paylaş</string>
+    <string name="action_set_as_ringtone">Zəng səsi et</string>
+    <string name="action_add_to_favorites">Sevimlilərə əlavə et</string>
+    <string name="action_remove_from_favorites">Sevimlilərdən çıxart</string>
+    <string name="cd_song_options_delete">Sil</string>
+    <string name="cd_song_options_share">Paylaş</string>
+    <string name="cd_song_options_ringtone">Zəng səsi</string>
+    <string name="cd_song_options_favorite">Sevimlilərə əlavə et/çıxart</string>
+
+    //paylasma hissesi ucun
+    <string name="share_song_via">Mahnını paylaş...</string>
+    <string name="no_app_to_share">Paylaşmaq üçün uyğun tətbiq tapılmadı.</string>
+    <string name="error_sharing_song">Mahnı paylaşılarkən xəta baş verdi.</string>
+
+    //zeng sesi ucun
+    <string name="request_write_settings_permission">Zəng səsi təyin etmək üçün sistem ayarlarını dəyişmə icazəsi verin.</string>
+    <string name="write_settings_permission_denied">Zəng səsi təyin etmək üçün icazə verilmədi.</string>
+    <string name="ringtone_file_not_found">Mahnı faylı tapılmadı.</string>,
+    <string name="set_as_ringtone_success">zəng səsi kimi təyin edildi.</string>
+    <string name="set_as_ringtone_failed">Zəng səsi təyin edilərkən xəta baş verdi</string>
+
+//silme funksiyasi
+    <string name="delete_song_confirmation_title">Mahnını Sil</string>
+    <string name="delete_song_confirmation_message">\'%1$s\' adlı mahnını cihazdan həqiqətən silmək istəyirsiniz?</string> <string name="delete_song_success">\'%1$s\' uğurla silindi.</string>
+    <string name="delete_song_failed">\'%1$s\' silinərkən xəta baş verdi.</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_cancel">Ləğv Et</string>
+
+    // coxlu secim ucun
+    <string name="album_info_songs">%d mahnı</string>
+
+    //coxlu secim menu
+    <string name="action_close_selection_mode">Seçim rejimini bağla</string>
+    <string name="action_select_all">Hamısını seç</string>
+    <string name="action_add_to_favorites_multiple">Sevimlilərə əlavə et</string>
+    <string name="action_share_multiple">Paylaş</string>
+    <string name="action_delete_multiple">Sil</string>
+    <string name="selection_mode_title_selected">%d seçildi</string>
+
+    <string name="share_songs_via">Mahnıları paylaşın...</string>
+    <string name="delete_multiple_confirmation_title">Mahnıları Sil</string>
+    <string name="delete_multiple_confirmation_message">%d mahnını silmək istədiyinizə əminsiniz?</string>
+
+    <string name="action_select_items">Element seçin</string>
+
+    //full player ucun
+
+    <string name="action_back">Geri</string>
+    <string name="cd_album_art_full">Tam ekran albom şəkli</string>
+    <string name="action_playback_speed">Oxutma sürəti</string>
+    <string name="action_sleep_timer">Yuxu taymeri</string>
+// yeni
+    <string name="service_not_connected">Servisə qoşulmayıb.</string>
+
+
+
+    //full player ozelliyler
+    <string name="action_repeat_one">Təkrarla (cari mahnı)</string>
+    <string name="action_repeat_all">Təkrarla (bütün siyahı)</string>
+    <string name="action_repeat_off">Təkrarla (bağlı)</string>
+    <string name="action_shuffle_on">Qarışdırma (Açıq)</string>
+    <string name="action_shuffle_off">Qarışdırma (Bağlı)</string>
+    <string name="deletion_confirmed_updating">Silmə təsdiqləndi, siyahı yenilənir...</string>
+    <string name="deletion_cancelled_or_error">Mahnı silinmədi (istifadəçi ləğv etdi/xəta).</string>
+    //yeni toaslar ucun
+    <string name="error_loading_queue_items">Növbədəki mahnıları yükləmək mümkün olmadı.</string>
+    <string name="error_creating_media_items">Musiqi elementləri yaradılarkən xəta baş verdi.</string>
+    <string name="error_restoring_queue_playback">Oxutma növbəsi bərpa edilərkən xəta baş verdi.</string>
+    <string name="error_setting_playback_speed">Oxutma sürətini dəyişmək mümkün olmadı.</string>
+    <string name="not_connected_error">Servisə qoşulmayıb. Zəhmət olmasa, yenidən cəhd edin.</string>
+    <string name="error_setting_sleep_timer">Yuxu taymerini qurmaq mümkün olmadı.</string>
+    <string name="sleep_timer_set_for_minutes">Yuxu taymeri %1$d dəqiqə üçün quruldu.</string>
+
+
+    //yeni error metini
+    <string name="connection_error_message">Oxutma servisinə qoşulmaq mümkün olmadı.</string>
+
+    // yeni elaveler 11.05.2025 05:26
+
+    <string name="notification_channel_name">Musiqi Oxutma</string>
+    <string name="notification_channel_description">Musiqi oxutma idarəetmələri və məlumatları üçün kanal</string>
+
+//yeni elave vidget ucun
+    <string name="music_widget_description">Musiqini ana ekrandan idarə edin</string>
+    <string name="widget_default_title">Musiqi Adı</string>
+    <string name="widget_default_artist">İfaçı Adı</string>
+
+    //tercume edilecek - edildi!
+    <string name="search_language_hint">Dil axtarın...</string>
+    <string name="select_language_title">Dil Seçin</string>
+    <string name="cd_language_flag">Dil bayrağı</string>
+    <string name="cd_language_selected">Seçilmiş dil</string>
+    <string name="system_language">Sistem Dili</string>
+    <string name="unknown_artist">Müəllif yoxdur</string>
+    <string name="selected_language_prefix">Seçilib: %1$s</string>
+    <string name="share_app_subject">%1$s Tətbiqini Paylaş</string>
+    <string name="feedback_subject">%1$s - Geri Bildirim</string>
+    <string name="sleep_timer_set_for_minutes_toast">%1$d dəqiqə sonra dayanacaq</string>
+    <string name="sleep_timer_reset_toast">Taymer sıfırlandı</string>
+
+    //podcast ucun
+    <string name="title_podcasts">Podkast</string>
+    <string name="title_radio">Radio</string>
+
+
+    //tercume edilcek
+    <string name="cd_podcast_thumbnail">Podcast şəkli</string>
+    <string name="filter_all_sources">Hamısı</string>
+    <string name="cd_blurred_background_art">Blurlu arxa fon şəkli</string>
+    <string name="cd_rewind_10_seconds">10 saniyə geri</string>
+    <string name="cd_forward_10_seconds">10 saniyə irəli</string>
+    <string name="cd_expand_player">Pleyeri genişlət</string>
+    <string name="cd_collapse_player">Pleyeri yığ</string>
+    <string name="cd_open_in_browser">Brauzerdə aç</string>
+    <string name="unknown_title">Başlıq yoxdur</string>
+    <string name="online_player_notification_title">Onlayn Pleyer</string>
+    <string name="online_audio_notification_channel_name">Onlayn Audio Yayımı</string>
+    <string name="online_audio_notification_channel_desc">Podcast və radio üçün arxa plan səsləndirmə xidməti</string>
+    <string name="now_playing">Hazırda səsləndirilir</string>
+    <string name="paused_playback">Pauzada</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pauza</string>
+    <string name="action_stop">Dayandır</string>
+    <string name="error_url_not_found">Keçid üçün URL tapılmadı.</string>
+    <string name="error_no_app_to_open_link">Bu linki açmaq üçün uyğun proqram tapılmadı.</string>
+    <string name="error_opening_link">Link açılarkən xəta baş verdi.</string>
+    <string name="message_no_podcasts_found">Heç bir podcast tapılmadı.</string>
+    <string name="message_unknown_error">Naməlum xəta baş verdi. Zəhmət olmasa, sonra yenidən cəhd edin.</string>
+    <string name="share_audio_title">Audio Paylaş</string>
+    <string name="error_no_app_for_sharing">Paylaşmaq üçün uyğun proqram tapılmadı.</string>
+    <string name="message_no_podcasts_found_for_query">\'%1$s\' üçün nəticə tapılmadı.</string>
+    <string name="radio_station_artwork_description">Radio stansiyasının şəkli</string>
+    <string name="play_pause_button_description">Play və ya Pauza düyməsi</string>
+    <string name="message_no_radio_stations_found">Heç bir radio stansiyası tapılmadı</string>
+    <string name="play_this_station_description">Bu stansiyanı oxut</string>
+    <string name="no_station_selected">Radyo yoxdur</string>
+    <string name="radio_notification_channel_name">Radio Oxutma</string>
+    <string name="radio_notification_channel_desc">Radio stansiyaları üçün bildiriş kanalı</string>
+    <string name="unknown_radio_station">Naməlum Radio Stansiyası</string>
+    <string name="unknown_broadcaster">Naməlum Yayımçı</string>
+    <string name="now_playing_radio">Hazırda Oxunur (Radio)</string>
+    <string name="paused_radio">Radio Dayandırıldı</string>
+    <string name="radio_player_notification_title">Radio Pleyer</string>
+    <string name="buffering">yüklənir...</string>
+    <string name="radio_is_playing">Radio ifa olunur</string>
+    <string name="radio_mini_player_default_title">Radio boşdur</string>
+    <string name="unknown_radio_station_name">Adsız</string>
+    <string name="setting_appearance_title">Görünüş Ayarları</string> <string name="tab_themes">Temalar</string>
+    <string name="tab_backgrounds">Arxa Fonlar</string>
+    <string name="cd_gallery_indicator">Qalereyadan əlavə edilmiş şəkil indikatoru</string>
+    <string name="error_copying_image">Şəkil kopyalana bilmədi</string>
+    <string name="error_opening_image_picker">Şəkil seçici açıla bilmədi</string>
+    <string name="add_from_gallery">Qalereyadan Əlavə Et</string>
+    <string name="setting_background_blur_label">Arxa Fon Bulurluğu</string>
+    <string name="setting_background_blur_description">Arxa fon şəklinin bulurluq dərəcəsini tənzimləyin</string>
+    <string name="label_blur_value_dynamic">Bulurluq: %d</string>
+    <string name="toast_blur_applied_restarting">Bulurluq %d olaraq tətbiq edildi. Yenilənir...</string>
+    <string name="setting_show_album_art_in_list">Albom şəkillərini göstər</string>
+    <string name="theme_entry_cosmic_night_dark">Kosmik Gecə (Tünd)</string>
+    <string name="theme_entry_morning_fog_light">Səhər Dumanı (Açıq)</string>
+    <string name="theme_entry_green_harmony_light">Yaşıl Harmoniya (Açıq)</string>
+    <string name="theme_entry_green_harmony_dark">Yaşıl Harmoniya (Tünd)</string>
+    <string name="theme_entry_golden_dawn_light">Qızıl Şəfəq (Açıq)</string>
+    <string name="theme_entry_deep_waters_dark">Dərin Sular (Tünd)</string>
+    <string name="social">Bizi izlə!</string>
+
+
+</resources>
+

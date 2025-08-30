@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sebapadi sa Mmino se se Motlhofo</string>
+
+    <string name="cd_donate">Ntshetsa Moneelo</string>
+    <string name="cd_settings">Diphetogo</string>
+
+    <string name="cd_music_list">Lenaane la Mmino</string>
+    <string name="cd_podcast_thumbnail">Setshwantsho sa podcast</string>
+    <string name="filter_all_sources">Tsotlhe</string>
+    <string name="cd_blurred_background_art">Setshwantsho sa kwa morago se se letobo</string>
+    <string name="cd_rewind_10_seconds">Busetsa disekene di le 10 kwa morago</string>
+    <string name="cd_forward_10_seconds">Isa disekene di le 10 kwa pele</string>
+    <string name="cd_expand_player">Gololetsa sebapadi</string>
+    <string name="cd_collapse_player">Menya sebapadi</string>
+    <string name="cd_open_in_browser">Bula mo sebatling</string>
+    <string name="unknown_title">Ga go na tlhogo</string>
+    <string name="online_player_notification_title">Sebapadi sa Mo Maranyaneng</string>
+    <string name="online_audio_notification_channel_name">KgKGaso ya Modumo Mo Maranyaneng</string>
+    <string name="online_audio_notification_channel_desc">Tirelo ya go bapala modumo kwa morago ya dipodcast le radio</string>
+    <string name="now_playing">Ea bapala jaanong</string>
+    <string name="paused_playback">E khutshitswe</string>
+    <string name="action_play">Bapala</string>
+    <string name="action_pause">Khutsisa</string>
+    <string name="action_stop">Emisa</string>
+    <string name="error_url_not_found">URL ya kgolagano ga e a bonwa.</string>
+    <string name="error_no_app_to_open_link">Ga go na porokeramo e e tshwanetseng go bula kgolagano e.</string>
+    <string name="error_opening_link">Phoso e diragetse fa go bulwa kgolagano.</string>
+    <string name="message_no_podcasts_found">Ga go na dipodcast tse di bonweng.</string>
+    <string name="message_unknown_error">Phoso e e sa itseweng e diragetse. Tsweetswee leka gape moragonyana.</string>
+    <string name="share_audio_title">Abelana ka Modumo</string>
+    <string name="error_no_app_for_sharing">Ga go na porokeramo e e tshwanetseng go abelana.</string>
+    <string name="message_no_podcasts_found_for_query">Ga go na maduo a a bonweng a \'%1$s\'.</string>
+    <string name="radio_station_artwork_description">Setshwantsho sa seteshene sa radio</string>
+    <string name="play_pause_button_description">Konopo ya Bapala kgotsa Khutsisa</string>
+    <string name="message_no_radio_stations_found">Ga go na diteshene tsa radio tse di bonweng</string>
+    <string name="play_this_station_description">Bapala seteshene se</string>
+    <string name="no_station_selected">Ga go na radio</string>
+    <string name="radio_notification_channel_name">Go Bapala Radio</string>
+    <string name="radio_notification_channel_desc">Mosetlha wa kitsiso wa diteshene tsa radio</string>
+    <string name="unknown_radio_station">Seteshene sa Radio se se Sa Itseweng</string>
+    <string name="unknown_broadcaster">Mogasi yo o Sa Itseweng</string>
+    <string name="now_playing_radio">Ea Bapala Jaanong (Radio)</string>
+    <string name="paused_radio">Radio e Khutshitswe</string>
+    <string name="radio_player_notification_title">Sebapadi sa Radio</string>
+    <string name="buffering">e ntse e laetswa...</string>
+    <string name="radio_is_playing">Radio e ntse e bapala</string>
+    <string name="radio_mini_player_default_title">Radio ga e na sepe</string>
+    <string name="unknown_radio_station_name">E e se Nang Leina</string>
+    <string name="setting_appearance_title">Diphetogo tsa Ponalo</string>
+    <string name="tab_themes">Ditlhogo</string>
+    <string name="tab_backgrounds">Dimorago</string>
+    <string name="cd_gallery_indicator">Sesupo sa setshwantsho se se tsenisitsweng go tswa mo gallery</string>
+    <string name="error_copying_image">Go ne go se ka ga kgonega go kopiwa setshwantsho</string>
+    <string name="error_opening_image_picker">Go ne go se ka ga kgonega go bula setsenisi sa ditshwantsho</string>
+    <string name="add_from_gallery">Tsenya go tswa mo Gallery</string>
+    <string name="setting_background_blur_label">Go Letoba ga Morago</string>
+    <string name="setting_background_blur_description">Fetola bogolo jwa go letoba ga setshwantsho sa morago</string>
+    <string name="label_blur_value_dynamic">Go letoba: %d</string>
+    <string name="toast_blur_applied_restarting">Go letoba %d go dirisitswe. Go simolola sesha...</string>
+    <string name="setting_show_album_art_in_list">Supa ditshwantsho tsa alebamo mo lenaneong</string>
+    <string name="theme_entry_cosmic_night_dark">Bosigo jwa Legodimo (Lentsho)</string>
+    <string name="theme_entry_morning_fog_light">Mouwane wa Mosong (Lesedi)</string>
+    <string name="theme_entry_green_harmony_light">Tumalano e Tala (Lesedi)</string>
+    <string name="theme_entry_green_harmony_dark">Tumalano e Tala (Lentsho)</string>
+    <string name="theme_entry_golden_dawn_light">Mahube a Gauta (Lesedi)</string>
+    <string name="theme_entry_deep_waters_dark">Metsi a a Boteng (Lentsho)</string>
+    <string name="social">Re sale morago!</string>
+    <string name="setting_theme_title">Moribo</string>
+    <string name="setting_theme_status_default">Ya Sesistimi</string>
+    <string name="setting_timer_title">Sebalamotlha sa Boroko</string>
+    <string name="setting_timer_status_off">E Timilwe</string>
+    <string name="title_podcasts">Podikase</string>
+    <string name="title_radio">Radiyo</string>
+
+    <string name="setting_language_title">Puo</string>
+    <string name="setting_playback_time_text">Nako ya go Tshameka</string>
+    <string name="setting_hidden_files_text">Difetleko tse di Fitlhilweng</string>
+    <string name="setting_recently_deleted_text">Tse di Ntshitsweng Bosheng</string>
+    <string name="setting_playback_settings_title">Diphetogo tsa go Tshameka</string>
+
+    <string name="setting_category_more">Tse Dingwe</string>
+
+    <string name="setting_version_info">Mofuta</string>
+
+    <string name="pref_category_appearance">Tebego</string>
+    <string name="pref_dark_mode_title">Modi o o Lefifi</string>
+    <string name="pref_dark_mode_summary">Ka boyone / Nako tsotlhe lesedi / Nako tsotlhe lefifi</string>
+    <string name="pref_category_links">Tshedimosetso e e Oketsegileng</string>
+    <string name="pref_other_apps_summary">Bona di-app tsa rona tse dingwe</string>
+    <string name="pref_privacy_summary">Bala pholisi ya rona ya sephiri</string>
+    <string name="pref_about_summary">Mofuta wa App le tshedimosetso</string>
+    <string name="pref_follow_summary">Re latele mo Telegram</string>
+    <string name="pref_version_title">Mofuta</string>
+
+    <string name="menu_donate">Ntshetsa Moneelo</string>
+    <string name="menu_settings">Diphetogo</string>
+    <string name="menu_other_apps">Di-App Tse Dingwe</string>
+    <string name="menu_privacy">Pholisi ya Sephiri</string>
+    <string name="menu_about">Ka ga App</string>
+    <string name="menu_follow">Re Latele mo Telegram</string>
+    <string name="title_activity_settings">Diphetogo</string>
+
+    <string name="cd_logo">Logo ya App</string>
+    <string name="cd_album_art">Setshwantsho sa Alebamo</string>
+    <string name="cd_more_options">Ditsela Tse Dingwe</string>
+    <string name="cd_previous">Pina e e Fetileng</string>
+    <string name="cd_play_pause">Tshameka / Khutsa</string>
+    <string name="cd_next">Pina e e Latelang</string>
+    <string name="loading">E ntse e laola...</string>
+    <string name="error_loading">Go paletswe go laola mmino.</string>
+    <string name="no_music_found">Ga go na mmino o o bonweng.</string>
+    <string name="permission_rationale">Go tlhokega tetla ya go tsena mo difaeleng go supa mmino.</string>
+    <string name="permission_denied_message">Tetla ya go tsena mo difaeleng tsa mmino e botlhokwa.</string>
+    <string name="channel_name">Go Tshameka Mmino</string>
+    <string name="channel_description">Ditemoso tsa go tshameka mmino kwa morago</string>
+    <string name="unknown_song">Pina e e Sa Itsegeng</string>
+    <string name="unknown_artist">Moopedi yo o Sa Itsegeng</string>
+
+    <string name="setting_theme_dialog_title">Tlhopha Moribo</string>
+    <string name="confirm">Dumellana</string>
+
+    <string name="theme_entry_system">Modi wa Sesebediswa (Default)</string>
+    <string name="theme_entry_light">Modi o o Lesedi</string>
+    <string name="theme_entry_dark">Modi o o Lefifi</string>
+    <string name="theme_entry_blue">Moribo o Motala wa Legodimo</string>
+    <string name="theme_entry_green">Moribo o Motala</string>
+    <string name="theme_entry_pink">Moribo o Pinki</string>
+    <string name="theme_entry_purple">Moribo o Purple</string>
+    <string name="theme_entry_orange">Moribo o Namune</string>
+    <string name="theme_entry_red">Moribo o Mohibidu</string>
+
+    <string name="notification_title">Mmino o a tshameka</string>
+    <string name="notification_text">Tirelo e a bereka</string>
+
+    <string name="theme_status_system">Ya Sesistimi</string>
+    <string name="theme_status_light">Lesedi</string>
+    <string name="theme_status_dark">Lefifi</string>
+    <string name="theme_status_blue">Botala jwa Legodimo</string>
+    <string name="theme_status_green">Botala</string>
+    <string name="theme_status_pink">Pinki</string>
+    <string name="theme_status_purple">Purple</string>
+    <string name="theme_status_orange">Namune</string>
+    <string name="theme_status_red">Bohibidu</string>
+
+    <string name="setting_share_app_title">Abelana ka App</string>
+    <string name="setting_feedback_title">Romela Kakgelo</string>
+    <string name="share_chooser_title">Abelana ka</string>
+    <string name="feedback_chooser_title">Romela email</string>
+    <string name="share_failed">Go paletswe go abelana.</string>
+    <string name="feedback_failed_no_app">Ga go na email app e e bonweng go romela kakgelo.</string>
+    <string name="feedback_failed_generic">Phoso fa go romelwa email.</string>
+    <string name="url_open_failed_no_app">Ga go na app e e bonweng go bula link e.</string>
+    <string name="url_open_failed_generic">Phoso fa go bulwa link.</string>
+
+    <string name="setting_version_info_dynamic">Mofuta %s</string>
+    <string name="setting_version_info_static">Mofuta</string>
+
+    <string name="playback_error_message">Phoso fa go tshamekwa mmino</string>
+
+    <string name="setting_timer_dialog_title">Sebalamotlha sa Boroko</string>
+    <string name="timer_hour_label">hrs</string>
+    <string name="timer_minute_label">min</string>
+    <string name="timer_set_button">Bea Nako</string>
+    <string name="timer_reset_button">Seta Gape</string>
+    <string name="cancel">Kgaotsa</string>
+
+    <string name="setting_playback_options_title">Ditsela tsa go Tshameka</string>
+    <string name="playback_option_play_with_others">Tshameka le di-app tse dingwe</string>
+    <string name="playback_option_gapless">Go tshameka go sa kgaotse</string>
+    <string name="playback_option_crossfade">Kopanya Dipina</string>
+    <string name="crossfade_value_seconds">%d sek</string>
+
+    <string name="search">Batla</string>
+    <string name="search_hint">Leina la pina, moopedi, kgotsa alebamo...</string>
+    <string name="sort">Rulaganya</string>
+
+    <string name="sort_title">Rulaganya Mmino</string>
+    <string name="sort_by_newest">Tse Diswa Pele</string>
+    <string name="sort_by_most_played">Tse di Tshamekilweng Gantsi</string>
+    <string name="sort_by_a_to_z">A go ya Z</string>
+    <string name="sort_by_duration">Ka Boleele jwa Pina</string>
+
+    <string name="title_home">Legae</string>
+    <string name="title_albums">Dialebamo</string>
+    <string name="title_online">Mo Maranyaneng</string>
+
+    <string name="favorites_description">Dipina tse o di ratang</string>
+    <string name="favorites_album_title">Tse di Rategang</string>
+    <string name="favorites_album_description">Dipina tse o di ratang</string>
+
+    <string name="cd_album_songs_list">Lenaane la dipina mo alebamong</string>
+
+    <string name="action_delete_song">Phimola pina</string>
+    <string name="action_share_song">Abelana ka pina</string>
+    <string name="action_set_as_ringtone">Dira modumo wa mogala</string>
+    <string name="action_add_to_favorites">Tsenya mo go tse di rategang</string>
+    <string name="action_remove_from_favorites">Ntsha mo go tse di rategang</string>
+    <string name="cd_song_options_delete">Phimola</string>
+    <string name="cd_song_options_share">Abelana</string>
+    <string name="cd_song_options_ringtone">Modumo wa Mogala</string>
+    <string name="cd_song_options_favorite">Tsenya/Ntsha mo go tse di rategang</string>
+
+    <string name="share_song_via">Abelana ka pina ka...</string>
+    <string name="no_app_to_share">Ga go na app e e siameng e e bonweng go abelana.</string>
+    <string name="error_sharing_song">Phoso fa go abelanwa ka pina.</string>
+
+    <string name="request_write_settings_permission">Letla go fetola diphetogo tsa sistimi go bea modumo wa mogala.</string>
+    <string name="write_settings_permission_denied">Tetla e ganetswe go bea modumo wa mogala.</string>
+    <string name="ringtone_file_not_found">Faele ya pina ga e a bonwa.</string>
+    <string name="set_as_ringtone_success">\'%1$s\' e beilwe jaaka modumo wa mogala.</string>
+    <string name="set_as_ringtone_failed">Phoso fa go bewang modumo wa mogala.</string>
+
+    <string name="delete_song_confirmation_title">Phimola Pina</string>
+    <string name="delete_song_confirmation_message">A o tiisitse gore o batla go phimola \'%1$s\' mo sesebedisweng?</string>
+    <string name="delete_song_success">\'%1$s\' e phimotswe ka katlego.</string>
+    <string name="delete_song_failed">Phoso fa go phimolwang \'%1$s\'.</string>
+    <string name="action_delete">Phimola</string>
+    <string name="action_cancel">Kgaotsa</string>
+
+    <string name="album_info_songs">%d dipina</string>
+
+    <string name="action_close_selection_mode">Tswala modi wa go tlhopha</string>
+    <string name="action_select_all">Tlhopha tsotlhe</string>
+    <string name="action_add_to_favorites_multiple">Tsenya mo go tse di rategang</string>
+    <string name="action_share_multiple">Abelana</string>
+    <string name="action_delete_multiple">Phimola</string>
+    <string name="selection_mode_title_selected">%d di tlhopilwe</string>
+
+    <string name="share_songs_via">Abelana ka dipina ka...</string>
+    <string name="delete_multiple_confirmation_title">Phimola Dipina</string>
+    <string name="delete_multiple_confirmation_message">A o tiisitse gore o batla go phimola dipina di le %d?</string>
+
+    <string name="action_select_items">Tlhopha dilwana</string>
+
+    <string name="action_back">Boela Morago</string>
+    <string name="cd_album_art_full">Setshwantsho se segolo sa alebamo</string>
+    <string name="action_playback_speed">Lobelo lwa go Tshameka</string>
+    <string name="action_sleep_timer">Sebalamotlha sa Boroko</string>
+    <string name="service_not_connected">Ga e a golagana le tirelo.</string>
+
+    <string name="action_repeat_one">Boaletsa (pina ya jaanong)</string>
+    <string name="action_repeat_all">Boaletsa (lenaane lotlhe)</string>
+    <string name="action_repeat_off">Boaletsa (e timilwe)</string>
+    <string name="action_shuffle_on">Tlhakanya (E Buletswe)</string>
+    <string name="action_shuffle_off">Tlhakanya (E Timilwe)</string>
+    <string name="deletion_confirmed_updating">Go phimola go dumetswe, lenaane le a ntšhwafadiwa...</string>
+    <string name="deletion_cancelled_or_error">Pina ga e a phimolwa (modirisi o kgaoditse/phoso).</string>
+    <string name="error_loading_queue_items">Go paletswe go laola dipina mo moleng.</string>
+    <string name="error_creating_media_items">Phoso fa go dirwang dilwana tsa mmino.</string>
+    <string name="error_restoring_queue_playback">Phoso fa go busediwang molao wa go tshameka.</string>
+    <string name="error_setting_playback_speed">Go paletswe go fetola lobelo lwa go tshameka.</string>
+    <string name="not_connected_error">Ga e a golagana le tirelo. Tsweetswee leka gape.</string>
+    <string name="error_setting_sleep_timer">Go paletswe go bea sebalamotlha sa boroko.</string>
+    <string name="sleep_timer_set_for_minutes">Sebalamotlha sa boroko se beilwe metsotso e le %1$d.</string>
+
+    <string name="connection_error_message">Go paletswe go golagana le tirelo ya go tshameka.</string>
+
+    <string name="notification_channel_name">Go Tshameka Mmino</string>
+    <string name="notification_channel_description">Seteishene sa ditemoso le dikonotroli tsa go tshameka mmino</string>
+
+    <string name="music_widget_description">Laola mmino go tswa mo sekirining sa gae</string>
+    <string name="widget_default_title">Leina la Pina</string>
+    <string name="widget_default_artist">Leina la Moopedi</string>
+
+    <string name="search_language_hint">Hwehwɛ kasa...</string>
+    <string name="select_language_title">Yi Kasa</string>
+    <string name="cd_language_flag">Kasa frankaa</string>
+    <string name="cd_language_selected">Kasa a wɔayi</string>
+    <string name="system_language">Sistɛm Kasa</string>
+    <string name="selected_language_prefix">Wɔayi: %1$s</string>
+    <string name="share_app_subject">Kyɛ %1$s App No</string>
+    <string name="feedback_subject">%1$s - Nsɛntitiriw</string>
+    <string name="sleep_timer_set_for_minutes_toast">Ɛbɛgyae wɔ simma %1$d mu</string>
+    <string name="sleep_timer_reset_toast">Wɔasan ahyehyɛ berɛ sɔhwɛ no</string>
+
+</resources>

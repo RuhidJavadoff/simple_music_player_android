@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Атта музыкальни плеер</string>
+
+    <string name="cd_donate">СагIа даккха</string>
+    <string name="cd_settings">Настройкаш</string>
+    <string name="title_podcasts">Подкаст</string>
+    <string name="title_radio">Радио</string>
+
+    <string name="cd_music_list">Музыкин список</string>
+
+    <string name="setting_theme_title">Тема</string>
+    <string name="setting_theme_status_default">Системан кеп</string>
+    <string name="setting_timer_title">Наб кхетаран таймер</string>
+    <string name="setting_timer_status_off">ДIаяйина</string>
+    <string name="cd_podcast_thumbnail">Подкастан сурт</string>
+    <string name="filter_all_sources">Дерриге а</string>
+    <string name="cd_blurred_background_art">ТIехьарчу планан сурт морса дина</string>
+    <string name="cd_rewind_10_seconds">10 секунд юха</string>
+    <string name="cd_forward_10_seconds">10 секунд хьалха</string>
+    <string name="cd_expand_player">Плейер шорбе</string>
+    <string name="cd_collapse_player">Плейер гулъе</string>
+    <string name="cd_open_in_browser">Браузерехь дIаелла</string>
+    <string name="unknown_title">ЦIе йоцуш</string>
+    <string name="online_player_notification_title">Онлайн плеер</string>
+    <string name="online_audio_notification_channel_name">Онлайн аудио дIахьажор</string>
+    <string name="online_audio_notification_channel_desc">Подкасташна а, радионна а фонтан аудио лакхаран сервис</string>
+    <string name="now_playing">ХIинца локхуш ду</string>
+    <string name="paused_playback">Паузехь</string>
+    <string name="action_play">Лакха</string>
+    <string name="action_pause">Пауза</string>
+    <string name="action_stop">Сацае</string>
+    <string name="error_url_not_found">Хьажораган URL ца карийна.</string>
+    <string name="error_no_app_to_open_link">ХIара хьажораг дIаелла атто йолуш приложени ца карийна.</string>
+    <string name="error_opening_link">Хьажораг дIауьллуш гIалат дели.</string>
+    <string name="message_no_podcasts_found">Цхьа а подкаст ца карийна.</string>
+    <string name="message_unknown_error">Ца девзаш гIалат дели. Дехар до, жимма тIаьхьа духа гIорта.</string>
+    <string name="share_audio_title">Аудио екъа</string>
+    <string name="error_no_app_for_sharing">Екъа атто йолуш приложени ца карийна.</string>
+    <string name="message_no_podcasts_found_for_query">\'%1$s\' цхьа а жамI ца карийна.</string>
+    <string name="radio_station_artwork_description">Радиостанцин сурт</string>
+    <string name="play_pause_button_description">Лакха я пауза кнопка</string>
+    <string name="message_no_radio_stations_found">Цхьа а радиостанци ца карийна</string>
+    <string name="play_this_station_description">ХIара станци лакха</string>
+    <string name="no_station_selected">Радио йац</string>
+    <string name="radio_notification_channel_name">Радио лакхар</string>
+    <string name="radio_notification_channel_desc">Радиостанцешна хааман канал</string>
+    <string name="unknown_radio_station">Ца евзаш йолу радиостанци</string>
+    <string name="unknown_broadcaster">Ца вевзаш волу дIахьажориг</string>
+    <string name="now_playing_radio">ХIинца локхуш (Радио)</string>
+    <string name="paused_radio">Радио сацийна</string>
+    <string name="radio_player_notification_title">Радио плеер</string>
+    <string name="buffering">чуйолуш...</string>
+    <string name="radio_is_playing">Радио локхуш ю</string>
+    <string name="radio_mini_player_default_title">Радио еса ю</string>
+    <string name="unknown_radio_station_name">ЦIе йоцуш</string>
+    <string name="setting_appearance_title">Куьцан нисдарш</string>
+    <string name="tab_themes">Теманаш</string>
+    <string name="tab_backgrounds">Фонаш</string>
+    <string name="cd_gallery_indicator">Галерейчура тIетоьхначу суьртан индикатор</string>
+    <string name="error_copying_image">Сурт копия ца дели</string>
+    <string name="error_opening_image_picker">Сурт харжарг дIа ца еллаели</string>
+    <string name="add_from_gallery">Галерейчура тIетоха</string>
+    <string name="setting_background_blur_label">Фонан морсалла</string>
+    <string name="setting_background_blur_description">Фонан суьртан морсаллин барам нисбе</string>
+    <string name="label_blur_value_dynamic">Морсалла: %d</string>
+    <string name="toast_blur_applied_restarting">Морсалла %d лерина. Юха йолайо...</string>
+    <string name="setting_show_album_art_in_list">Альбомийн суьрташ могӀарехь гайта</string>
+    <string name="theme_entry_cosmic_night_dark">Космосан буьйса (ТаьIна)</string>
+    <string name="theme_entry_morning_fog_light">Iуьйренан дохк (Сирла)</string>
+    <string name="theme_entry_green_harmony_light">Баьццара гармони (Сирла)</string>
+    <string name="theme_entry_green_harmony_dark">Баьццара гармони (ТаьIна)</string>
+    <string name="theme_entry_golden_dawn_light">Дешийн сатасар (Сирла)</string>
+    <string name="theme_entry_deep_waters_dark">КIорга хиш (ТаьIна)</string>
+    <string name="social">Тхоьца хила!</string>
+    <string name="setting_language_title">Мотт</string>
+    <string name="setting_playback_time_text">Локхуш йолу хан</string>
+    <string name="setting_hidden_files_text">Къайлаха файлаш</string>
+    <string name="setting_recently_deleted_text">Керла дIаяьхнарш</string>
+    <string name="setting_playback_settings_title">Локхуш йолчун настройкаш</string>
+
+    <string name="setting_category_more">Кхин а</string>
+
+    <string name="setting_version_info">Верси</string>
+
+    <string name="pref_category_appearance">Куц</string>
+    <string name="pref_dark_mode_title">Бодане режим</string>
+    <string name="pref_dark_mode_summary">Автоматически / Даим сирла / Даим бодане</string>
+    <string name="pref_category_links">ТIетухум хаам</string>
+    <string name="pref_other_apps_summary">Тхан кхин программаш евза</string>
+    <string name="pref_privacy_summary">Тхан къайлахаллин политика еша</string>
+    <string name="pref_about_summary">Программан верси а, хаамаш а</string>
+    <string name="pref_follow_summary">Telegram-чохь тхойх дIатух</string>
+    <string name="pref_version_title">Верси</string>
+
+    <string name="menu_donate">СагIа даккха</string>
+    <string name="menu_settings">Настройкаш</string>
+    <string name="menu_other_apps">Кхин программаш</string>
+    <string name="menu_privacy">Къайлахаллин политика</string>
+    <string name="menu_about">Программан хьокъехь</string>
+    <string name="menu_follow">Telegram-чохь тхойх дIатух</string>
+    <string name="title_activity_settings">Настройкаш</string>
+
+    <string name="cd_logo">Программан логотип</string>
+    <string name="cd_album_art">Альбоман сурт</string>
+    <string name="cd_more_options">Кхин а харжамаш</string>
+    <string name="cd_previous">Хьалхара эшар</string>
+    <string name="cd_play_pause">Лакха / Саца</string>
+    <string name="cd_next">Кхин эшар</string>
+    <string name="loading">Чуйолуш ю…</string>
+    <string name="error_loading">Эшарш чуяха ца елира.</string>
+    <string name="no_music_found">Эшар ца карий.</string>
+    <string name="permission_rationale">Эшарш гайта архив чуьра бакъо оьшу.</string>
+    <string name="permission_denied_message">Эшарийн файлшка бакъо ялар мехала ду.</string>
+    <string name="channel_name">Эшар локхуш</string>
+    <string name="channel_description">ТIехьа эшар локхуш хиларан хаамаш</string>
+    <string name="unknown_song">ЦIе йоцу эшар</string>
+    <string name="unknown_artist">ЦIе йоцу эшархо</string>
+
+    <string name="setting_theme_dialog_title">Тема харжа</string>
+    <string name="confirm">ЧIагIде</string>
+
+    <string name="theme_entry_system">Аппаратан режим (Дефолт)</string>
+    <string name="theme_entry_light">Сирла режим</string>
+    <string name="theme_entry_dark">Бодане режим</string>
+    <string name="theme_entry_blue">Сийна тема</string>
+    <string name="theme_entry_green">Баьццара тема</string>
+    <string name="theme_entry_pink">ЦIен-сийна тема</string>
+    <string name="theme_entry_purple">Шовданан тема</string>
+    <string name="theme_entry_orange">ЦIен-можа тема</string>
+    <string name="theme_entry_red">ЦIен тема</string>
+
+    <string name="notification_title">Эшар локхуш ю</string>
+    <string name="notification_text">Сервис болх беш ю</string>
+
+    <string name="theme_status_system">Системан кеп</string>
+    <string name="theme_status_light">Сирла</string>
+    <string name="theme_status_dark">Бодане</string>
+    <string name="theme_status_blue">Сийна</string>
+    <string name="theme_status_green">Баьццара</string>
+    <string name="theme_status_pink">ЦIен-сийна</string>
+    <string name="theme_status_purple">Шовданан</string>
+    <string name="theme_status_orange">ЦIен-можа</string>
+    <string name="theme_status_red">ЦIен</string>
+
+    <string name="setting_share_app_title">Программа екъа</string>
+    <string name="setting_feedback_title">Хьайн ойла язъе</string>
+    <string name="share_chooser_title">Кхузахь екъа</string>
+    <string name="feedback_chooser_title">E-mail язъе</string>
+    <string name="share_failed">Екъа ца елира.</string>
+    <string name="feedback_failed_no_app">Ойла язъян e-mail программа ца карий.</string>
+    <string name="feedback_failed_generic">E-mail язъеш гIалат делира.</string>
+    <string name="url_open_failed_no_app">ХIара ссылка дIаелла программа ца карий.</string>
+    <string name="url_open_failed_generic">Ссылка дIаеш гIалат делира.</string>
+
+    <string name="setting_version_info_dynamic">Верси %s</string>
+    <string name="setting_version_info_static">Верси</string>
+
+    <string name="playback_error_message">Эшар локхуш гIалат делира</string>
+
+    <string name="setting_timer_dialog_title">Наб кхетаран таймер</string>
+    <string name="timer_hour_label">сахьт</string>
+    <string name="timer_minute_label">мин</string>
+    <string name="timer_set_button">Хан хIоттае</string>
+    <string name="timer_reset_button">Юха хIоттае</string>
+    <string name="cancel">Цаоьшу</string>
+
+    <string name="setting_playback_options_title">Локхуш йолчун харжамаш</string>
+    <string name="playback_option_play_with_others">Кхин программашца лакха</string>
+    <string name="playback_option_gapless">Юкъара ца йолуш локхуш</string>
+    <string name="playback_option_crossfade">ТIе-кара лакхар</string>
+    <string name="crossfade_value_seconds">%d сек</string>
+
+    <string name="search">Лаха</string>
+    <string name="search_hint">Эшаран цIе, эшархо, я альбом...</string>
+    <string name="sort">Нисъе</string>
+
+    <string name="sort_title">Эшарш нисйе</string>
+    <string name="sort_by_newest">Керланаш хьалха</string>
+    <string name="sort_by_most_played">Дукхах лекхнарш</string>
+    <string name="sort_by_a_to_z">А-ра Я-лц</string>
+    <string name="sort_by_duration">Эшаран йохаллийца</string>
+
+    <string name="title_home">Коьрта агIо</string>
+    <string name="title_albums">Альбомаш</string>
+    <string name="title_online">Онлайн</string>
+
+    <string name="favorites_description">Хьан дукхаеза эшарш</string>
+    <string name="favorites_album_title">Дукхаезарш</string>
+    <string name="favorites_album_description">Хьан дукхаеза эшарш</string>
+
+    <string name="cd_album_songs_list">Альбом чохь йолу эшарийн список</string>
+
+    <string name="action_delete_song">Эшар дIаяккха</string>
+    <string name="action_share_song">Эшар екъа</string>
+    <string name="action_set_as_ringtone">Телефонан зIакар хIоттае</string>
+    <string name="action_add_to_favorites">Дукхаезаршна тIетоха</string>
+    <string name="action_remove_from_favorites">Дукхаезарш юкъара дIаяккха</string>
+    <string name="cd_song_options_delete">ДIаяккха</string>
+    <string name="cd_song_options_share">Екъа</string>
+    <string name="cd_song_options_ringtone">Телефонан зIакар</string>
+    <string name="cd_song_options_favorite">Дукхаезаршна тIетоха/дIаяккха</string>
+
+    <string name="share_song_via">Эшар кхузахь екъа...</string>
+    <string name="no_app_to_share">Екъа программа ца карий.</string>
+    <string name="error_sharing_song">Эшар екъаш гIалат делира.</string>
+
+    <string name="request_write_settings_permission">Телефонан зIакар хIотто системан настройкаш хийца бакъо ло.</string>
+    <string name="write_settings_permission_denied">Телефонан зIакар хIотто бакъо ца елира.</string>
+    <string name="ringtone_file_not_found">Эшаран файл ца карий.</string>
+    <string name="set_as_ringtone_success">\'%1$s\' телефонан зIакар хIоттийна.</string>
+    <string name="set_as_ringtone_failed">Телефонан зIакар хIоттош гIалат делира.</string>
+
+    <string name="delete_song_confirmation_title">Эшар ДIаяккха</string>
+    <string name="delete_song_confirmation_message">Баккъалла а \'%1$s\' аппаратра дIаяккха лаьий хьуна?</string>
+    <string name="delete_song_success">\'%1$s\' дика дIаяьккхина.</string>
+    <string name="delete_song_failed">\'%1$s\' дIаяккхаш гIалат делира.</string>
+    <string name="action_delete">ДIаяккха</string>
+    <string name="action_cancel">Цаоьшу</string>
+
+    <string name="album_info_songs">%d эшар</string>
+
+    <string name="action_close_selection_mode">Харжаран режим дIачIагIа</string>
+    <string name="action_select_all">Massа а харжа</string>
+    <string name="action_add_to_favorites_multiple">Дукхаезаршна тIетоха</string>
+    <string name="action_share_multiple">Екъа</string>
+    <string name="action_delete_multiple">ДIаяккха</string>
+    <string name="selection_mode_title_selected">%d хаьржина</string>
+
+    <string name="share_songs_via">Эшарш кхузахь екъа...</string>
+    <string name="delete_multiple_confirmation_title">Эшарш ДIаяха</string>
+    <string name="delete_multiple_confirmation_message">Баккъалла а %d эшар дIаяккха лаьий хьуна?</string>
+
+    <string name="action_select_items">Элементаш харжа</string>
+
+    <string name="action_back">Юха</string>
+    <string name="cd_album_art_full">Альбоман сурт (экран буьззина)</string>
+    <string name="action_playback_speed">Локхуш йолу сихалла</string>
+    <string name="action_sleep_timer">Наб кхетаран таймер</string>
+    <string name="service_not_connected">Сервисца зIе яц.</string>
+
+    <string name="action_repeat_one">Юхаяккха (хIинцалера эшар)</string>
+    <string name="action_repeat_all">Юхаяккха (массо список)</string>
+    <string name="action_repeat_off">Юхаяккха (дIаяйина)</string>
+    <string name="action_shuffle_on">Эешъян (Латтийна)</string>
+    <string name="action_shuffle_off">Эешъян (ДIаяйина)</string>
+    <string name="deletion_confirmed_updating">ДIаяккхар чIагIдина, список керла ю...</string>
+    <string name="deletion_cancelled_or_error">Эшар дIа ца яьккхира (лелочо ца дитира/гIалат).</string>
+    <string name="error_loading_queue_items">Очередяхь йолу эшарш чуяха ца елира.</string>
+    <string name="error_creating_media_items">Медиа элементаш еш гIалат делира.</string>
+    <string name="error_restoring_queue_playback">Локхуш йолу очередь юхаметтахIоттош гIалат делира.</string>
+    <string name="error_setting_playback_speed">Локхуш йолу сихалла хийца ца елира.</string>
+    <string name="not_connected_error">Сервисца зIе яц. Дехар до, юха гIо.</string>
+    <string name="error_setting_sleep_timer">Наб кхетаран таймер хIотто ца елира.</string>
+    <string name="sleep_timer_set_for_minutes">Наб кхетаран таймер %1$d минотанна хIоттийна.</string>
+
+    <string name="connection_error_message">Локхуш йолу сервисца зIе тоха ца елира.</string>
+
+    <string name="notification_channel_name">Эшар локхуш</string>
+    <string name="notification_channel_description">Эшар локхуш йолу контроль а, хаамаш а боккху канал</string>
+
+    <string name="music_widget_description">Хьайн коьрта экран тIера эшарш контроль е</string>
+    <string name="widget_default_title">Эшаран ЦIе</string>
+    <string name="widget_default_artist">Эшархочун ЦIе</string>
+
+    <string name="search_language_hint">Мотт лаха...</string>
+    <string name="select_language_title">Мотт харжа</string>
+    <string name="cd_language_flag">Меттан байракх</string>
+    <string name="cd_language_selected">Хаьржина мотт</string>
+    <string name="system_language">Системан мотт</string>
+    <string name="selected_language_prefix">Хаьржина: %1$s</string>
+    <string name="share_app_subject">%1$s программа екъа</string>
+    <string name="feedback_subject">%1$s - Хьайн ойла</string>
+    <string name="sleep_timer_set_for_minutes_toast">%1$d минот яьлча сацор ю</string>
+    <string name="sleep_timer_reset_toast">Таймер юхахIоттийна</string>
+
+</resources>

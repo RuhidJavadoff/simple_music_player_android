@@ -1,0 +1,21 @@
+<com.google.android.material.appbar.MaterialToolbar
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/material_toolbar"
+    android:layout_width="match_parent"
+    android:layout_height="?attr/actionBarSize"
+    style="?attr/toolbarStyle"
+    app:navigationIcon="@drawable/ic_logoa"
+    app:navigationIconTint="?attr/colorPrimary"
+    app:navigationContentDescription="@string/cd_logo">
+
+    <TextView
+        android:id="@+id/toolbar_quote_text"
+        style="@style/ToolbarQuoteTextStyle" android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start|center_vertical"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="70dp" tools:text="Musiqi ruhun qidasıdır." />
+
+</com.google.android.material.appbar.MaterialToolbar>

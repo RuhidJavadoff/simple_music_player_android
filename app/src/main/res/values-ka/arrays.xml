@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="dark_mode_entries">
+        <item>Sistemə uyğun</item>
+        <item>Açıq Rejim</item>
+        <item>Tünd Rejim</item>
+    </string-array>
+    <string-array name="dark_mode_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <string-array name="theme_color_entries">
+        <item>Cihaz Rejimi (Default)</item> <item>Açıq Rejim</item> <item>Tünd Rejim</item> <item>Mavi Tema</item>
+        <item>Yaşıl Tema</item>
+        <item>Çəhrayı/Magenta Tema</item>
+        <item>Bənövşəyi Tema</item>
+        <item>Narıncı Tema</item>
+        <item>Qırmızı Tema</item>
+    </string-array>
+
+    <string-array name="theme_color_values">
+        <item>system</item> <item>light</item> <item>dark</item> <item>blue</item>   <item>green</item>  <item>pink</item>   <item>purple</item> <item>orange</item> <item>red</item>    </string-array>
+//maraqli hisse
+    <string-array name="music_quotes_or_facts">
+        <item>მუსიკა სულის საზრდოა.</item>
+        <item>ერთი სიმღერა ათას სიტყვას უდრის.</item>
+        <item>ცხოვრება მუსიკის გარეშე შეცდომა იქნებოდა. - ნიცშე</item>
+        <item>ნოტებს შორის სიჩუმეც მუსიკაა.</item>
+        <item>აღმოაჩინე ახალი ჟანრი დღეს!</item>
+        <item>პოპ-მუსიკა 1950-იან წლებში წარმოიშვა.</item>
+        <item>მსოფლიოში ყველაზე გაყიდვადი ალბომი მაიკლ ჯექსონის "Thriller"-ია.</item>
+        <item>აიგюн კაზიმოვა – აზერბაიჯანის დივა.</item>
+        <item>ვინ არის პასტერი, ვინ არის ყაზანარი?</item> <item>რესპექტ ეპი – ბაქოს რეპის ხმა.</item>
+        <item>ბრილიანტი – სცენის ელეგანტური ენერგია.</item>
+        <item>მირი იუსიფი – ხმა, რომელმაც რეგი ბაქოში ჩამოიტანა.</item>
+        <item>როია – გრძნობის რიტმი.</item>
+        <item>"ბაქო რეპი" – ქუჩის სული მიკროფონში.</item>
+        <item>სევდა – რომანტიკის სიმბოლო.</item>
+        <item>ჩინგიზ მუსტაფაევი – ხმა, რომელიც გიტარით საუბრობს.</item>
+        <item>"აზერბაიჯანული მუსიკა – მუღამისა და თანამედროვეობის სინთეზი."</item>
+        <item>ბიონსე – მსოფლიო სცენის დედოფალი.</item>
+        <item>ემინემი – მიკროფონის ოსტატი.</item>
+        <item>K-pop – მელოდია, რომელიც ცეკვად გადაიქცა.</item>
+        <item>ედ შირანი – გიტარით დაწერილი ემოციები.</item>
+        <item>ბილი აილიში – ექო სიჩუმეში.</item>
+        <item>შაკირა – რიტმი ლათინურ სისხლშია.</item>
+        <item>რიანა – ტალღა ბარბადოსიდან მსოფლიოსკენ.</item>
+        <item>ტრევის სკოტი – აფეთქების ეფექტი სცენაზე.</item>
+        <item>ადელი – გატეხილი გულების ჰიმნი.</item>
+        <item>მუსიკა – სამყაროს საერთო ენა.</item>
+        <item>ნუსრატ ფატე ალი ხანი – ყავალის მუსიკის სული.</item>
+        <item>რუნა ლაილა – ბენგალური და ჰინდის სამყაროს ლეგენდა.</item>
+        <item>ანჟელიკ კიჯო – აფრიკული სცენის ხმა.</item>
+        <item>იუსუ ნ’დური – ხმა სენეგალში, სიმბოლო მსოფლიოში.</item>
+        <item>უმუ სანგარე – მალის მუსიკის დედოფალი.</item>
+        <item>დიماش კუდაიბერგენი – ყაზახური ვოკალური ფენომენი.</item>
+        <item>მუნისა რიზაევა – უზბეკური პოპ-მუსიკის სახე.</item>
+        <item>სევარა ნაზარხანი – ელექტრო-მუღამი და ეროვნული ზღაპარი.</item>
+        <item>ალა პუგაჩოვა – სსრკ-ს მუსიკის ლეგენდა.</item>
+        <item>Miyagi &amp; Andy Panda – რუსული რეპისა და ურბანული სცენის პიონერები.</item>
+
+    </string-array>
+
+</resources>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="dark_mode_entries">
+        <item>Sistemə uyğun</item>
+        <item>Açıq Rejim</item>
+        <item>Tünd Rejim</item>
+    </string-array>
+    <string-array name="dark_mode_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <string-array name="theme_color_entries">
+        <item>Cihaz Rejimi (Default)</item> <item>Açıq Rejim</item> <item>Tünd Rejim</item> <item>Mavi Tema</item>
+        <item>Yaşıl Tema</item>
+        <item>Çəhrayı/Magenta Tema</item>
+        <item>Bənövşəyi Tema</item>
+        <item>Narıncı Tema</item>
+        <item>Qırmızı Tema</item>
+    </string-array>
+
+    <string-array name="theme_color_values">
+        <item>system</item> <item>light</item> <item>dark</item> <item>blue</item>   <item>green</item>  <item>pink</item>   <item>purple</item> <item>orange</item> <item>red</item>    </string-array>
+//maraqli hisse
+    <string-array name="music_quotes_or_facts">
+        <item>Музыка - пища для души.</item>
+        <item>Одна песня стоит тысячи слов.</item>
+        <item>Жизнь без музыки была бы ошибкой. - Ницше</item>
+        <item>Тишина между нотами - это тоже музыка.</item>
+        <item>Откройте для себя новый жанр сегодня!</item>
+        <item>Поп-музыка зародилась в 1950-х годах.</item>
+        <item>Самый продаваемый альбом в мире - "Thriller" Майкла Джексона.</item>
+        <item>Айгюн Кязимова – дива Азербайджана.</item>
+        <item>Кто такой Пастер, кто такой Казанар?</item> <item>Респект Эпи – голос бакинского рэпа.</item>
+        <item>Бриллиант – утонченная энергия сцены.</item>
+        <item>Мири Юсиф – голос, принесший регги в Баку.</item>
+        <item>Роя – ритм эмоций.</item>
+        <item>"Бакинский рэп" – дух улиц у микрофона.</item>
+        <item>Севда – символ романтики.</item>
+        <item>Чингиз Мустафаев – голос, говорящий на гитаре.</item>
+        <item>"Азербайджанская музыка – синтез мугама и современности."</item>
+        <item>Бейонсе – королева мировой сцены.</item>
+        <item>Эминем – мастер микрофона.</item>
+        <item>K-pop – мелодия, превращенная в танец.</item>
+        <item>Эд Ширан – эмоции, написанные гитарой.</item>
+        <item>Билли Айлиш – эхо в тишине.</item>
+        <item>Шакира – ритм в латинской крови.</item>
+        <item>Рианна – волна с Барбадоса на весь мир.</item>
+        <item>Трэвис Скотт – эффект взрыва на сцене.</item>
+        <item>Адель – гимн разбитых сердец.</item>
+        <item>Музыка – общий язык мира.</item>
+        <item>Нусрат Фатех Али Хан – душа музыки Каввали.</item>
+        <item>Руна Лайла – легенда бенгальского и индийского мира.</item>
+        <item>Анжелика Киджо – голос африканской сцены.</item>
+        <item>Юссу Н’Дур – голос в Сенегале, символ в мире.</item>
+        <item>Уму Сангаре – королева малийской музыки.</item>
+        <item>Димаш Кудайберген – казахский вокальный феномен.</item>
+        <item>Муниса Ризаева – лицо узбекской поп-музыки.</item>
+        <item>Севара Назархан – электро-мугам и национальная сказка.</item>
+        <item>Алла Пугачёва – легенда советской музыки.</item>
+        <item>Miyagi &amp; Andy Panda – пионеры российской рэп и урбан сцены.</item>
+
+
+    </string-array>
+
+</resources>

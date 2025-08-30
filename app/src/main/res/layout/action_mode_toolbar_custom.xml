@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="?attr/actionBarSize"
+    android:background="?attr/colorSurfaceContainerHigh"
+    android:elevation="4dp">
+
+    <ImageButton
+        android:id="@+id/btn_action_mode_close"
+        android:layout_width="?attr/actionBarSize"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/action_close_selection_mode"
+        android:padding="12dp"
+        android:src="@drawable/ic_close"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:tint="?attr/colorControlNormal" />
+
+    <TextView
+        android:id="@+id/txt_select_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:textAppearance="?attr/textAppearanceTitleMedium"
+        android:textColor="?attr/colorOnSurface"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/btn_action_mode_select_all"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btn_action_mode_select_all"
+        tools:text="(3)"
+        tools:visibility="visible"/>
+
+    <ImageButton
+        android:id="@+id/btn_action_mode_select_all"
+        android:layout_width="?attr/actionBarSize"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/action_select_all"
+        android:padding="12dp"
+        android:src="@drawable/ic_select_all"
+        app:layout_constraintStart_toEndOf="@id/txt_select_count" app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:tint="?attr/colorControlNormal" />
+
+    <ImageButton
+        android:id="@+id/btn_action_mode_delete"
+        android:layout_width="?attr/actionBarSize"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/action_delete_multiple"
+        android:padding="12dp"
+        android:src="@drawable/ic_delete"
+        app:layout_constraintStart_toEndOf="@id/btn_action_mode_select_all" app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:tint="?attr/colorControlNormal" />
+
+    <ImageButton
+        android:id="@+id/btn_action_mode_share"
+        android:layout_width="?attr/actionBarSize"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/action_share_multiple"
+        android:padding="12dp"
+        android:src="@drawable/ic_share"
+        app:layout_constraintStart_toEndOf="@id/btn_action_mode_delete" app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:tint="?attr/colorControlNormal" />
+
+    <ImageButton
+        android:id="@+id/btn_action_mode_add_favorites"
+        android:layout_width="?attr/actionBarSize"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/action_add_to_favorites_multiple"
+        android:padding="12dp"
+        android:src="@drawable/ic_favorite_add_multiple"
+        app:layout_constraintStart_toEndOf="@id/btn_action_mode_share" app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:tint="?attr/colorControlNormal" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

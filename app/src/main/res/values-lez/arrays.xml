@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="dark_mode_entries">
+        <item>Системадинвал</item>
+        <item>Эквдин режим</item>
+        <item>МичIи режим</item>
+    </string-array>
+    <string-array name="dark_mode_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <string-array name="theme_color_entries">
+        <item>Аппаратдин режим (Дефолт)</item>
+        <item>Эквдин режим</item>
+        <item>МичIи режим</item>
+        <item>ЦIару тема</item>
+        <item>Къацу тема</item>
+        <item>Яргъируьн/Маджента тема</item>
+        <item>Меневшеи тема</item>
+        <item>Наринждин тема</item>
+        <item>Яру тема</item>
+    </string-array>
+    <string-array name="theme_color_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+        <item>blue</item>
+        <item>green</item>
+        <item>pink</item>
+        <item>purple</item>
+        <item>orange</item>
+        <item>red</item>
+    </string-array>
+
+    //maraqli hisse
+    <string-array name="music_quotes_or_facts">
+        <item>Музыка руьгьдин тIуьн я.</item>
+        <item>Са мани агъзур гафунин къимет авайди я.</item>
+        <item>Музыка авачир уьмуьр гъалатI тир. - Ницше</item>
+        <item>Нотайрин арада авай секинвални музыка я.</item>
+        <item>Исятда цIийи жанр ахтармиш!</item>
+        <item>Поп-музыка 1950-й йисара арадал атана.</item>
+        <item>Дуьньяда виридалайни гзаф маса ганвай альбом Майкл Джексонан "Thriller" я.</item>
+        <item>Айгюн Казимова – Азербайжандин дива я.</item>
+        <item>Пастер вуж я, Къазанар вуж я?</item>
+        <item>Респект Эпи – Бакудин рэпдин ван я.</item>
+        <item>Бриллиант – сегьнедин назик энергия я.</item>
+        <item>Мири Юсиф – Регги Бакудиз гъайи ван.</item>
+        <item>Роя – гьиссерин ритм я.</item>
+        <item>"Бакудин Рэп" – микрофонда куьчедин руьгь.</item>
+        <item>Севда – романтикадин лишан я.</item>
+        <item>Чингиз Мустафаев – гитарадалди рахазвай ван.</item>
+        <item>"Азербайжандин музыка – мугъамдинни цIийивилин садвал."</item>
+        <item>Бейонсе – дуьньядин сегьнедин паччагь я.</item>
+        <item>Эминем – микрофондин устIар я.</item>
+        <item>K-pop – кьуьлуьз элкъвей макьам.</item>
+        <item>Эд Ширан – гитарадалди кхьенвай гьиссерар.</item>
+        <item>Билли Айлиш – секинвиле авай акси-сада.</item>
+        <item>Шакира – ритм Латин ивида ава.</item>
+        <item>Рианна – Барбадосдай дуьньядиз лепе.</item>
+        <item>Трэвис Скотт – сегьнеда хъиткьинрин эффект.</item>
+        <item>Адель – хайи рикIерин гимн.</item>
+        <item>Музыка – дуьньядин умуми чIал я.</item>
+        <item>Нусрат Фатех Али Хан – Къаввали музыкадин руьгь.</item>
+        <item>Руна Лайла – Бенгалдинни Гьиндистандин дуьньядин легенда.</item>
+        <item>Анжелик Киджо – Африкадин сегьнедин ван.</item>
+        <item>Юссу Н’Дур – Сенегалда ван, дуьньяда лишан.</item>
+        <item>Уму Сангаре – Малидин музыкадин паччагь.</item>
+        <item>Димаш Кудайберген – Къазахстадин вокалдин феномен.</item>
+        <item>Муниса Ризаева – Узбекистандин поп-музыкадин чин.</item>
+        <item>Севара Назархан – электро-мугъамни милли мах.</item>
+        <item>Алла Пугачёва – СССР-дин музыкадин легенда.</item>
+        <item>Miyagi &amp; Andy Panda – Урусатдин рэпдинни шегьердин сегьнедин рехъ къалурзавайбур.</item>
+
+    </string-array>
+
+</resources>

@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Choseweretsa Nyimbo Chosavuta</string>
+
+    <string name="cd_donate">Perekani Thandizo</string>
+    <string name="cd_settings">Zokonda</string>
+
+    <string name="cd_music_list">Mndandanda wa Nyimbo</string>
+    <string name="title_podcasts">Podikasti</string>
+    <string name="title_radio">Wailesi</string>
+    <string name="cd_podcast_thumbnail">Chithunzi cha podcast</string>
+    <string name="filter_all_sources">Zonse</string>
+    <string name="cd_blurred_background_art">Chithunzi chakumbuyo chosawoneka bwino</string>
+    <string name="cd_rewind_10_seconds">Bwezerani masekondi 10</string>
+    <string name="cd_forward_10_seconds">Pititsani masekondi 10</string>
+    <string name="cd_expand_player">Kukulitsa chosewerera</string>
+    <string name="cd_collapse_player">Chepetsa chosewerera</string>
+    <string name="cd_open_in_browser">Tsegulani mu msakatuli</string>
+    <string name="unknown_title">Palibe mutu</string>
+    <string name="online_player_notification_title">Chosewerera pa intaneti</string>
+    <string name="online_audio_notification_channel_name">Mtsinje wa Audio pa intaneti</string>
+    <string name="online_audio_notification_channel_desc">Ntchito yosewerera mawu kumbuyo kwa ma podcast ndi wailesi</string>
+    <string name="now_playing">Ikusewera tsopano</string>
+    <string name="paused_playback">Yayimitsidwa</string>
+    <string name="action_play">Sewerani</string>
+    <string name="action_pause">Imani pang\'ono</string>
+    <string name="action_stop">Imani</string>
+    <string name="error_url_not_found">Ulalo wa linki sunapezeke.</string>
+    <string name="error_no_app_to_open_link">Palibe pulogalamu yoyenera yotsegulira linkiyi.</string>
+    <string name="error_opening_link">Pali cholakwika potsegula linki.</string>
+    <string name="message_no_podcasts_found">Palibe ma podcast omwe anapezeka.</string>
+    <string name="message_unknown_error">Pali cholakwika chosadziwika. Chonde yesaninso nthawi ina.</string>
+    <string name="share_audio_title">Gawani Audio</string>
+    <string name="error_no_app_for_sharing">Palibe pulogalamu yoyenera yogawana.</string>
+    <string name="message_no_podcasts_found_for_query">Palibe zotsatira za \'%1$s\'.</string>
+    <string name="radio_station_artwork_description">Chithunzi cha wailesi</string>
+    <string name="play_pause_button_description">Batani la Sewerani kapena Imani pang\'ono</string>
+    <string name="message_no_radio_stations_found">Palibe mawailesi omwe anapezeka</string>
+    <string name="play_this_station_description">Sewerani wailesiyi</string>
+    <string name="no_station_selected">Palibe wailesi</string>
+    <string name="radio_notification_channel_name">Kusewera Wailesi</string>
+    <string name="radio_notification_channel_desc">Njira yodziwitsira za mawailesi</string>
+    <string name="unknown_radio_station">Wailesi Yosadziwika</string>
+    <string name="unknown_broadcaster">Wowulutsa Wosadziwika</string>
+    <string name="now_playing_radio">Ikusewera Tsopano (Wailesi)</string>
+    <string name="paused_radio">Wailesi Yayimitsidwa</string>
+    <string name="radio_player_notification_title">Chosewerera Wailesi</string>
+    <string name="buffering">ikukweza...</string>
+    <string name="radio_is_playing">Wailesi ikusewera</string>
+    <string name="radio_mini_player_default_title">Wailesi ilibe kanthu</string>
+    <string name="unknown_radio_station_name">Yopanda mutu</string>
+    <string name="setting_appearance_title">Makonda Akuwonekedwe</string>
+    <string name="tab_themes">Mitu</string>
+    <string name="tab_backgrounds">Zithunzi Zakumbuyo</string>
+    <string name="cd_gallery_indicator">Chizindikiro cha chithunzi chowonjezedwa kuchokera ku gallery</string>
+    <string name="error_copying_image">Sizinatheke kukopera chithunzi</string>
+    <string name="error_opening_image_picker">Sizinatheke kutsegula chosankha chithunzi</string>
+    <string name="add_from_gallery">Onjezani kuchokera ku Gallery</string>
+    <string name="setting_background_blur_label">Kusawoneka Bwino kwa Kumbuyo</string>
+    <string name="setting_background_blur_description">Sinthani mlingo wakusawoneka bwino kwa chithunzi chakumbuyo</string>
+    <string name="label_blur_value_dynamic">Kusawoneka bwino: %d</string>
+    <string name="toast_blur_applied_restarting">Kusawoneka bwino kwakhazikitsidwa ngati %d. Kuyambiransanso...</string>
+    <string name="setting_show_album_art_in_list">Onetsani zithunzi za nyimbo pamndandanda</string>
+    <string name="theme_entry_cosmic_night_dark">Usiku Wamumlengalenga (Mdima)</string>
+    <string name="theme_entry_morning_fog_light">Nkhungu Yam\'mawa (Yowala)</string>
+    <string name="theme_entry_green_harmony_light">Mgwirizano Wobiriwira (Yowala)</string>
+    <string name="theme_entry_green_harmony_dark">Mgwirizano Wobiriwira (Mdima)</string>
+    <string name="theme_entry_golden_dawn_light">Mbandakucha Wagolide (Yowala)</string>
+    <string name="theme_entry_deep_waters_dark">Madzi Akuya (Mdima)</string>
+    <string name="social">Titsatireni!</string>
+    <string name="setting_theme_title">Mutu</string>
+    <string name="setting_theme_status_default">Zadongosolo</string>
+    <string name="setting_timer_title">Nthawi Yogona</string>
+    <string name="setting_timer_status_off">Yazimitsidwa</string>
+
+    <string name="setting_language_title">Chilankhulo</string>
+    <string name="setting_playback_time_text">Nthawi Yosewerera</string>
+    <string name="setting_hidden_files_text">Mafayilo Obisika</string>
+    <string name="setting_recently_deleted_text">Zomwe Zachotsedwa Posachedwa</string>
+    <string name="setting_playback_settings_title">Zokonda Zosewerera</string>
+
+    <string name="setting_category_more">Zambiri</string>
+
+    <string name="setting_version_info">Mtundu</string>
+
+    <string name="pref_category_appearance">Maonekedwe</string>
+    <string name="pref_dark_mode_title">Njira Yamdima</string>
+    <string name="pref_dark_mode_summary">Zokha / Nthawi zonse kuwala / Nthawi zonse mdima</string>
+    <string name="pref_category_links">Zambiri Zokhudza</string>
+    <string name="pref_other_apps_summary">Onani mapulogalamu athu ena</string>
+    <string name="pref_privacy_summary">Werengani malamulo athu achinsinsi</string>
+    <string name="pref_about_summary">Mtundu wa pulogalamu ndi zambiri</string>
+    <string name="pref_follow_summary">Titsatireni pa Telegram</string>
+    <string name="pref_version_title">Mtundu</string>
+
+    <string name="menu_donate">Perekani Thandizo</string>
+    <string name="menu_settings">Zokonda</string>
+    <string name="menu_other_apps">Mapulogalamu Ena</string>
+    <string name="menu_privacy">Malamulo Achinsinsi</string>
+    <string name="menu_about">Zokhudza Pulogalamu</string>
+    <string name="menu_follow">Titsatireni pa Telegram</string>
+    <string name="title_activity_settings">Zokonda</string>
+
+    <string name="cd_logo">Chizindikiro cha Pulogalamu</string>
+    <string name="cd_album_art">Chithunzi cha Album</string>
+    <string name="cd_more_options">Zosankha Zambiri</string>
+    <string name="cd_previous">Nyimbo Yammbuyo </string>
+    <string name="cd_play_pause">Sewerani / Imitsani</string>
+    <string name="cd_next">Nyimbo Yotsatira</string>
+    <string name="loading">Kukweza...</string>
+    <string name="error_loading">Kulephera kukweza nyimbo.</string>
+    <string name="no_music_found">Palibe nyimbo yomwe yapezeka.</string>
+    <string name="permission_rationale">Chilolezo chofikira posungira ndichofunikira kuwonetsa nyimbo.</string>
+    <string name="permission_denied_message">Chilolezo chofikira mafayilo anyimbo ndichofunikira.</string>
+    <string name="channel_name">Kuseweretsa Nyimbo</string>
+    <string name="channel_description">Zidziwitso zakusewerera nyimbo kumbuyo</string>
+    <string name="unknown_song">Nyimbo Yosadziwika</string>
+    <string name="unknown_artist">Woyimba Wosadziwika</string>
+
+    <string name="setting_theme_dialog_title">Sankhani Mutu</string>
+    <string name="confirm">Tsimikizani</string>
+
+    <string name="theme_entry_system">Njira ya Chipangizo (Yokhazikika)</string>
+    <string name="theme_entry_light">Njira Yowala</string>
+    <string name="theme_entry_dark">Njira Yamdima</string>
+    <string name="theme_entry_blue">Mutu Wa Buluu</string>
+    <string name="theme_entry_green">Mutu Wobiriwira</string>
+    <string name="theme_entry_pink">Mutu Wa Pinki</string>
+    <string name="theme_entry_purple">Mutu Wa Pepo</string>
+    <string name="theme_entry_orange">Mutu Wa Lalanje</string>
+    <string name="theme_entry_red">Mutu Wofiira</string>
+
+    <string name="notification_title">Nyimbo ikusewera</string>
+    <string name="notification_text">Ntchito ikugwira</string>
+
+    <string name="theme_status_system">Zadongosolo</string>
+    <string name="theme_status_light">Kuwala</string>
+    <string name="theme_status_dark">Mdima</string>
+    <string name="theme_status_blue">Buluu</string>
+    <string name="theme_status_green">Biriwira</string>
+    <string name="theme_status_pink">Pinki</string>
+    <string name="theme_status_purple">Pepo</string>
+    <string name="theme_status_orange">Lalanje</string>
+    <string name="theme_status_red">Fiira</string>
+
+    <string name="setting_share_app_title">Gawani Pulogalamu</string>
+    <string name="setting_feedback_title">Tumizani Ndemanga</string>
+    <string name="share_chooser_title">Gawani kudzera</string>
+    <string name="feedback_chooser_title">Tumizani imelo</string>
+    <string name="share_failed">Kulephera kugawana.</string>
+    <string name="feedback_failed_no_app">Palibe pulogalamu ya imelo yomwe yapezeka yotumizira ndemanga.</string>
+    <string name="feedback_failed_generic">Zolakwika potumiza imelo.</string>
+    <string name="url_open_failed_no_app">Palibe pulogalamu yomwe yapezeka yotsegula ulalo uwu.</string>
+    <string name="url_open_failed_generic">Zolakwika potsegula ulalo.</string>
+
+    <string name="setting_version_info_dynamic">Mtundu %s</string>
+    <string name="setting_version_info_static">Mtundu</string>
+
+    <string name="playback_error_message">Zolakwika poseweretsa nyimbo</string>
+
+    <string name="setting_timer_dialog_title">Nthawi Yogona</string>
+    <string name="timer_hour_label">maola</string>
+    <string name="timer_minute_label">mphindi</string>
+    <string name="timer_set_button">Khazikitsani Nthawi</string>
+    <string name="timer_reset_button">Khazikitsaninso</string>
+    <string name="cancel">Letsani</string>
+
+    <string name="setting_playback_options_title">Zosankha Zosewerera</string>
+    <string name="playback_option_play_with_others">Sewerani ndi mapulogalamu ena</string>
+    <string name="playback_option_gapless">Kusewerera kopanda mipata</string>
+    <string name="playback_option_crossfade">Kulumikiza Nyimbo</string>
+    <string name="crossfade_value_seconds">%d sek</string>
+
+    <string name="search">Sakani</string>
+    <string name="search_hint">Mutu wa nyimbo, woyimba, kapena album...</string>
+    <string name="sort">Dongosolani</string>
+
+    <string name="sort_title">Dongosolani Nyimbo</string>
+    <string name="sort_by_newest">Zatsopano Poyamba</string>
+    <string name="sort_by_most_played">Zomwe Zidaseweredwa Kwambiri</string>
+    <string name="sort_by_a_to_z">A mpaka Z</string>
+    <string name="sort_by_duration">Ndi Kutalika kwa Nyimbo</string>
+
+    <string name="title_home">Kunyumba</string>
+    <string name="title_albums">Maalbamu</string>
+    <string name="title_online">Pa Intaneti</string>
+
+    <string name="favorites_description">Nyimbo zomwe mumakonda</string>
+    <string name="favorites_album_title">Zokondedwa</string>
+    <string name="favorites_album_description">Nyimbo zomwe mumakonda</string>
+
+    <string name="cd_album_songs_list">Mndandanda wa nyimbo mu album</string>
+
+    <string name="action_delete_song">Chotsani nyimbo</string>
+    <string name="action_share_song">Gawani nyimbo</string>
+    <string name="action_set_as_ringtone">Khazikitsani ngati nyimbo yolira</string>
+    <string name="action_add_to_favorites">Onjezani ku zokondedwa</string>
+    <string name="action_remove_from_favorites">Chotsani ku zokondedwa</string>
+    <string name="cd_song_options_delete">Chotsani</string>
+    <string name="cd_song_options_share">Gawani</string>
+    <string name="cd_song_options_ringtone">Nyimbo Yolira</string>
+    <string name="cd_song_options_favorite">Onjezani/Chotsani ku zokondedwa</string>
+
+    <string name="share_song_via">Gawani nyimbo kudzera...</string>
+    <string name="no_app_to_share">Palibe pulogalamu yoyenera yomwe yapezeka yogawana.</string>
+    <string name="error_sharing_song">Zolakwika pogawana nyimbo.</string>
+
+    <string name="request_write_settings_permission">Lolani kusintha makonda adongosolo kuti mukhazikitse nyimbo yolira.</string>
+    <string name="write_settings_permission_denied">Chilolezo chakhazikitsa nyimbo yolira chakanidwa.</string>
+    <string name="ringtone_file_not_found">Fayilo ya nyimbo sinapezeke.</string>
+    <string name="set_as_ringtone_success">\'%1$s\' yakhazikitsidwa ngati nyimbo yolira.</string>
+    <string name="set_as_ringtone_failed">Zolakwika pokhazikitsa nyimbo yolira.</string>
+
+    <string name="delete_song_confirmation_title">Chotsani Nyimbo</string>
+    <string name="delete_song_confirmation_message">Kodi mukutsimikiza kuti mukufuna kuchotsa \'%1$s\' pa chipangizo?</string>
+    <string name="delete_song_success">\'%1$s\' yachotsedwa bwino.</string>
+    <string name="delete_song_failed">Zolakwika pochotsa \'%1$s\'.</string>
+    <string name="action_delete">Chotsani</string>
+    <string name="action_cancel">Letsani</string>
+
+    <string name="album_info_songs">%d nyimbo</string>
+
+    <string name="action_close_selection_mode">Tsekani njira yosankha</string>
+    <string name="action_select_all">Sankhani zonse</string>
+    <string name="action_add_to_favorites_multiple">Onjezani ku zokondedwa</string>
+    <string name="action_share_multiple">Gawani</string>
+    <string name="action_delete_multiple">Chotsani</string>
+    <string name="selection_mode_title_selected">%d zasankhidwa</string>
+
+    <string name="share_songs_via">Gawani nyimbo kudzera...</string>
+    <string name="delete_multiple_confirmation_title">Chotsani Nyimbo</string>
+    <string name="delete_multiple_confirmation_message">Kodi mukutsimikiza kuti mukufuna kuchotsa nyimbo %d?</string>
+
+    <string name="action_select_items">Sankhani zinthu</string>
+
+    <string name="action_back">Bwererani</string>
+    <string name="cd_album_art_full">Chithunzi chonse cha album</string>
+    <string name="action_playback_speed">Liwiro losewerera</string>
+    <string name="action_sleep_timer">Nthawi Yogona</string>
+    <string name="service_not_connected">Sanalumikizidwe ku ntchito.</string>
+
+    <string name="action_repeat_one">Bwerezani (nyimbo yamakono)</string>
+    <string name="action_repeat_all">Bwerezani (mndandanda wonse)</string>
+    <string name="action_repeat_off">Bwerezani (yazimitsidwa)</string>
+    <string name="action_shuffle_on">Sakanizani (Yayatswidwa)</string>
+    <string name="action_shuffle_off">Sakanizani (Yazimitsidwa)</string>
+    <string name="deletion_confirmed_updating">Kuchotsa kwatsimikiziridwa, mndandanda ukusinthidwa...</string>
+    <string name="deletion_cancelled_or_error">Nyimbo siinachotsedwe (wogwiritsa ntchito waletsa/zolakwika).</string>
+    <string name="error_loading_queue_items">Kulephera kukweza nyimbo pamzere.</string>
+    <string name="error_creating_media_items">Zolakwika popanga zinthu zanyimbo.</string>
+    <string name="error_restoring_queue_playback">Zolakwika pobwezeretsa mzere wosewerera.</string>
+    <string name="error_setting_playback_speed">Kulephera kusintha liwiro losewerera.</string>
+    <string name="not_connected_error">Sanalumikizidwe ku ntchito. Chonde yesaninso.</string>
+    <string name="error_setting_sleep_timer">Kulephera kukhazikitsa nthawi yogona.</string>
+    <string name="sleep_timer_set_for_minutes">Nthawi yogona yakhazikitsidwa kwa mphindi %1$d.</string>
+
+    <string name="connection_error_message">Kulephera kulumikizana ndi ntchito yosewerera.</string>
+
+    <string name="notification_channel_name">Kuseweretsa Nyimbo</string>
+    <string name="notification_channel_description">Njira ya zidziwitso ndi zowongolera zakusewerera nyimbo</string>
+
+    <string name="music_widget_description">Lamulirani nyimbo kuchokera pa sikirini yanu yakunyumba</string>
+    <string name="widget_default_title">Mutu wa Nyimbo</string>
+    <string name="widget_default_artist">Dzina la Woyimba</string>
+
+    //yeni
+    <string name="search_language_hint">Sakani chilankhulo...</string>
+    <string name="select_language_title">Sankhani Chilankhulo</string>
+    <string name="cd_language_flag">Mbendera ya chilankhulo</string>
+    <string name="cd_language_selected">Chilankhulo chosankhidwa</string>
+    <string name="system_language">Chilankhulo cha Dongosolo</string>
+    <string name="selected_language_prefix">Chasankhidwa: %1$s</string>
+    <string name="share_app_subject">Gawani Pulogalamu ya %1$s</string>
+    <string name="feedback_subject">%1$s - Ndemanga</string>
+    <string name="sleep_timer_set_for_minutes_toast">Idzayima mu mphindi %1$d</string>
+    <string name="sleep_timer_reset_toast">Nthawi yokonzanso yakhazikitsidwanso</string>
+
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="dark_mode_entries">
+        <item>Sistemə uyğun</item>
+        <item>Açıq Rejim</item>
+        <item>Tünd Rejim</item>
+    </string-array>
+    <string-array name="dark_mode_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <string-array name="theme_color_entries">
+        <item>Cihaz Rejimi (Default)</item> <item>Açıq Rejim</item> <item>Tünd Rejim</item> <item>Mavi Tema</item>
+        <item>Yaşıl Tema</item>
+        <item>Çəhrayı/Magenta Tema</item>
+        <item>Bənövşəyi Tema</item>
+        <item>Narıncı Tema</item>
+        <item>Qırmızı Tema</item>
+    </string-array>
+
+    <string-array name="theme_color_values">
+        <item>system</item> <item>light</item> <item>dark</item> <item>blue</item>   <item>green</item>  <item>pink</item>   <item>purple</item> <item>orange</item> <item>red</item>    </string-array>
+
+    //maraqli hisse
+    <string-array name="music_quotes_or_facts">
+        <item>Musiek is die voedsel van die siel.</item>
+        <item>\'n Liedjie is \'n duisend woorde werd.</item>
+        <item>Die lewe sonder musiek sou \'n fout wees. - Nietzsche</item>
+        <item>Stilte tussen note is ook musiek.</item>
+        <item>Ontdek vandag \'n nuwe genre!</item>
+        <item>Popmusiek het in die 1950\'s ontstaan.</item>
+        <item>Die wêreld se topverkoper-album is Michael Jackson se "Thriller".</item>
+        <item>Aygün Kazımova – die diva van Azerbeidjan.</item>
+        <item>Wie is Paster, wie is Qazanar?</item> <item>Respeckt Epi – die stem van Baku rap.</item>
+        <item>Brilliant – die elegante energie van die verhoog.</item>
+        <item>Miri Yusif – die stem wat Reggae na Baku gebring het.</item>
+        <item>Röya – die ritme van emosie.</item>
+        <item>"Baku Rap" – straatgees op die mikrofoon.</item>
+        <item>Sevda – die simbool van romanse.</item>
+        <item>Çingiz Mustafayev – die stem wat met \'n kitaar praat.</item>
+        <item>"Azerbeidjanse musiek – \'n sintese van mugham en modern."</item>
+        <item>Beyoncé – koningin van die wêreldverhoog.</item>
+        <item>Eminem – meester van die mikrofoon.</item>
+        <item>K-pop – melodie omskep in dans.</item>
+        <item>Ed Sheeran – emosies geskryf met \'n kitaar.</item>
+        <item>Billie Eilish – \'n eggo in die stilte.</item>
+        <item>Shakira – ritme is in die Latynse bloed.</item>
+        <item>Rihanna – \'n golf van Barbados na die wêreld.</item>
+        <item>Travis Scott – \'n ontploffingseffek op die verhoog.</item>
+        <item>Adele – lofsang van gebroke harte.</item>
+        <item>Musiek – die gemeenskaplike taal van die wêreld.</item>
+        <item>Nusrat Fateh Ali Khan – die siel van Qawwali-musiek.</item>
+        <item>Runa Laila – legende van die Bengaalse en Hindi-wêreld.</item>
+        <item>Angelique Kidjo – die stem van die Afrika-verhoog.</item>
+        <item>Youssou N’Dour – \'n stem in Senegal, \'n simbool in die wêreld.</item>
+        <item>Oumou Sangaré – koningin van Malinese musiek.</item>
+        <item>Dimash Kudaibergen – Kazakse vokale fenomeen.</item>
+        <item>Munisa Rizayeva – die gesig van Oezbeekse popmusiek.</item>
+        <item>Sevara Nazarkhan – elektro-mugham en nasionale verhaal.</item>
+        <item>Alla Pugacheva – legende van USSR-musiek.</item>
+        <item>Miyagi &amp; Andy Panda – pioniers van die Russiese rap- en stedelike toneel.</item>
+    </string-array>
+
+</resources>

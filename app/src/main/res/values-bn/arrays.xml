@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="dark_mode_entries">
+        <item>Sistemə uyğun</item>
+        <item>Açıq Rejim</item>
+        <item>Tünd Rejim</item>
+    </string-array>
+    <string-array name="dark_mode_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <string-array name="theme_color_entries">
+        <item>Cihaz Rejimi (Default)</item> <item>Açıq Rejim</item> <item>Tünd Rejim</item> <item>Mavi Tema</item>
+        <item>Yaşıl Tema</item>
+        <item>Çəhrayı/Magenta Tema</item>
+        <item>Bənövşəyi Tema</item>
+        <item>Narıncı Tema</item>
+        <item>Qırmızı Tema</item>
+    </string-array>
+
+    <string-array name="theme_color_values">
+        <item>system</item> <item>light</item> <item>dark</item> <item>blue</item>   <item>green</item>  <item>pink</item>   <item>purple</item> <item>orange</item> <item>red</item>    </string-array>
+//maraqli hisse
+    <string-array name="music_quotes_or_facts">
+        <item>সঙ্গীত আত্মার খোরাক।</item>
+        <item>একটি গান হাজার শব্দের সমান।</item>
+        <item>সঙ্গীত ছাড়া জীবন একটি ভুল হতো। - নিটশে</item>
+        <item>নোটের মধ্যে নীরবতাও সঙ্গীত।</item>
+        <item>আজ একটি নতুন ধারা আবিষ্কার করুন!</item>
+        <item>পপ সঙ্গীত ১৯৫০-এর দশকে উদ্ভূত হয়েছিল।</item>
+        <item>বিশ্বের সর্বাধিক বিক্রিত অ্যালবাম মাইকেল জ্যাকসনের "থ্রিলার"।</item>
+        <item>আয়গুন কাজিমোভা – আজারবাইজানের ডিভা।</item>
+        <item>পাস্তার কে, কাজানার কে?</item> <item>রেসপেক্ট এপি – বাকু র‍্যাপের কণ্ঠ।</item>
+        <item>ব্রিলিয়ান্ট – মঞ্চের মার্জিত শক্তি।</item>
+        <item>মিরি ইউসিফ – যে কণ্ঠ রেগে বাকুতে নিয়ে এসেছিল।</item>
+        <item>রোয়া – আবেগের ছন্দ।</item>
+        <item>"বাকু র‍্যাপ" – মাইক্রোফোনে রাস্তার আত্মা।</item>
+        <item>সেভদা – রোমান্সের প্রতীক।</item>
+        <item>চিঙ্গিজ মুস্তাফায়েভ – গিটারের সাথে কথা বলা কণ্ঠ।</item>
+        <item>"আজারবাইজানি সঙ্গীত – মুঘাম এবং আধুনিকতার সংশ্লেষণ।"</item>
+        <item>বিয়ন্সে – বিশ্ব মঞ্চের রানী।</item>
+        <item>এমিনেম – মাইক্রোফোনের গুরু।</item>
+        <item>কে-পপ – নৃত্যে রূপান্তরিত সুর।</item>
+        <item>এড شیرান – গিটার দিয়ে লেখা আবেগ।</item>
+        <item>বিলি আইলিশ – নীরবতার মধ্যে প্রতিধ্বনি।</item>
+        <item>শাকিরা – ল্যাটিন রক্তে ছন্দ।</item>
+        <item>রিহানা – বার্বাডোস থেকে বিশ্বে ঢেউ।</item>
+        <item>ট্র্যাভিস স্কট – মঞ্চে বিস্ফোরণ প্রভাব।</item>
+        <item>অ্যাডেল – ভাঙা হৃদয়ের স্তোত্র।</item>
+        <item>সঙ্গীত – বিশ্বের সাধারণ ভাষা।</item>
+        <item>নুসরাত ফতেহ আলী খান – কাওয়ালি সঙ্গীতের আত্মা।</item>
+        <item>রুনা লায়লা – বাংলা ও হিন্দি বিশ্বের কিংবদন্তি।</item>
+        <item>অ্যাঞ্জেলিক কিডজো – আফ্রিকান মঞ্চের কণ্ঠ।</item>
+        <item>ইউসু এন\'ডুর – সেনেগালের কণ্ঠ, বিশ্বের প্রতীক।</item>
+        <item>ওমো সঙ্গারে – মালিয়ান সঙ্গীতের রানী।</item>
+        <item>ডিমাস কুদাইবারগেন – কাজাখ ভোকাল ফেনোমেনন।</item>
+        <item>মুনিসা রিজায়েভা – উজবেক পপ সঙ্গীতের মুখ।</item>
+        <item>সেভারা নাজারখান – ইলেক্ট্রো-মুঘাম এবং জাতীয় উপকথা।</item>
+        <item>আলা পুগাচেভা – ইউএসএসআর সঙ্গীতের কিংবদন্তি।</item>
+        <item>মিয়াগি ও অ্যান্ডি পান্ডা – রাশিয়ান র‍্যাপ এবং আরবান দৃশ্যের অগ্রদূত।</item>
+
+    </string-array>
+
+</resources>

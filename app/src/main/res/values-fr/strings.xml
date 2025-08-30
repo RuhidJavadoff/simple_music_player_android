@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lecteur de Musique Simple</string>
+    <string name="cd_podcast_thumbnail">Miniature du podcast</string>
+    <string name="filter_all_sources">Tous</string>
+    <string name="cd_blurred_background_art">Image d\'arrière-plan floutée</string>
+    <string name="cd_rewind_10_seconds">Rembobiner de 10 secondes</string>
+    <string name="cd_forward_10_seconds">Avancer de 10 secondes</string>
+    <string name="cd_expand_player">Agrandir le lecteur</string>
+    <string name="cd_collapse_player">Réduire le lecteur</string>
+    <string name="cd_open_in_browser">Ouvrir dans le navigateur</string>
+    <string name="unknown_title">Titre inconnu</string>
+    <string name="online_player_notification_title">Lecteur en ligne</string>
+    <string name="online_audio_notification_channel_name">Flux audio en ligne</string>
+    <string name="online_audio_notification_channel_desc">Service de lecture audio en arrière-plan pour podcasts et radio</string>
+    <string name="now_playing">Lecture en cours</string>
+    <string name="paused_playback">Lecture en pause</string>
+    <string name="action_play">Lire</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_stop">Arrêter</string>
+    <string name="error_url_not_found">URL du lien introuvable.</string>
+    <string name="error_no_app_to_open_link">Aucune application appropriée trouvée pour ouvrir ce lien.</string>
+    <string name="error_opening_link">Une erreur s\'est produite lors de l\'ouverture du lien.</string>
+    <string name="message_no_podcasts_found">Aucun podcast trouvé.</string>
+    <string name="message_unknown_error">Une erreur inconnue s\'est produite. Veuillez réessayer plus tard.</string>
+    <string name="share_audio_title">Partager l\'audio</string>
+    <string name="error_no_app_for_sharing">Aucune application appropriée trouvée pour le partage.</string>
+    <string name="message_no_podcasts_found_for_query">Aucun résultat trouvé pour \'%1$s\'.</string>
+    <string name="radio_station_artwork_description">Illustration de la station de radio</string>
+    <string name="play_pause_button_description">Bouton Lire ou Pause</string>
+    <string name="message_no_radio_stations_found">Aucune station de radio trouvée</string>
+    <string name="play_this_station_description">Écouter cette station</string>
+    <string name="no_station_selected">Aucune radio</string>
+    <string name="radio_notification_channel_name">Lecture radio</string>
+    <string name="radio_notification_channel_desc">Canal de notification pour les stations de radio</string>
+    <string name="unknown_radio_station">Station de radio inconnue</string>
+    <string name="unknown_broadcaster">Diffuseur inconnu</string>
+    <string name="now_playing_radio">Lecture en cours (Radio)</string>
+    <string name="paused_radio">Radio en pause</string>
+    <string name="radio_player_notification_title">Lecteur radio</string>
+    <string name="buffering">mise en mémoire tampon...</string>
+    <string name="radio_is_playing">La radio est en cours de lecture</string>
+    <string name="radio_mini_player_default_title">La radio est vide</string>
+    <string name="unknown_radio_station_name">Sans titre</string>
+    <string name="setting_appearance_title">Paramètres d\'apparence</string>
+    <string name="tab_themes">Thèmes</string>
+    <string name="tab_backgrounds">Arrière-plans</string>
+    <string name="cd_gallery_indicator">Indicateur d\'image ajoutée depuis la galerie</string>
+    <string name="error_copying_image">Impossible de copier l\'image</string>
+    <string name="error_opening_image_picker">Impossible d\'ouvrir le sélecteur d\'images</string>
+    <string name="add_from_gallery">Ajouter depuis la galerie</string>
+    <string name="setting_background_blur_label">Flou d\'arrière-plan</string>
+    <string name="setting_background_blur_description">Ajuster le niveau de flou de l\'image d\'arrière-plan</string>
+    <string name="label_blur_value_dynamic">Flou : %d</string>
+    <string name="toast_blur_applied_restarting">Flou appliqué à %d. Redémarrage...</string>
+    <string name="setting_show_album_art_in_list">Afficher les pochettes d\'album dans la liste</string>
+    <string name="theme_entry_cosmic_night_dark">Nuit Cosmique (Sombre)</string>
+    <string name="theme_entry_morning_fog_light">Brouillard Matinal (Clair)</string>
+    <string name="theme_entry_green_harmony_light">Harmonie Verte (Clair)</string>
+    <string name="theme_entry_green_harmony_dark">Harmonie Verte (Sombre)</string>
+    <string name="theme_entry_golden_dawn_light">Aube Dorée (Clair)</string>
+    <string name="theme_entry_deep_waters_dark">Eaux Profondes (Sombre)</string>
+    <string name="social">Suivez-nous !</string>
+    <string name="cd_donate">Faire un don</string>
+    <string name="cd_settings">Paramètres</string>
+
+    <string name="cd_music_list">Liste de musique</string>
+    <string name="title_podcasts">Podcast</string>
+    <string name="title_radio">Radio</string>
+    <string name="setting_theme_title">Thème</string>
+    <string name="setting_theme_status_default">Système par défaut</string>
+    <string name="setting_timer_title">Minuterie de sommeil</string>
+    <string name="setting_timer_status_off">Désactivé</string>
+
+    <string name="setting_language_title">Langue</string>
+    <string name="setting_playback_time_text">Temps de lecture</string>
+    <string name="setting_hidden_files_text">Fichiers cachés</string>
+    <string name="setting_recently_deleted_text">Récemment supprimés</string>
+    <string name="setting_playback_settings_title">Paramètres de lecture</string>
+
+    <string name="setting_category_more">Plus</string>
+
+    <string name="setting_version_info">Version</string>
+
+    <string name="pref_category_appearance">Apparence</string>
+    <string name="pref_dark_mode_title">Mode sombre</string>
+    <string name="pref_dark_mode_summary">Automatique / Toujours clair / Toujours sombre</string>
+    <string name="pref_category_links">Informations supplémentaires</string>
+    <string name="pref_other_apps_summary">Découvrez nos autres applications</string>
+    <string name="pref_privacy_summary">Lisez notre politique de confidentialité</string>
+    <string name="pref_about_summary">Version et informations de l\'application</string>
+    <string name="pref_follow_summary">Suivez-nous sur Telegram</string>
+    <string name="pref_version_title">Version</string>
+
+    <string name="menu_donate">Faire un don</string>
+    <string name="menu_settings">Paramètres</string>
+    <string name="menu_other_apps">Autres applications</string>
+    <string name="menu_privacy">Politique de confidentialité</string>
+    <string name="menu_about">À propos de l\'application</string>
+    <string name="menu_follow">Suivez-nous sur Telegram</string>
+    <string name="title_activity_settings">Paramètres</string>
+
+    <string name="cd_logo">Logo de l\'application</string>
+    <string name="cd_album_art">Pochette d\'album</string>
+    <string name="cd_more_options">Plus d\'options</string>
+    <string name="cd_previous">Chanson précédente</string>
+    <string name="cd_play_pause">Lire / Pause</string>
+    <string name="cd_next">Chanson suivante</string>
+    <string name="loading">Chargement…</string>
+    <string name="error_loading">Impossible de charger la musique.</string>
+    <string name="no_music_found">Aucune musique trouvée.</string>
+    <string name="permission_rationale">L\'autorisation d\'accès au stockage est requise pour afficher la musique.</string>
+    <string name="permission_denied_message">L\'autorisation d\'accéder aux fichiers musicaux est essentielle.</string>
+    <string name="channel_name">Lecture de musique</string>
+    <string name="channel_description">Notifications pour la lecture de musique en arrière-plan</string>
+    <string name="unknown_song">Chanson inconnue</string>
+    <string name="unknown_artist">Artiste inconnu</string>
+
+    <string name="setting_theme_dialog_title">Choisir le thème</string>
+    <string name="confirm">Confirmer</string>
+
+    <string name="theme_entry_system">Mode de l\'appareil (Défaut)</string>
+    <string name="theme_entry_light">Mode clair</string>
+    <string name="theme_entry_dark">Mode sombre</string>
+    <string name="theme_entry_blue">Thème bleu</string>
+    <string name="theme_entry_green">Thème vert</string>
+    <string name="theme_entry_pink">Thème rose</string>
+    <string name="theme_entry_purple">Thème violet</string>
+    <string name="theme_entry_orange">Thème orange</string>
+    <string name="theme_entry_red">Thème rouge</string>
+
+    <string name="notification_title">Musique en cours de lecture</string>
+    <string name="notification_text">Le service est actif</string>
+
+    <string name="theme_status_system">Système par défaut</string>
+    <string name="theme_status_light">Clair</string>
+    <string name="theme_status_dark">Sombre</string>
+    <string name="theme_status_blue">Bleu</string>
+    <string name="theme_status_green">Vert</string>
+    <string name="theme_status_pink">Rose</string>
+    <string name="theme_status_purple">Violet</string>
+    <string name="theme_status_orange">Orange</string>
+    <string name="theme_status_red">Rouge</string>
+
+    <string name="setting_share_app_title">Partager l\'application</string>
+    <string name="setting_feedback_title">Envoyer des commentaires</string>
+    <string name="share_chooser_title">Partager via</string>
+    <string name="feedback_chooser_title">Envoyer un e-mail</string>
+    <string name="share_failed">Impossible de partager.</string>
+    <string name="feedback_failed_no_app">Aucune application de messagerie trouvée pour envoyer des commentaires.</string>
+    <string name="feedback_failed_generic">Erreur lors de l\'envoi de l\'e-mail.</string>
+    <string name="url_open_failed_no_app">Aucune application trouvée pour ouvrir ce lien.</string>
+    <string name="url_open_failed_generic">Erreur lors de l\'ouverture du lien.</string>
+
+    <string name="setting_version_info_dynamic">Version %s</string>
+    <string name="setting_version_info_static">Version</string>
+
+    <string name="playback_error_message">Une erreur s\'est produite lors de la lecture de la musique</string>
+
+    <string name="setting_timer_dialog_title">Minuterie de sommeil</string>
+    <string name="timer_hour_label">h</string>
+    <string name="timer_minute_label">min</string>
+    <string name="timer_set_button">Régler l\'heure</string>
+    <string name="timer_reset_button">Réinitialiser</string>
+    <string name="cancel">Annuler</string>
+
+    <string name="setting_playback_options_title">Options de lecture</string>
+    <string name="playback_option_play_with_others">Lire avec d\'autres applications</string>
+    <string name="playback_option_gapless">Lecture sans interruption</string>
+    <string name="playback_option_crossfade">Fondu enchaîné</string>
+    <string name="crossfade_value_seconds">%d sec</string>
+
+    <string name="search">Rechercher</string>
+    <string name="search_hint">Titre de la chanson, artiste ou album...</string>
+    <string name="sort">Trier</string>
+
+    <string name="sort_title">Trier la musique</string>
+    <string name="sort_by_newest">Plus récent d\'abord</string>
+    <string name="sort_by_most_played">Plus écouté</string>
+    <string name="sort_by_a_to_z">De A à Z</string>
+    <string name="sort_by_duration">Par durée</string>
+
+    <string name="title_home">Accueil</string>
+    <string name="title_albums">Albums</string>
+    <string name="title_online">En ligne</string>
+
+    <string name="favorites_description">Vos chansons préférées</string>
+    <string name="favorites_album_title">Favoris</string>
+    <string name="favorites_album_description">Vos chansons préférées</string>
+
+    <string name="cd_album_songs_list">Liste des chansons de l\'album</string>
+
+    <string name="action_delete_song">Supprimer la chanson</string>
+    <string name="action_share_song">Partager la chanson</string>
+    <string name="action_set_as_ringtone">Définir comme sonnerie</string>
+    <string name="action_add_to_favorites">Ajouter aux favoris</string>
+    <string name="action_remove_from_favorites">Retirer des favoris</string>
+    <string name="cd_song_options_delete">Supprimer</string>
+    <string name="cd_song_options_share">Partager</string>
+    <string name="cd_song_options_ringtone">Sonnerie</string>
+    <string name="cd_song_options_favorite">Ajouter/Retirer des favoris</string>
+
+    <string name="share_song_via">Partager la chanson via...</string>
+    <string name="no_app_to_share">Aucune application appropriée trouvée pour partager.</string>
+    <string name="error_sharing_song">Erreur lors du partage de la chanson.</string>
+
+    <string name="request_write_settings_permission">Autoriser la modification des paramètres système pour définir la sonnerie.</string>
+    <string name="write_settings_permission_denied">Autorisation de définir la sonnerie refusée.</string>
+    <string name="ringtone_file_not_found">Fichier de la chanson introuvable.</string>
+    <string name="set_as_ringtone_success">\'%1$s\' définie comme sonnerie.</string>
+    <string name="set_as_ringtone_failed">Erreur lors de la définition de la sonnerie.</string>
+
+    <string name="delete_song_confirmation_title">Supprimer la chanson</string>
+    <string name="delete_song_confirmation_message">Êtes-vous sûr de vouloir supprimer \'%1$s\' de l\'appareil ?</string>
+    <string name="delete_song_success">\'%1$s\' supprimée avec succès.</string>
+    <string name="delete_song_failed">Erreur lors de la suppression de \'%1$s\'.</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_cancel">Annuler</string>
+
+    <string name="album_info_songs">%d chansons</string>
+
+    <string name="action_close_selection_mode">Fermer le mode de sélection</string>
+    <string name="action_select_all">Tout sélectionner</string>
+    <string name="action_add_to_favorites_multiple">Ajouter aux favoris</string>
+    <string name="action_share_multiple">Partager</string>
+    <string name="action_delete_multiple">Supprimer</string>
+    <string name="selection_mode_title_selected">%d sélectionné(s)</string>
+
+    <string name="share_songs_via">Partager les chansons via...</string>
+    <string name="delete_multiple_confirmation_title">Supprimer les chansons</string>
+    <string name="delete_multiple_confirmation_message">Êtes-vous sûr de vouloir supprimer %d chansons ?</string>
+
+    <string name="action_select_items">Sélectionner les éléments</string>
+
+    <string name="action_back">Retour</string>
+    <string name="cd_album_art_full">Pochette d\'album en plein écran</string>
+    <string name="action_playback_speed">Vitesse de lecture</string>
+    <string name="action_sleep_timer">Minuterie de sommeil</string>
+    <string name="service_not_connected">Non connecté au service.</string>
+
+    <string name="action_repeat_one">Répéter (chanson actuelle)</string>
+    <string name="action_repeat_all">Répéter (toute la liste)</string>
+    <string name="action_repeat_off">Répéter (désactivé)</string>
+    <string name="action_shuffle_on">Lecture aléatoire (Activé)</string>
+    <string name="action_shuffle_off">Lecture aléatoire (Désactivé)</string>
+    <string name="deletion_confirmed_updating">Suppression confirmée, mise à jour de la liste...</string>
+    <string name="deletion_cancelled_or_error">Chanson non supprimée (utilisateur annulé/erreur).</string>
+    <string name="error_loading_queue_items">Impossible de charger les chansons dans la file d\'attente.</string>
+    <string name="error_creating_media_items">Erreur lors de la création des éléments multimédias.</string>
+    <string name="error_restoring_queue_playback">Erreur lors de la restauration de la file d\'attente de lecture.</string>
+    <string name="error_setting_playback_speed">Impossible de modifier la vitesse de lecture.</string>
+    <string name="not_connected_error">Non connecté au service. Veuillez réessayer.</string>
+    <string name="error_setting_sleep_timer">Impossible de régler la minuterie de sommeil.</string>
+    <string name="sleep_timer_set_for_minutes">Minuterie de sommeil réglée pour %1$d minutes.</string>
+
+    <string name="connection_error_message">Impossible de se connecter au service de lecture.</string>
+
+    <string name="notification_channel_name">Lecture de musique</string>
+    <string name="notification_channel_description">Canal pour les notifications et les commandes de lecture de musique</string>
+
+    <string name="music_widget_description">Contrôlez la musique depuis votre écran d\'accueil</string>
+    <string name="widget_default_title">Titre de la chanson</string>
+    <string name="widget_default_artist">Nom de l\'artiste</string>
+
+    <string name="search_language_hint">Rechercher une langue...</string>
+    <string name="select_language_title">Choisir la langue</string>
+    <string name="cd_language_flag">Drapeau de la langue</string>
+    <string name="cd_language_selected">Langue sélectionnée</string>
+    <string name="system_language">Langue du système</string>
+    <string name="selected_language_prefix">Sélectionné : %1$s</string>
+    <string name="share_app_subject">Partager l\'application %1$s</string>
+    <string name="feedback_subject">%1$s - Commentaires</string>
+    <string name="sleep_timer_set_for_minutes_toast">S\'arrêtera dans %1$d minutes</string>
+    <string name="sleep_timer_reset_toast">Minuterie réinitialisée</string>
+
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="74dp"  android:layout_height="74dp" android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackgroundBorderless"> <View
+    android:id="@+id/selection_border"
+    android:layout_width="72dp"
+    android:layout_height="74dp"
+    android:layout_gravity="center"
+    android:background="@drawable/theme_option_border_selected"
+    android:visibility="gone"
+    tools:visibility="visible" />
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/theme_option_card"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="2dp"
+        android:layout_gravity="center"
+        android:clickable="false" android:focusable="false">
+
+        <ImageView
+            android:id="@+id/theme_option_icon"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerInside"
+            android:padding="10dp"
+            tools:src="@drawable/ic_phone_system"
+            tools:tint="?attr/colorOnPrimary"
+            tools:background="#000000"/>
+    </com.google.android.material.card.MaterialCardView>
+
+</FrameLayout>

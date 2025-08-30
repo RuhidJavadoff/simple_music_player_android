@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_dark_surfaceContainerLowest">#0E0E10</color>  <color name="md_theme_dark_surfaceContainerHighest">#36343A</color>
+
+
+    <color name="md_theme_dark_primary">#D0BCFF</color>
+    <color name="md_theme_dark_onPrimary">#381E72</color>
+    <color name="widget_background_color">#2C2C2C</color>
+    <color name="widget_text_primary">#FFFFFFFF</color>
+    <color name="widget_text_secondary">#B3FFFFFF</color>
+    <color name="widget_icon_tint">#FFFFFFFF</color>
+
+    //yeni rengler
+    <color name="tab_icon_text_selected_color">#FF6200EE</color>
+    <color name="tab_icon_text_unselected_color">#8A000000</color>
+
+
+
+    </resources>

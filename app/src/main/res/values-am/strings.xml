@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ቀላል የሙዚቃ ማጫወቻ</string>
+    <string name="title_podcasts">ፖድካስት</string>
+    <string name="title_radio">ራዲዮ</string>
+    <string name="cd_donate">ልገሳ ያድርጉ</string>
+    <string name="cd_settings">ቅንብሮች</string>
+    <string name="cd_podcast_thumbnail">የፖድካስት ድንክዬ</string>
+    <string name="filter_all_sources">ሁሉም</string>
+    <string name="cd_blurred_background_art">የደበዘዘ የጀርባ ጥበብ</string>
+    <string name="cd_rewind_10_seconds">10 ሰከንድ ወደኋላ</string>
+    <string name="cd_forward_10_seconds">10 ሰከንድ ወደፊት</string>
+    <string name="cd_expand_player">አጫዋቹን አስፋ</string>
+    <string name="cd_collapse_player">አጫዋቹን ሰብስብ</string>
+    <string name="cd_open_in_browser">በአሳሽ ክፈት</string>
+    <string name="unknown_title">ርዕስ የለም</string>
+    <string name="online_player_notification_title">የመስመር ላይ አጫዋች</string>
+    <string name="online_audio_notification_channel_name">የመስመር ላይ የድምጽ ልቀት</string>
+    <string name="online_audio_notification_channel_desc">ለፖድካስቶች እና ለሬዲዮ የበስተጀርባ የድምጽ ማጫወት አገልግሎት</string>
+    <string name="now_playing">አሁን እየተጫወተ ነው</string>
+    <string name="paused_playback">ለአፍታ ቆሟል</string>
+    <string name="action_play">አጫውት</string>
+    <string name="action_pause">ለአፍታ አቁም</string>
+    <string name="action_stop">አቁም</string>
+    <string name="error_url_not_found">ለመክፈቻው URL አልተገኘም።</string>
+    <string name="error_no_app_to_open_link">ይህን መክፈቻ ለመክፈት ተስማሚ መተግበሪያ አልተገኘም።</string>
+    <string name="error_opening_link">መክፈቻውን ሲከፍት ስህተት ተከስቷል።</string>
+    <string name="message_no_podcasts_found">ምንም ፖድካስቶች አልተገኙም።</string>
+    <string name="message_unknown_error">ያልታወቀ ስህተት ተከስቷል። እባክዎ ቆይተው እንደገና ይሞክሩ።</string>
+    <string name="share_audio_title">ድምጽ አጋራ</string>
+    <string name="error_no_app_for_sharing">ለማጋራት ተስማሚ መተግበሪያ አልተገኘም።</string>
+    <string name="message_no_podcasts_found_for_query">ለ \'%1$s\' ምንም ውጤቶች አልተገኙም።</string>
+    <string name="radio_station_artwork_description">የሬዲዮ ጣቢያ ስዕል</string>
+    <string name="play_pause_button_description">የአጫውት ወይም ለአፍታ አቁም ቁልፍ</string>
+    <string name="message_no_radio_stations_found">ምንም የሬዲዮ ጣቢያዎች አልተገኙም</string>
+    <string name="play_this_station_description">ይህን ጣቢያ አጫውት</string>
+    <string name="no_station_selected">ሬዲዮ የለም</string>
+    <string name="radio_notification_channel_name">የሬዲዮ ማጫወት</string>
+    <string name="radio_notification_channel_desc">ለሬዲዮ ጣቢያዎች የማሳወቂያ ሰርጥ</string>
+    <string name="unknown_radio_station">ያልታወቀ የሬዲዮ ጣቢያ</string>
+    <string name="unknown_broadcaster">ያልታወቀ አሰራጭ</string>
+    <string name="now_playing_radio">አሁን እየተጫወተ (ሬዲዮ)</string>
+    <string name="paused_radio">ሬዲዮ ለአፍታ ቆሟል</string>
+    <string name="radio_player_notification_title">የሬዲዮ አጫዋች</string>
+    <string name="buffering">እየተጫነ ነው...</string>
+    <string name="radio_is_playing">ሬዲዮ እየተጫወተ ነው</string>
+    <string name="radio_mini_player_default_title">ሬዲዮ ባዶ ነው</string>
+    <string name="unknown_radio_station_name">ርዕስ አልባ</string>
+    <string name="setting_appearance_title">የገጽታ ቅንብሮች</string>
+    <string name="tab_themes">ገጽታዎች</string>
+    <string name="tab_backgrounds">የጀርባ ምስሎች</string>
+    <string name="cd_gallery_indicator">ከጋለሪ የተጨመረ የምስል አመልካች</string>
+    <string name="error_copying_image">ምስሉን መቅዳት አልተቻለም</string>
+    <string name="error_opening_image_picker">የምስል መምረጫውን መክፈት አልተቻለም</string>
+    <string name="add_from_gallery">ከጋለሪ አክል</string>
+    <string name="setting_background_blur_label">የጀርባ ድብዘዛ</string>
+    <string name="setting_background_blur_description">የጀርባ ምስሉን የድብዘዛ መጠን አስተካክል</string>
+    <string name="label_blur_value_dynamic">ድብዘዛ: %d</string>
+    <string name="toast_blur_applied_restarting">ድብዘዛ %d ተተግብሯል። እንደገና በመጀመር ላይ...</string>
+    <string name="setting_show_album_art_in_list">በዝርዝሩ ውስጥ የአልበም ጥበብ አሳይ</string>
+    <string name="theme_entry_cosmic_night_dark">ኮስሚክ ሌሊት (ጨለማ)</string>
+    <string name="theme_entry_morning_fog_light">የጠዋት ጭጋግ (ብርሃን)</string>
+    <string name="theme_entry_green_harmony_light">አረንጓዴ ስምምነት (ብርሃን)</string>
+    <string name="theme_entry_green_harmony_dark">አረንጓዴ ስምምነት (ጨለማ)</string>
+    <string name="theme_entry_golden_dawn_light">ወርቃማ ንጋት (ብርሃን)</string>
+    <string name="theme_entry_deep_waters_dark">ጥልቅ ውሃዎች (ጨለማ)</string>
+    <string name="social">ይከተሉን!</string>
+    <string name="cd_music_list">የሙዚቃ ዝርዝር</string>
+
+    <string name="setting_theme_title">ገጽታ</string>
+    <string name="setting_theme_status_default">የስርዓት ነባሪ</string>
+    <string name="setting_timer_title">የእንቅልፍ ሰዓት ቆጣሪ</string>
+    <string name="setting_timer_status_off">ጠፍቷል</string>
+
+    <string name="setting_language_title">ቋንቋ</string>
+    <string name="setting_playback_time_text">የማጫወት ጊዜ</string>
+    <string name="setting_hidden_files_text">የተደበቁ ፋይሎች</string>
+    <string name="setting_recently_deleted_text">በቅርቡ የተሰረዙ</string>
+    <string name="setting_playback_settings_title">የማጫወት ቅንብሮች</string>
+
+    <string name="setting_category_more">ተጨማሪ</string>
+
+    <string name="setting_version_info">ስሪት</string>
+
+    <string name="pref_category_appearance">ገጽታ</string>
+    <string name="pref_dark_mode_title">የጨለማ ሁነታ</string>
+    <string name="pref_dark_mode_summary">ራስ-ሰር / ሁልጊዜ ብርሃን / ሁልጊዜ ጨለማ</string>
+    <string name="pref_category_links">ተጨማሪ መረጃ</string>
+    <string name="pref_other_apps_summary">ሌሎች መተግበሪያዎቻችንን ይመልከቱ</string>
+    <string name="pref_privacy_summary">የግላዊነት መመሪያችንን ያንብቡ</string>
+    <string name="pref_about_summary">የመተግበሪያው ስሪት እና መረጃ</string>
+    <string name="pref_follow_summary">በቴሌግራም ይከተሉን</string>
+    <string name="pref_version_title">ስሪት</string>
+
+    <string name="menu_donate">ልገሳ ያድርጉ</string>
+    <string name="menu_settings">ቅንብሮች</string>
+    <string name="menu_other_apps">ሌሎች መተግበሪያዎች</string>
+    <string name="menu_privacy">የግላዊነት መመሪያ</string>
+    <string name="menu_about">ስለ መተግበሪያው</string>
+    <string name="menu_follow">በቴሌግራም ይከተሉን</string>
+    <string name="title_activity_settings">ቅንብሮች</string>
+
+    <string name="cd_logo">የመተግበሪያ አርማ</string>
+    <string name="cd_album_art">የአልበም ስዕል</string>
+    <string name="cd_more_options">ተጨማሪ አማራጮች</string>
+    <string name="cd_previous">ያለፈው ዘፈን</string>
+    <string name="cd_play_pause">አጫውት / ለአፍታ አቁም</string>
+    <string name="cd_next">የሚቀጥለው ዘፈን</string>
+    <string name="loading">በመጫን ላይ...</string>
+    <string name="error_loading">ሙዚቃ መጫን አልተቻለም።</string>
+    <string name="no_music_found">ምንም ሙዚቃ አልተገኘም።</string>
+    <string name="permission_rationale">ሙዚቃ ለማሳየት የማከማቻ መዳረሻ ፈቃድ ያስፈልጋል።</string>
+    <string name="permission_denied_message">የሙዚቃ ፋይሎችን ለመድረስ ፈቃድ መስጠት አስፈላጊ ነው።</string>
+    <string name="channel_name">የሙዚቃ ማጫወት</string>
+    <string name="channel_description">ከበስተጀርባ የሙዚቃ ማጫወት ማሳወቂያዎች</string>
+    <string name="unknown_song">ያልታወቀ ዘፈን</string>
+    <string name="unknown_artist">ያልታወቀ አርቲስት</string>
+
+    <string name="setting_theme_dialog_title">ገጽታ ይምረጡ</string>
+    <string name="confirm">አረጋግጥ</string>
+
+    <string name="theme_entry_system">የመሳሪያ ሁነታ (ነባሪ)</string>
+    <string name="theme_entry_light">የብርሃን ሁነታ</string>
+    <string name="theme_entry_dark">የጨለማ ሁነታ</string>
+    <string name="theme_entry_blue">ሰማያዊ ገጽታ</string>
+    <string name="theme_entry_green">አረንጓዴ ገጽታ</string>
+    <string name="theme_entry_pink">ሮዝ ገጽታ</string>
+    <string name="theme_entry_purple">ሐምራዊ ገጽታ</string>
+    <string name="theme_entry_orange">ብርቱካናማ ገጽታ</string>
+    <string name="theme_entry_red">ቀይ ገጽታ</string>
+
+    <string name="notification_title">ሙዚቃ እየተጫወተ ነው</string>
+    <string name="notification_text">አገልግሎቱ እየሰራ ነው</string>
+
+    <string name="theme_status_system">የስርዓት ነባሪ</string>
+    <string name="theme_status_light">ብርሃን</string>
+    <string name="theme_status_dark">ጨለማ</string>
+    <string name="theme_status_blue">ሰማያዊ</string>
+    <string name="theme_status_green">አረንጓዴ</string>
+    <string name="theme_status_pink">ሮዝ</string>
+    <string name="theme_status_purple">ሐምራዊ</string>
+    <string name="theme_status_orange">ብርቱካናማ</string>
+    <string name="theme_status_red">ቀይ</string>
+
+    <string name="setting_share_app_title">መተግበሪያውን ያጋሩ</string>
+    <string name="setting_feedback_title">አስተያየት ይላኩ</string>
+    <string name="share_chooser_title">በ... ያጋሩ</string>
+    <string name="feedback_chooser_title">ኢሜይል ይላኩ</string>
+    <string name="share_failed">ማጋራት አልተቻለም።</string>
+    <string name="feedback_failed_no_app">አስተያየት ለመላክ ምንም የኢሜይል መተግበሪያ አልተገኘም።</string>
+    <string name="feedback_failed_generic">ኢሜይል በሚላክበት ጊዜ ስህተት ተከስቷል።</string>
+    <string name="url_open_failed_no_app">ይህን አገናኝ ለመክፈት ምንም መተግበሪያ አልተገኘም።</string>
+    <string name="url_open_failed_generic">አገናኙን በሚከፍትበት ጊዜ ስህተት ተከስቷል።</string>
+
+    <string name="setting_version_info_dynamic">ስሪት %s</string>
+    <string name="setting_version_info_static">ስሪት</string>
+
+    <string name="playback_error_message">ሙዚቃ በሚጫወትበት ጊዜ ስህተት ተከስቷል</string>
+
+    <string name="setting_timer_dialog_title">የእንቅልፍ ሰዓት ቆጣሪ</string>
+    <string name="timer_hour_label">ሰዓ</string>
+    <string name="timer_minute_label">ደቂ</string>
+    <string name="timer_set_button">ሰዓት ያዘጋጁ</string>
+    <string name="timer_reset_button">ዳግም ያስጀምሩ</string>
+    <string name="cancel">ሰርዝ</string>
+
+    <string name="setting_playback_options_title">የማጫወት አማራጮች</string>
+    <string name="playback_option_play_with_others">ከሌሎች መተግበሪያዎች ጋር ያጫውቱ</string>
+    <string name="playback_option_gapless">ያለ ክፍተት ማጫወት</string>
+    <string name="playback_option_crossfade">ዘፈኖችን ማቀላቀል</string>
+    <string name="crossfade_value_seconds">%d ሰከንድ</string>
+
+    <string name="search">ፈልግ</string>
+    <string name="search_hint">የዘፈን ርዕስ、 አርቲስት、 ወይም አልበም...</string>
+    <string name="sort">ደርድር</string>
+
+    <string name="sort_title">ሙዚቃ ደርድር</string>
+    <string name="sort_by_newest">አዳዲሶቹ መጀመሪያ</string>
+    <string name="sort_by_most_played">በብዛት የተጫወቱት</string>
+    <string name="sort_by_a_to_z">ከ ሀ እስከ ፐ</string>
+    <string name="sort_by_duration">በዘፈኑ ርዝመት</string>
+
+    <string name="title_home">መነሻ</string>
+    <string name="title_albums">አልበሞች</string>
+    <string name="title_online">በኢንተርኔት</string>
+
+    <string name="favorites_description">የሚወዷቸው ዘፈኖች</string>
+    <string name="favorites_album_title">ተወዳጆች</string>
+    <string name="favorites_album_description">የሚወዷቸው ዘፈኖች</string>
+
+    <string name="cd_album_songs_list">በአልበሙ ውስጥ ያሉ የዘፈኖች ዝርዝር</string>
+
+    <string name="action_delete_song">ዘፈን ሰርዝ</string>
+    <string name="action_share_song">ዘፈን አጋራ</string>
+    <string name="action_set_as_ringtone">እንደ የስልክ ጥሪ ድምፅ አዘጋጅ</string>
+    <string name="action_add_to_favorites">ወደ ተወዳጆች ጨምር</string>
+    <string name="action_remove_from_favorites">ከተወዳጆች አስወግድ</string>
+    <string name="cd_song_options_delete">ሰርዝ</string>
+    <string name="cd_song_options_share">አጋራ</string>
+    <string name="cd_song_options_ringtone">የስልክ ጥሪ ድምፅ</string>
+    <string name="cd_song_options_favorite">ወደ ተወዳጆች ጨምር/አስወግድ</string>
+
+    <string name="share_song_via">ዘፈን በ... አጋራ</string>
+    <string name="no_app_to_share">ለማጋራት ምንም ተስማሚ መተግበሪያ አልተገኘም።</string>
+    <string name="error_sharing_song">ዘፈን በሚጋራበት ጊዜ ስህተት ተከስቷል።</string>
+
+    <string name="request_write_settings_permission">የስልክ ጥሪ ድምፅ ለማዘጋጀት የስርዓት ቅንብሮችን የመቀየር ፈቃድ ይፍቀዱ።</string>
+    <string name="write_settings_permission_denied">የስልክ ጥሪ ድምፅ ለማዘጋጀት ፈቃድ አልተሰጠም።</string>
+    <string name="ringtone_file_not_found">የዘፈን ፋይል አልተገኘም።</string>
+    <string name="set_as_ringtone_success">\'%1$s\' እንደ የስልክ ጥሪ ድምፅ ተዘጋጅቷል።</string>
+    <string name="set_as_ringtone_failed">የስልክ ጥሪ ድምፅ በሚዘጋጅበት ጊዜ ስህተት ተከስቷል።</string>
+
+    <string name="delete_song_confirmation_title">ዘፈን ሰርዝ</string>
+    <string name="delete_song_confirmation_message">\'%1$s\'ን ከመሣሪያው ለመሰረዝ እርግጠኛ ነዎት?</string>
+    <string name="delete_song_success">\'%1$s\' በተሳካ ሁኔታ ተሰርዟል።</string>
+    <string name="delete_song_failed">\'%1$s\'ን በሚሰርዝበት ጊዜ ስህተት ተከስቷል።</string>
+    <string name="action_delete">ሰርዝ</string>
+    <string name="action_cancel">ሰርዝ</string>
+
+    <string name="album_info_songs">%d ዘፈኖች</string>
+
+    <string name="action_close_selection_mode">የመምረጫ ሁነታን ዝጋ</string>
+    <string name="action_select_all">ሁሉንም ምረጥ</string>
+    <string name="action_add_to_favorites_multiple">ወደ ተወዳጆች ጨምር</string>
+    <string name="action_share_multiple">አጋራ</string>
+    <string name="action_delete_multiple">ሰርዝ</string>
+    <string name="selection_mode_title_selected">%d ተመርጠዋል</string>
+
+    <string name="share_songs_via">ዘፈኖችን በ... አጋራ</string>
+    <string name="delete_multiple_confirmation_title">ዘፈኖችን ሰርዝ</string>
+    <string name="delete_multiple_confirmation_message">ዘፈኖችን %d ለመሰረዝ እርግጠኛ ነዎት?</string>
+
+    <string name="action_select_items">ዕቃዎችን ምረጥ</string>
+
+    <string name="action_back">ተመለስ</string>
+    <string name="cd_album_art_full">ሙሉ ማያ ገጽ የአልበም ስዕል</string>
+    <string name="action_playback_speed">የማጫወት ፍጥነት</string>
+    <string name="action_sleep_timer">የእንቅልፍ ሰዓት ቆጣሪ</string>
+    <string name="service_not_connected">ከአገልግሎቱ ጋር አልተገናኘም።</string>
+
+    <string name="action_repeat_one">ድገም (የአሁኑ ዘፈን)</string>
+    <string name="action_repeat_all">ድገም (ሙሉ ዝርዝር)</string>
+    <string name="action_repeat_off">ድገም (ጠፍቷል)</string>
+    <string name="action_shuffle_on">ቀላቅል (በርቷል)</string>
+    <string name="action_shuffle_off">ቀላቅል (ጠፍቷል)</string>
+    <string name="deletion_confirmed_updating">ስረዛው ተረጋግጧል、 ዝርዝሩ እየተሻሻለ ነው...</string>
+    <string name="deletion_cancelled_or_error">ዘፈኑ አልተሰረዘም (ተጠቃሚው ሰርዞታል/ስህተት)።</string>
+    <string name="error_loading_queue_items">በወረፋው ውስጥ ያሉ ዘፈኖችን መጫን አልተቻለም።</string>
+    <string name="error_creating_media_items">የሙዚቃ ዕቃዎችን በሚፈጥሩበት ጊዜ ስህተት ተከስቷል።</string>
+    <string name="error_restoring_queue_playback">የማጫወቻ ወረፋውን በሚመልሱበት ጊዜ ስህተት ተከስቷል።</string>
+    <string name="error_setting_playback_speed">የማጫወት ፍጥነትን መቀየር አልተቻለም።</string>
+    <string name="not_connected_error">ከአገልግሎቱ ጋር አልተገናኘም። እባክዎ እንደገና ይሞክሩ።</string>
+    <string name="error_setting_sleep_timer">የእንቅልፍ ሰዓት ቆጣሪን ማዘጋጀት አልተቻለም።</string>
+    <string name="sleep_timer_set_for_minutes">የእንቅልፍ ሰዓት ቆጣሪ ለ %1$d ደቂቃዎች ተዘጋጅቷል።</string>
+
+    <string name="connection_error_message">ከማጫወቻ አገልግሎቱ ጋር መገናኘት አልተቻለም።</string>
+
+    <string name="notification_channel_name">የሙዚቃ ማጫወት</string>
+    <string name="notification_channel_description">ለሙዚቃ ማጫወት መቆጣጠሪያዎች እና መረጃዎች ሰርጥ</string>
+
+    <string name="music_widget_description">ሙዚቃን ከመነሻ ማያ ገጽዎ ይቆጣጠሩ</string>
+    <string name="widget_default_title">የዘፈን ርዕስ</string>
+    <string name="widget_default_artist">የአርቲስት ስም</string>
+
+    <string name="search_language_hint">ቋንቋ ፈልግ...</string>
+    <string name="select_language_title">ቋንቋ ይምረጡ</string>
+    <string name="cd_language_flag">የቋንቋ ባንዲራ</string>
+    <string name="cd_language_selected">የተመረጠ ቋንቋ</string>
+    <string name="system_language">የስርዓት ቋнቋ</string>
+    <string name="selected_language_prefix">ተመርጧል: %1$s</string>
+    <string name="share_app_subject">%1$s መተግበሪያውን ያጋሩ</string>
+    <string name="feedback_subject">%1$s - አስተያየት</string>
+    <string name="sleep_timer_set_for_minutes_toast">ከ %1$d ደቂቃዎች በኋላ ይቆማል</string>
+    <string name="sleep_timer_reset_toast">ሰዓት ቆጣሪ እንደገና ተጀምሯል</string>
+
+</resources>

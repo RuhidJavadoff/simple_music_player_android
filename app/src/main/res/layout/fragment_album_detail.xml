@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.fragment.AlbumDetailFragment">
+
+    <ImageView
+        android:id="@+id/img_album_detail_art"
+        android:layout_width="200dp" android:layout_height="200dp" android:layout_marginTop="24dp" android:scaleType="centerCrop"
+        android:contentDescription="@string/cd_album_art"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" tools:srcCompat="@color/design_default_color_secondary" />
+
+    <TextView
+        android:id="@+id/txt_album_detail_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textAppearance="?attr/textAppearanceHeadline5"
+        android:textColor="?attr/colorOnSurface"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="24dp" android:layout_marginEnd="24dp"   app:layout_constraintTop_toBottomOf="@id/img_album_detail_art"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:text="Çox Uzun Bir Albom Adı"/>
+
+    <TextView
+        android:id="@+id/txt_album_detail_artist"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textAppearance="?attr/textAppearanceBodyMedium"
+        android:textColor="?attr/colorOnSurfaceVariant"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toBottomOf="@id/txt_album_detail_title"
+        app:layout_constraintStart_toStartOf="@id/txt_album_detail_title"
+        app:layout_constraintEnd_toEndOf="@id/txt_album_detail_title"
+        tools:text="İfaçı Adı"/>
+
+    <TextView
+        android:id="@+id/txt_album_detail_info"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textAppearance="?attr/textAppearanceCaption"
+        android:textColor="?attr/colorOnSurfaceVariant"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toBottomOf="@id/txt_album_detail_artist"
+        app:layout_constraintStart_toStartOf="@id/txt_album_detail_title"
+        app:layout_constraintEnd_toEndOf="@id/txt_album_detail_title"
+        tools:text="12 mahnı • 45 dəqiqə"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_album_songs"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:clipToPadding="false"
+        android:paddingBottom="72dp"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        tools:listitem="@layout/list_item_music"
+        app:layout_constraintTop_toBottomOf="@+id/txt_album_detail_info"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:contentDescription="@string/cd_album_songs_list" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

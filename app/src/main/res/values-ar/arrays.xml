@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="dark_mode_entries">
+        <item>Sistemə uyğun</item>
+        <item>Açıq Rejim</item>
+        <item>Tünd Rejim</item>
+    </string-array>
+    <string-array name="dark_mode_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <string-array name="theme_color_entries">
+        <item>Cihaz Rejimi (Default)</item> <item>Açıq Rejim</item> <item>Tünd Rejim</item> <item>Mavi Tema</item>
+        <item>Yaşıl Tema</item>
+        <item>Çəhrayı/Magenta Tema</item>
+        <item>Bənövşəyi Tema</item>
+        <item>Narıncı Tema</item>
+        <item>Qırmızı Tema</item>
+    </string-array>
+
+    <string-array name="theme_color_values">
+        <item>system</item> <item>light</item> <item>dark</item> <item>blue</item>   <item>green</item>  <item>pink</item>   <item>purple</item> <item>orange</item> <item>red</item>    </string-array>
+
+    //maraqli hisse
+    <string-array name="music_quotes_or_facts">
+        <item>الموسيقى غذاء الروح.</item>
+        <item>أغنية واحدة تساوي ألف كلمة.</item>
+        <item>الحياة بدون موسيقى ستكون غلطة. - نيتشه</item>
+        <item>الصمت بين النوتات هو أيضا موسيقى.</item>
+        <item>اكتشف نوعًا جديدًا اليوم!</item>
+        <item>نشأت موسيقى البوب في الخمسينيات.</item>
+        <item>الألبوم الأكثر مبيعًا في العالم هو "ثريلر" لمايكل جاكسون.</item>
+        <item>أيجون كازيموفا – مغنية أذربيجان الأولى.</item>
+        <item>من هو باستر ومن هو كازانار؟</item> <item>ريسبكت إيبي – صوت راب باكو.</item>
+        <item>بريليانت – طاقة المسرح الأنيقة.</item>
+        <item>ميري يوسف – الصوت الذي جلب الريغي إلى باكو.</item>
+        <item> رؤيا – إيقاع الإحساس.</item>
+        <item>"راب باكو" – روح الشارع على الميكروفون.</item>
+        <item>سيفدا – رمز الرومانسية.</item>
+        <item>جنكيز مصطفاييف – الصوت الذي يتحدث بالجيتار.</item>
+        <item>"موسيقى أذربيجان – توليفة من المقام والحداثة."</item>
+        <item>بيونسيه – ملكة المسرح العالمي.</item>
+        <item>إيمينيم – سيد الميكروفون.</item>
+        <item>كي-بوب – اللحن المتحول إلى رقص.</item>
+        <item>إد شيران – مشاعر مكتوبة بالجيتار.</item>
+        <item>بيلي إيليش – صدى في الصمت.</item>
+        <item>شاكيرا – الإيقاع في الدم اللاتيني.</item>
+        <item>ريانا – موجة من بربادوس إلى العالم.</item>
+        <item>ترافيس سكوت – تأثير انفجار على المسرح.</item>
+        <item>أديل – نشيد القلوب المكسورة.</item>
+        <item>الموسيقى – لغة العالم المشتركة.</item>
+        <item>نصرت فتح علي خان – روح موسيقى القوالي.</item>
+        <item>رونا ليلى – أسطورة العالم البنغالي والهندي.</item>
+        <item>أنجيليك كيدجو – صوت المسرح الأفريقي.</item>
+        <item>يوسو ندور – صوت في السنغال، رمز في العالم.</item>
+        <item>أومو سنغاري – ملكة موسيقى مالي.</item>
+        <item>ديماش كودايبيرجن – ظاهرة صوتية كازاخستانية.</item>
+        <item>مونيسا رزاييفا – وجه موسيقى البوب الأوزبكية.</item>
+        <item>سيفارا نازارخان – إلكترو-مقام وحكاية وطنية.</item>
+        <item>آلا بوجاتشيفا – أسطورة موسيقى الاتحاد السوفيتي.</item>
+        <item>مياغي وأندي باندا – رواد مشهد الراب والموسيقى الحضرية الروسية.</item>
+
+
+    </string-array>
+
+</resources>

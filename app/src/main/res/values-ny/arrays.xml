@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="dark_mode_entries">
+        <item>Sistemə uyğun</item>
+        <item>Açıq Rejim</item>
+        <item>Tünd Rejim</item>
+    </string-array>
+    <string-array name="dark_mode_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <string-array name="theme_color_entries">
+        <item>Cihaz Rejimi (Default)</item> <item>Açıq Rejim</item> <item>Tünd Rejim</item> <item>Mavi Tema</item>
+        <item>Yaşıl Tema</item>
+        <item>Çəhrayı/Magenta Tema</item>
+        <item>Bənövşəyi Tema</item>
+        <item>Narıncı Tema</item>
+        <item>Qırmızı Tema</item>
+    </string-array>
+
+    <string-array name="theme_color_values">
+        <item>system</item> <item>light</item> <item>dark</item> <item>blue</item>   <item>green</item>  <item>pink</item>   <item>purple</item> <item>orange</item> <item>red</item>    </string-array>
+//maraqli hisse
+
+        <string-array name="music_quotes_or_facts">
+            <item>Nyimbo ndi chakudya cha mzimu.</item>
+            <item>Nyimbo imodzi ndi yofunika kuposa mawu chikwi.</item>
+            <item>Moyo wopanda nyimbo ukanakhala cholakwa. - Nietzsche</item>
+            <item>Kukhala chete pakati pa manotsi nawonso ndi nyimbo.</item>
+            <item>Pezani mtundu watsopano lero!</item>
+            <item>Nyimbo za Pop zinayamba m\'ma 1950.</item>
+            <item>Album yogulitsidwa kwambiri padziko lonse ndi "Thriller" ya Michael Jackson.</item>
+            <item>Aygün Kazımova – diva wa Azerbaijan.</item>
+            <item>Paster ndani, Qazanar ndani?</item> <item>Respeckt Epi – mawu a Baku rap.</item>
+            <item>Brilliant – mphamvu yokongola ya siteji.</item>
+            <item>Miri Yusif – mawu omwe anabweretsa Reggae ku Baku.</item>
+            <item>Röya – kamvekedwe ka mtima.</item>
+            <item>"Baku Rap" – mzimu wa msewu pa maikolofoni.</item>
+            <item>Sevda – chizindikiro cha chikondi.</item>
+            <item>Çingiz Mustafayev – mawu olankhula ndi gitala.</item>
+            <item>"Nyimbo za Azerbaijani – kuphatikiza kwa mugham ndi zamakono."</item>
+            <item>Beyoncé – mfumukazi ya siteji yapadziko lonse.</item>
+            <item>Eminem – katswiri wa maikolofoni.</item>
+            <item>K-pop – nyimbo yosandulika kuvina.</item>
+            <item>Ed Sheeran – zakukhosi zolembedwa ndi gitala.</item>
+            <item>Billie Eilish – mawu omveka m\'kati mwa chete.</item>
+            <item>Shakira – kamvekedwe kali m\'mwazi wa Chilatini.</item>
+            <item>Rihanna – funde lochokera ku Barbados kupita kudziko lonse.</item>
+            <item>Travis Scott – kuphulika pa siteji.</item>
+            <item>Adele – nyimbo ya mitima yosweka.</item>
+            <item>Nyimbo – chilankhulo chofala cha dziko lonse lapansi.</item>
+            <item>Nusrat Fateh Ali Khan – mzimu wa nyimbo za Qawwali.</item>
+            <item>Runa Laila – nthano ya dziko la Bengali ndi Hindi.</item>
+            <item>Angelique Kidjo – mawu a siteji ya ku Africa.</item>
+            <item>Youssou N’Dour – mawu ku Senegal, chizindikiro padziko lonse.</item>
+            <item>Oumou Sangaré – mfumukazi ya nyimbo za ku Mali.</item>
+            <item>Dimash Kudaibergen – chozizwitsa cha mawu cha ku Kazakh.</item>
+            <item>Munisa Rizayeva – nkhope ya nyimbo za pop za ku Uzbek.</item>
+            <item>Sevara Nazarkhan – electro-mugham ndi nthano ya dziko.</item>
+            <item>Alla Pugacheva – nthano ya nyimbo za USSR.</item>
+            <item>Miyagi &amp; Andy Panda – oyambitsa a rap ya ku Russia ndi nyimbo za m\'mizinda.</item>
+
+
+    </string-array>
+
+</resources>

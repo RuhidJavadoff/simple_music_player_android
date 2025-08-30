@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:paddingTop="16dp"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:clipToPadding="false"
+    tools:context=".ui.fragment.SettingsFragmentCustom">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/settings_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:text="@string/title_activity_settings"
+            android:textColor="?attr/colorOnBackground"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:columnCount="2"
+            android:rowCount="2"
+            android:useDefaultMargins="true">
+
+            <LinearLayout
+                android:id="@+id/setting_theme"
+                style="@style/SettingsCardStyle"
+                android:layout_width="0dp"      android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_gravity="fill">
+
+                <ImageView
+                    style="@style/SettingsCardIconStyle"
+                    android:src="@drawable/ic_theme"
+                    android:contentDescription="@string/setting_theme_title"/>
+                <TextView
+                    style="@style/SettingsCardTitleStyle"
+                    android:text="@string/setting_theme_title" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/setting_timer"
+                style="@style/SettingsCardStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_gravity="fill">
+                <ImageView
+                    style="@style/SettingsCardIconStyle"
+                    android:src="@drawable/ic_timer"
+                    android:contentDescription="@string/setting_timer_title"/>
+                <TextView
+                    style="@style/SettingsCardTitleStyle"
+                    android:text="@string/setting_timer_title" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/setting_playback_options"
+                style="@style/SettingsCardStyle"
+                android:layout_width="0dp"      android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_gravity="fill">
+                <ImageView
+                    style="@style/SettingsCardIconStyle"
+                    android:src="@drawable/ic_playback_options"
+                    android:contentDescription="@string/setting_playback_options_title"/>
+                <TextView
+                    style="@style/SettingsCardTitleStyle"
+                    android:text="@string/setting_playback_options_title" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/setting_language"
+                style="@style/SettingsCardStyle"
+                android:layout_width="0dp"      android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_gravity="fill">
+                <ImageView
+                    style="@style/SettingsCardIconStyle"
+                    android:src="@drawable/ic_language"
+                    android:contentDescription="@string/setting_language_title"/>
+                <TextView
+                    style="@style/SettingsCardTitleStyle"
+                    android:text="@string/setting_language_title" />
+            </LinearLayout>
+        </GridLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/setting_category_more"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:layout_marginStart="4dp"
+            android:layout_marginBottom="8dp"
+            android:textStyle="bold"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/settings_bottom_background"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp">
+
+            <TextView
+                android:id="@+id/setting_share_app"
+                style="@style/SettingsBottomItemStyle"
+                android:text="@string/setting_share_app_title"
+                app:drawableStartCompat="@drawable/ic_share" />
+            <TextView
+                android:id="@+id/setting_send_feedback"
+                style="@style/SettingsBottomItemStyle"
+                android:text="@string/setting_feedback_title"
+                app:drawableStartCompat="@drawable/ic_feedback" />
+            <TextView
+                android:id="@+id/setting_other_apps_link"
+                style="@style/SettingsBottomItemStyle"
+                android:text="@string/menu_other_apps"
+                app:drawableStartCompat="@drawable/ic_other_apps" />
+            <TextView
+                android:id="@+id/setting_privacy_link"
+                style="@style/SettingsBottomItemStyle"
+                android:text="@string/menu_privacy"
+                app:drawableStartCompat="@drawable/ic_privacy" />
+            <TextView
+                android:id="@+id/setting_about_link"
+                style="@style/SettingsBottomItemStyle"
+                android:text="@string/menu_about"
+                app:drawableStartCompat="@drawable/ic_about" />
+            <TextView
+                android:id="@+id/setting_follow_link"
+                style="@style/SettingsBottomItemStyle"
+                android:text="@string/social"
+                app:drawableStartCompat="@drawable/ic_social" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/setting_version_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:text="@string/setting_version_info"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+</ScrollView>

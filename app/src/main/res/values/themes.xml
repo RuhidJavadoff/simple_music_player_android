@@ -1,0 +1,371 @@
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <style name="SettingsCardStyle">
+
+        <item name="android:tint">?attr/colorPrimary</item>
+
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_rowWeight">1</item>
+        <item name="android:layout_gravity">fill</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+
+
+    </style>
+
+    <style name="ShapeAppearance.App.RoundedCorners8dp" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <style name="FullScreenActionButton" parent="Widget.AppCompat.ImageButton">
+        <item name="android:tint">?attr/colorPrimary</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:scaleType">centerInside</item>
+
+    </style>
+
+    <style name="ShapeAppearance.App.CornerSize10Percent" parent="">
+        <item name="android:tint">?attr/colorOnSurface</item>
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">10%</item>
+    </style>
+
+    <style name="SettingsCardIconStyle">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:tint">?attr/colorPrimary</item>
+    </style>
+
+    <style name="SettingsCardTitleStyle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="SettingsBottomItemStyle">
+
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:drawablePadding">16dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:tint">?attr/colorPrimary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:drawableTint">?attr/colorPrimary</item>
+    </style>
+
+    <style name="SongOptionImageButton">
+
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:tint">?attr/colorPrimary</item>
+        <item name="android:minHeight">56dp</item>
+    </style>
+
+    <style name="AppTheme.PopupMenu" parent="Widget.MaterialComponents.PopupMenu.Overflow">
+        <item name="android:background">?attr/colorSurfaceContainer</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="AppTheme.NumberPicker" parent="AppTheme">
+        <item name="android:textColorPrimary">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/md_theme_light_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_light_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_light_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_light_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/md_theme_light_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_light_onSecondary</item>
+        <item name="colorSecondaryContainer">@color/md_theme_light_secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_light_onSecondaryContainer</item>
+        <item name="colorTertiary">@color/md_theme_light_tertiary</item>
+        <item name="colorOnTertiary">@color/md_theme_light_onTertiary</item>
+        <item name="colorTertiaryContainer">@color/md_theme_light_tertiaryContainer</item>
+        <item name="colorOnTertiaryContainer">@color/md_theme_light_onTertiaryContainer</item>
+        <item name="colorError">@color/md_theme_light_error</item>
+        <item name="colorOnError">@color/md_theme_light_onError</item>
+        <item name="colorErrorContainer">@color/md_theme_light_errorContainer</item>
+        <item name="colorOnErrorContainer">@color/md_theme_light_onErrorContainer</item>
+        <item name="colorControlNormal">?attr/colorPrimary</item>
+        <item name="android:colorBackground">@color/md_theme_light_background</item>
+        <item name="colorOnBackground">@color/md_theme_light_onBackground</item>
+        <item name="colorSurface">@color/md_theme_light_surface</item>
+        <item name="colorOnSurface">@color/md_theme_light_onSurface</item>
+        <item name="colorSurfaceVariant">@color/md_theme_light_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_light_onSurfaceVariant</item>
+        <item name="colorOutline">@color/md_theme_light_outline</item>
+        <item name="colorSurfaceContainerLowest">@color/md_theme_light_surfaceContainerLowest</item>
+        <item name="colorSurfaceContainerLow">@color/md_theme_light_surfaceContainerLow</item>
+        <item name="colorSurfaceContainer">@color/md_theme_light_surfaceContainer</item>
+        <item name="colorSurfaceContainerHigh">@color/md_theme_light_surfaceContainerHigh</item>
+        <item name="colorSurfaceContainerHighest">@color/md_theme_light_surfaceContainerHighest</item>
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="toolbarStyle">@style/Widget.Material3.Toolbar</item>
+        <item name="android:popupTheme">@style/AppTheme.PopupMenu</item>
+        <item name="popupTheme">@style/AppTheme.PopupMenu</item>
+        <item name="backgroundOverlayColor">@color/overlay_default_light_theme</item>
+    </style>
+
+    <style name="AppTheme.BaseAccentLight" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorOnError">@color/md_theme_light_onError</item>
+        <item name="colorErrorContainer">@color/md_theme_light_errorContainer</item>
+        <item name="colorOnErrorContainer">@color/md_theme_light_onErrorContainer</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item> <item name="toolbarStyle">@style/Widget.Material3.Toolbar</item>
+        <item name="android:popupTheme">@style/AppTheme.PopupMenu</item>
+        <item name="popupTheme">@style/AppTheme.PopupMenu</item>
+        <item name="colorError">@color/md_theme_light_error</item>
+        <item name="colorControlNormal">?attr/colorPrimary</item>
+    </style>
+
+    <style name="AppTheme.Green" parent="AppTheme.BaseAccentLight">
+        <item name="colorPrimary">@color/theme_green_primary_light</item>
+        <item name="colorOnPrimary">@color/theme_green_onPrimary_light</item>
+        <item name="colorPrimaryContainer">@color/theme_green_primaryContainer_light</item>
+        <item name="colorOnPrimaryContainer">@color/theme_green_onPrimaryContainer_light</item>
+        <item name="colorSecondary">@color/theme_green_secondary_light</item>
+        <item name="colorOnSecondary">@color/theme_green_onSecondary_light</item>
+        <item name="colorSecondaryContainer">@color/theme_green_secondaryContainer_light</item>
+        <item name="colorOnSecondaryContainer">@color/theme_green_onSecondaryContainer_light</item>
+        <item name="android:colorBackground">@color/theme_green_background_light</item>
+        <item name="colorOnBackground">@color/theme_green_onBackground_light</item>
+        <item name="colorSurface">@color/theme_green_surface_light</item>
+        <item name="colorOnSurface">@color/theme_green_onSurface_light</item>
+        <item name="colorSurfaceVariant">@color/theme_green_surfaceVariant_light</item>
+        <item name="colorOnSurfaceVariant">@color/theme_green_onSurfaceVariant_light</item>
+        <item name="colorOutline">@color/theme_green_outline_light</item>
+        <item name="colorSurfaceContainerLowest">@color/theme_green_surfaceContainerLowest_light</item>
+        <item name="colorSurfaceContainerLow">@color/theme_green_surfaceContainerLow_light</item>
+        <item name="colorSurfaceContainer">@color/theme_green_surfaceContainer_light</item>
+        <item name="colorSurfaceContainerHigh">@color/theme_green_surfaceContainerHigh_light</item>
+        <item name="colorSurfaceContainerHighest">@color/theme_green_surfaceContainerHighest_light</item>
+        <item name="backgroundOverlayColor">@color/overlay_green_theme_light</item>
+    </style>
+
+    <style name="AppTheme.Blue" parent="AppTheme.BaseAccentLight">
+        <item name="colorPrimary">@color/theme_blue_primary_light</item>
+        <item name="colorOnPrimary">@color/theme_blue_onPrimary_light</item>
+        <item name="colorPrimaryContainer">@color/theme_blue_primaryContainer_light</item>
+        <item name="colorOnPrimaryContainer">@color/theme_blue_onPrimaryContainer_light</item>
+        <item name="android:colorBackground">@color/theme_blue_background_light</item>
+        <item name="colorOnBackground">@color/theme_blue_onBackground_light</item>
+        <item name="colorSurface">@color/theme_blue_surface_light</item>
+        <item name="colorOnSurface">@color/theme_blue_onSurface_light</item>
+        <item name="colorSurfaceVariant">@color/theme_blue_surfaceVariant_light</item>
+        <item name="colorOnSurfaceVariant">@color/theme_blue_onSurfaceVariant_light</item>
+        <item name="colorOutline">@color/theme_blue_outline_light</item>
+        <item name="colorSurfaceContainerLowest">@color/theme_blue_surfaceContainerLowest_light</item>
+        <item name="colorSurfaceContainerLow">@color/theme_blue_surfaceContainerLow_light</item>
+        <item name="colorSurfaceContainer">@color/theme_blue_surfaceContainer_light</item>
+        <item name="colorSurfaceContainerHigh">@color/theme_blue_surfaceContainerHigh_light</item>
+        <item name="colorSurfaceContainerHighest">@color/theme_blue_surfaceContainerHighest_light</item>
+        <item name="backgroundOverlayColor">@color/overlay_blue_theme_light</item>
+    </style>
+
+    <style name="AppTheme.Pink" parent="AppTheme.BaseAccentLight">
+        <item name="colorPrimary">@color/theme_pink_primary_light</item>
+        <item name="colorOnPrimary">@color/theme_pink_onPrimary_light</item>
+        <item name="colorPrimaryContainer">@color/theme_pink_primaryContainer_light</item>
+        <item name="colorOnPrimaryContainer">@color/theme_pink_onPrimaryContainer_light</item>
+        <item name="android:colorBackground">@color/theme_pink_background_light</item>
+        <item name="colorOnBackground">@color/theme_pink_onBackground_light</item>
+        <item name="colorSurface">@color/theme_pink_surface_light</item>
+        <item name="colorOnSurface">@color/theme_pink_onSurface_light</item>
+        <item name="colorSurfaceVariant">@color/theme_pink_surfaceVariant_light</item>
+        <item name="colorOnSurfaceVariant">@color/theme_pink_onSurfaceVariant_light</item>
+        <item name="colorOutline">@color/theme_pink_outline_light</item>
+        <item name="colorSurfaceContainer">@color/theme_pink_surfaceContainer_light</item>
+        <item name="backgroundOverlayColor">@color/overlay_pink_theme_light</item>
+    </style>
+
+    <style name="AppTheme.Purple" parent="AppTheme.BaseAccentLight">
+        <item name="colorPrimary">@color/theme_purple_primary_light</item>
+        <item name="colorOnPrimary">@color/theme_purple_onPrimary_light</item>
+        <item name="colorPrimaryContainer">@color/theme_purple_primaryContainer_light</item>
+        <item name="colorOnPrimaryContainer">@color/theme_purple_onPrimaryContainer_light</item>
+        <item name="android:colorBackground">@color/theme_purple_background_light</item>
+        <item name="colorOnBackground">@color/theme_purple_onBackground_light</item>
+        <item name="colorSurface">@color/theme_purple_surface_light</item>
+        <item name="colorOnSurface">@color/theme_purple_onSurface_light</item>
+        <item name="colorSurfaceVariant">@color/theme_purple_surfaceVariant_light</item>
+        <item name="colorOnSurfaceVariant">@color/theme_purple_onSurfaceVariant_light</item>
+        <item name="colorOutline">@color/theme_purple_outline_light</item>
+        <item name="colorSurfaceContainer">@color/theme_purple_surfaceContainer_light</item>
+        <item name="backgroundOverlayColor">@color/overlay_purple_theme_light</item>
+    </style>
+
+    <style name="AppTheme.Orange" parent="AppTheme.BaseAccentLight">
+        <item name="colorPrimary">@color/theme_orange_primary_light</item>
+        <item name="colorOnPrimary">@color/theme_orange_onPrimary_light</item>
+        <item name="colorPrimaryContainer">@color/theme_orange_primaryContainer_light</item>
+        <item name="colorOnPrimaryContainer">@color/theme_orange_onPrimaryContainer_light</item>
+        <item name="android:colorBackground">@color/theme_orange_background_light</item>
+        <item name="colorOnBackground">@color/theme_orange_onBackground_light</item>
+        <item name="colorSurface">@color/theme_orange_surface_light</item>
+        <item name="colorOnSurface">@color/theme_orange_onSurface_light</item>
+        <item name="colorSurfaceVariant">@color/theme_orange_surfaceVariant_light</item>
+        <item name="colorOnSurfaceVariant">@color/theme_orange_onSurfaceVariant_light</item>
+        <item name="colorOutline">@color/theme_orange_outline_light</item>
+        <item name="colorSurfaceContainer">@color/theme_orange_surfaceContainer_light</item>
+        <item name="backgroundOverlayColor">@color/overlay_orange_theme_light</item>
+    </style>
+
+    <style name="AppTheme.Red" parent="AppTheme.BaseAccentLight">
+        <item name="colorPrimary">@color/theme_red_primary_light</item>
+        <item name="colorOnPrimary">@color/theme_red_onPrimary_light</item>
+        <item name="colorPrimaryContainer">@color/theme_red_primaryContainer_light</item>
+        <item name="colorOnPrimaryContainer">@color/theme_red_onPrimaryContainer_light</item>
+        <item name="android:colorBackground">@color/theme_red_background_light</item>
+        <item name="colorOnBackground">@color/theme_red_onBackground_light</item>
+        <item name="colorSurface">@color/theme_red_surface_light</item>
+        <item name="colorOnSurface">@color/theme_red_onSurface_light</item>
+        <item name="colorSurfaceVariant">@color/theme_red_surfaceVariant_light</item>
+        <item name="colorOnSurfaceVariant">@color/theme_red_onSurfaceVariant_light</item>
+        <item name="colorOutline">@color/theme_red_outline_light</item>
+        <item name="colorSurfaceContainer">@color/theme_red_surfaceContainer_light</item>
+        <item name="backgroundOverlayColor">@color/overlay_red_theme_light</item>
+    </style>
+
+    <style name="ToolbarQuoteTextStyle">
+        <item name="android:textAppearance">?attr/textAppearanceSubtitle2</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:textStyle">italic</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:ellipsize">marquee</item>
+        <item name="android:marqueeRepeatLimit">marquee_forever</item>
+        <item name="android:focusable">true</item>
+        <item name="android:focusableInTouchMode">true</item>
+    </style>
+
+    <style name="ShapeAppearance.App.Widget.RoundedAlbumArt" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/widget_album_art_corner_radius</item> </style>
+
+    <style name="ShapeAppearance.App.CircleImageView" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20%</item>
+    </style>
+
+    <style name="AppTheme.BaseAccentDark" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorError">@color/md_theme_dark_error</item>
+        <item name="colorOnError">@color/md_theme_dark_onError</item>
+        <item name="colorErrorContainer">@color/md_theme_dark_errorContainer</item>
+        <item name="colorOnErrorContainer">@color/md_theme_dark_onErrorContainer</item>
+
+        <item name="android:statusBarColor">?attr/colorSurface</item> <item name="toolbarStyle">@style/Widget.Material3.Toolbar</item>
+        <item name="android:popupTheme">@style/AppTheme.PopupMenu</item>
+        <item name="popupTheme">@style/AppTheme.PopupMenu</item>
+        <item name="colorControlNormal">?attr/colorPrimary</item>
+    </style>
+
+    <style name="AppTheme.CosmicNightDark" parent="AppTheme.BaseAccentDark"> <item name="colorPrimary">@color/theme_cosmic_night_dark_primary</item>
+        <item name="colorOnPrimary">@color/theme_cosmic_night_dark_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/theme_cosmic_night_dark_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/theme_cosmic_night_dark_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/theme_cosmic_night_dark_secondary</item>
+        <item name="colorOnSecondary">@color/theme_cosmic_night_dark_onSecondary</item>
+        <item name="android:colorBackground">@color/theme_cosmic_night_dark_background</item>
+        <item name="colorOnBackground">@color/theme_cosmic_night_dark_onBackground</item>
+        <item name="colorSurface">@color/theme_cosmic_night_dark_surface</item>
+        <item name="colorOnSurface">@color/theme_cosmic_night_dark_onSurface</item>
+        <item name="backgroundOverlayColor">@color/overlay_cosmic_night_dark</item>
+    </style>
+
+    <style name="AppTheme.MorningFogLight" parent="AppTheme.BaseAccentLight">
+        <item name="colorPrimary">@color/theme_morning_fog_light_primary</item>
+        <item name="colorOnPrimary">@color/theme_morning_fog_light_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/theme_morning_fog_light_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/theme_morning_fog_light_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/theme_morning_fog_light_secondary</item>
+        <item name="colorOnSecondary">@color/theme_morning_fog_light_onSecondary</item>
+        <item name="android:colorBackground">@color/theme_morning_fog_light_background</item>
+        <item name="colorOnBackground">@color/theme_morning_fog_light_onBackground</item>
+        <item name="colorSurface">@color/theme_morning_fog_light_surface</item>
+        <item name="colorOnSurface">@color/theme_morning_fog_light_onSurface</item>
+        <item name="backgroundOverlayColor">@color/overlay_morning_fog_light</item>
+    </style>
+
+    <style name="AppTheme.GreenHarmonyLight" parent="AppTheme.BaseAccentLight">
+        <item name="colorPrimary">@color/theme_green_harmony_light_primary</item>
+        <item name="colorOnPrimary">@color/theme_green_harmony_light_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/theme_green_harmony_light_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/theme_green_harmony_light_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/theme_green_harmony_light_secondary</item>
+        <item name="colorOnSecondary">@color/theme_green_harmony_light_onSecondary</item>
+        <item name="android:colorBackground">@color/theme_green_harmony_light_background</item>
+        <item name="colorOnBackground">@color/theme_green_harmony_light_onBackground</item>
+        <item name="colorSurface">@color/theme_green_harmony_light_surface</item>
+        <item name="colorOnSurface">@color/theme_green_harmony_light_onSurface</item>
+        <item name="backgroundOverlayColor">@color/overlay_green_harmony_light</item>
+    </style>
+
+    <style name="AppTheme.GreenHarmonyDark" parent="AppTheme.BaseAccentDark"> <item name="colorPrimary">@color/theme_green_harmony_dark_primary</item>
+        <item name="colorOnPrimary">@color/theme_green_harmony_dark_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/theme_green_harmony_dark_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/theme_green_harmony_dark_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/theme_green_harmony_dark_secondary</item>
+        <item name="colorOnSecondary">@color/theme_green_harmony_dark_onSecondary</item>
+        <item name="android:colorBackground">@color/theme_green_harmony_dark_background</item>
+        <item name="colorOnBackground">@color/theme_green_harmony_dark_onBackground</item>
+        <item name="colorSurface">@color/theme_green_harmony_dark_surface</item>
+        <item name="colorOnSurface">@color/theme_green_harmony_dark_onSurface</item>
+        <item name="backgroundOverlayColor">@color/overlay_green_harmony_dark</item>
+    </style>
+
+    <style name="AppTheme.GoldenDawnLight" parent="AppTheme.BaseAccentLight">
+        <item name="colorPrimary">@color/theme_golden_dawn_light_primary</item>
+        <item name="colorOnPrimary">@color/theme_golden_dawn_light_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/theme_golden_dawn_light_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/theme_golden_dawn_light_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/theme_golden_dawn_light_secondary</item>
+        <item name="colorOnSecondary">@color/theme_golden_dawn_light_onSecondary</item>
+        <item name="android:colorBackground">@color/theme_golden_dawn_light_background</item>
+        <item name="colorOnBackground">@color/theme_golden_dawn_light_onBackground</item>
+        <item name="colorSurface">@color/theme_golden_dawn_light_surface</item>
+        <item name="colorOnSurface">@color/theme_golden_dawn_light_onSurface</item>
+        <item name="backgroundOverlayColor">@color/overlay_golden_dawn_light</item>
+    </style>
+
+    <style name="AppTheme.DeepWatersDark" parent="AppTheme.BaseAccentDark"> <item name="colorPrimary">@color/theme_deep_waters_dark_primary</item>
+        <item name="colorOnPrimary">@color/theme_deep_waters_dark_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/theme_deep_waters_dark_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/theme_deep_waters_dark_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/theme_deep_waters_dark_secondary</item>
+        <item name="colorOnSecondary">@color/theme_deep_waters_dark_onSecondary</item>
+        <item name="android:colorBackground">@color/theme_deep_waters_dark_background</item>
+        <item name="colorOnBackground">@color/theme_deep_waters_dark_onBackground</item>
+        <item name="colorSurface">@color/theme_deep_waters_dark_surface</item>
+        <item name="colorOnSurface">@color/theme_deep_waters_dark_onSurface</item>
+        <item name="backgroundOverlayColor">@color/overlay_deep_waters_dark</item>
+    </style>
+
+</resources>

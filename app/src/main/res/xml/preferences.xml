@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <androidx.preference.PreferenceCategory
+        app:key="category_appearance"
+        app:title="@string/pref_category_appearance"> <androidx.preference.SwitchPreferenceCompat
+        app:key="pref_dark_mode"
+        app:title="@string/pref_dark_mode_title" app:summary="@string/pref_dark_mode_summary" app:icon="@drawable/ic_dark_mode" app:defaultValue="false" /> </androidx.preference.PreferenceCategory>
+
+    <androidx.preference.PreferenceCategory
+        app:key="category_links"
+        app:title="@string/pref_category_links"> <Preference
+        app:key="pref_other_apps"
+        app:title="@string/menu_other_apps" app:summary="@string/pref_other_apps_summary" app:icon="@drawable/ic_other_apps" /> <Preference
+        app:key="pref_privacy"
+        app:title="@string/menu_privacy" app:summary="@string/pref_privacy_summary" app:icon="@drawable/ic_privacy" /> <Preference
+        app:key="pref_about"
+        app:title="@string/menu_about" app:summary="@string/pref_about_summary" app:icon="@drawable/ic_about" /> <Preference
+        app:key="pref_follow"
+        app:title="@string/social" app:summary="@string/pref_follow_summary" app:icon="@drawable/ic_social" /> <Preference
+        app:key="pref_version"
+        app:title="@string/pref_version_title" app:summary="1.0.0 (Beta)" app:selectable="false" /> </androidx.preference.PreferenceCategory>
+
+</androidx.preference.PreferenceScreen>

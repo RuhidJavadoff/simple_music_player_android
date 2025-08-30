@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/ic_home" android:title="@string/title_home" /> <item
+    android:id="@+id/navigation_albums"
+    android:icon="@drawable/ic_album" android:title="@string/title_albums" />
+
+    <item
+        android:id="@+id/navigation_online"
+        android:icon="@drawable/ic_online" android:title="@string/title_online" />
+
+</menu>

@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مشغل موسيقى بسيط</string>
+
+    <string name="cd_donate">تبرع</string>
+    <string name="cd_settings">الإعدادات</string>
+    <string name="title_podcasts">بودكاست</string>
+    <string name="title_radio">راديو</string>
+    <string name="cd_music_list">قائمة الموسيقى</string>
+
+    <string name="setting_theme_title">السمة</string>
+    <string name="setting_theme_status_default">افتراضي النظام</string>
+    <string name="setting_timer_title">مؤقت النوم</string>
+    <string name="setting_timer_status_off">إيقاف</string>
+
+    <string name="setting_language_title">اللغة</string>
+    <string name="setting_playback_time_text">وقت التشغيل</string>
+    <string name="setting_hidden_files_text">الملفات المخفية</string>
+    <string name="setting_recently_deleted_text">المحذوفة مؤخرًا</string>
+    <string name="setting_playback_settings_title">إعدادات التشغيل</string>
+
+    <string name="setting_category_more">المزيد</string>
+
+    <string name="setting_version_info">الإصدار</string>
+
+    <string name="pref_category_appearance">المظهر</string>
+    <string name="pref_dark_mode_title">الوضع الداكن</string>
+    <string name="pref_dark_mode_summary">تلقائي / دائمًا فاتح / دائمًا داكن</string>
+    <string name="pref_category_links">معلومات إضافية</string>
+    <string name="pref_other_apps_summary">اكتشف تطبيقاتنا الأخرى</string>
+    <string name="pref_privacy_summary">اقرأ سياسة الخصوصية الخاصة بنا</string>
+    <string name="pref_about_summary">إصدار التطبيق والمعلومات</string>
+    <string name="pref_follow_summary">تابعنا على Telegram</string>
+    <string name="pref_version_title">الإصدار</string>
+
+    <string name="menu_donate">تبرع</string>
+    <string name="menu_settings">الإعدادات</string>
+    <string name="menu_other_apps">تطبيقات أخرى</string>
+    <string name="menu_privacy">سياسة الخصوصية</string>
+    <string name="menu_about">حول التطبيق</string>
+    <string name="menu_follow">تابعنا على Telegram</string>
+    <string name="title_activity_settings">الإعدادات</string>
+
+    <string name="cd_logo">شعار التطبيق</string>
+    <string name="cd_album_art">صورة الألبوم</string>
+    <string name="cd_more_options">المزيد من الخيارات</string>
+    <string name="cd_previous">الأغنية السابقة</string>
+    <string name="cd_play_pause">تشغيل / إيقاف مؤقت</string>
+    <string name="cd_next">الأغنية التالية</string>
+    <string name="loading">جارٍ التحميل…</string>
+    <string name="error_loading">تعذر تحميل الموسيقى.</string>
+    <string name="no_music_found">لم يتم العثور على موسيقى.</string>
+    <string name="permission_rationale">مطلوب إذن الوصول إلى التخزين لعرض الموسيقى.</string>
+    <string name="permission_denied_message">إذن الوصول إلى ملفات الموسيقى ضروري.</string>
+    <string name="channel_name">تشغيل الموسيقى</string>
+    <string name="channel_description">إشعارات تشغيل الموسيقى في الخلفية</string>
+    <string name="unknown_song">أغنية غير معروفة</string>
+    <string name="unknown_artist">فنان غير معروف</string>
+
+    <string name="setting_theme_dialog_title">اختر السمة</string>
+    <string name="confirm">تأكيد</string>
+
+    <string name="theme_entry_system">وضع الجهاز (افتراضي)</string>
+    <string name="theme_entry_light">الوضع الفاتح</string>
+    <string name="theme_entry_dark">الوضع الداكن</string>
+    <string name="theme_entry_blue">السمة الزرقاء</string>
+    <string name="theme_entry_green">السمة الخضراء</string>
+    <string name="theme_entry_pink">السمة الوردية</string>
+    <string name="theme_entry_purple">السمة الأرجوانية</string>
+    <string name="theme_entry_orange">السمة البرتقالية</string>
+    <string name="theme_entry_red">السمة الحمراء</string>
+
+    <string name="notification_title">الموسيقى تعمل</string>
+    <string name="notification_text">الخدمة نشطة</string>
+
+    <string name="theme_status_system">افتراضي النظام</string>
+    <string name="theme_status_light">فاتح</string>
+    <string name="theme_status_dark">داكن</string>
+    <string name="theme_status_blue">أزرق</string>
+    <string name="theme_status_green">أخضر</string>
+    <string name="theme_status_pink">وردي</string>
+    <string name="theme_status_purple">أرجواني</string>
+    <string name="theme_status_orange">برتقالي</string>
+    <string name="theme_status_red">أحمر</string>
+
+    <string name="setting_share_app_title">مشاركة التطبيق</string>
+    <string name="setting_feedback_title">إرسال ملاحظات</string>
+    <string name="share_chooser_title">مشاركة عبر</string>
+    <string name="feedback_chooser_title">إرسال بريد إلكتروني</string>
+    <string name="share_failed">تعذرت المشاركة.</string>
+    <string name="feedback_failed_no_app">لم يتم العثور على تطبيق بريد إلكتروني لإرسال الملاحظات.</string>
+    <string name="feedback_failed_generic">خطأ أثناء إرسال البريد الإلكتروني.</string>
+    <string name="url_open_failed_no_app">لم يتم العثور على تطبيق لفتح هذا الرابط.</string>
+    <string name="url_open_failed_generic">خطأ أثناء فتح الرابط.</string>
+
+    <string name="setting_version_info_dynamic">الإصدار %s</string>
+    <string name="setting_version_info_static">الإصدار</string>
+
+    <string name="playback_error_message">حدث خطأ أثناء تشغيل الموسيقى</string>
+
+    <string name="setting_timer_dialog_title">مؤقت النوم</string>
+    <string name="timer_hour_label">س</string>
+    <string name="timer_minute_label">د</string>
+    <string name="timer_set_button">ضبط الوقت</string>
+    <string name="timer_reset_button">إعادة ضبط</string>
+    <string name="cancel">إلغاء</string>
+
+    <string name="setting_playback_options_title">خيارات التشغيل</string>
+    <string name="playback_option_play_with_others">التشغيل مع تطبيقات أخرى</string>
+    <string name="playback_option_gapless">تشغيل بدون فجوات</string>
+    <string name="playback_option_crossfade">تلاشي متقاطع</string>
+    <string name="crossfade_value_seconds">%d ثانية</string>
+
+    <string name="search">بحث</string>
+    <string name="search_hint">عنوان الأغنية، الفنان، أو الألبوم...</string>
+    <string name="sort">فرز</string>
+
+    <string name="sort_title">فرز الموسيقى</string>
+    <string name="sort_by_newest">الأحدث أولاً</string>
+    <string name="sort_by_most_played">الأكثر تشغيلاً</string>
+    <string name="sort_by_a_to_z">من الألف إلى الياء</string>
+    <string name="sort_by_duration">حسب المدة</string>
+
+    <string name="title_home">الرئيسية</string>
+    <string name="title_albums">الألبومات</string>
+    <string name="title_online">عبر الإنترنت</string>
+
+    <string name="favorites_description">أغانيك المفضلة</string>
+    <string name="favorites_album_title">المفضلة</string>
+    <string name="favorites_album_description">أغانيك المفضلة</string>
+
+    <string name="cd_album_songs_list">قائمة الأغاني في الألبوم</string>
+
+    <string name="action_delete_song">حذف الأغنية</string>
+    <string name="action_share_song">مشاركة الأغنية</string>
+    <string name="action_set_as_ringtone">تعيين كنغمة رنين</string>
+    <string name="action_add_to_favorites">إضافة إلى المفضلة</string>
+    <string name="action_remove_from_favorites">إزالة من المفضلة</string>
+    <string name="cd_song_options_delete">حذف</string>
+    <string name="cd_song_options_share">مشاركة</string>
+    <string name="cd_song_options_ringtone">نغمة الرنين</string>
+    <string name="cd_song_options_favorite">إضافة/إزالة من المفضلة</string>
+
+    <string name="share_song_via">مشاركة الأغنية عبر...</string>
+    <string name="no_app_to_share">لم يتم العثور على تطبيق مناسب للمشاركة.</string>
+    <string name="error_sharing_song">خطأ أثناء مشاركة الأغنية.</string>
+
+    <string name="request_write_settings_permission">السماح بتعديل إعدادات النظام لتعيين نغمة الرنين.</string>
+    <string name="write_settings_permission_denied">تم رفض إذن تعيين نغمة الرنين.</string>
+    <string name="ringtone_file_not_found">لم يتم العثور على ملف الأغنية.</string>
+    <string name="set_as_ringtone_success">تم تعيين \'%1$s\' كنغمة رنين.</string>
+    <string name="set_as_ringtone_failed">خطأ أثناء تعيين نغمة الرنين.</string>
+
+    <string name="delete_song_confirmation_title">حذف الأغنية</string>
+    <string name="delete_song_confirmation_message">هل أنت متأكد أنك تريد حذف \'%1$s\' من الجهاز؟</string>
+    <string name="delete_song_success">تم حذف \'%1$s\' بنجاح.</string>
+    <string name="delete_song_failed">خطأ أثناء حذف \'%1$s\'.</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_cancel">إلغاء</string>
+
+    <string name="album_info_songs">%d أغاني</string>
+
+    <string name="action_close_selection_mode">إغلاق وضع التحديد</string>
+    <string name="action_select_all">تحديد الكل</string>
+    <string name="action_add_to_favorites_multiple">إضافة إلى المفضلة</string>
+    <string name="action_share_multiple">مشاركة</string>
+    <string name="action_delete_multiple">حذف</string>
+    <string name="selection_mode_title_selected">تم تحديد %d</string>
+
+    <string name="share_songs_via">مشاركة الأغاني عبر...</string>
+    <string name="delete_multiple_confirmation_title">حذف الأغاني</string>
+    <string name="delete_multiple_confirmation_message">هل أنت متأكد أنك تريد حذف %d أغاني؟</string>
+
+    <string name="action_select_items">تحديد العناصر</string>
+
+    <string name="action_back">رجوع</string>
+    <string name="cd_album_art_full">صورة الألبوم بملء الشاشة</string>
+    <string name="action_playback_speed">سرعة التشغيل</string>
+    <string name="action_sleep_timer">مؤقت النوم</string>
+    <string name="service_not_connected">غير متصل بالخدمة.</string>
+
+    <string name="action_repeat_one">تكرار (الأغنية الحالية)</string>
+    <string name="action_repeat_all">تكرار (كل القائمة)</string>
+    <string name="action_repeat_off">تكرار (إيقاف)</string>
+    <string name="action_shuffle_on">خلط (تشغيل)</string>
+    <string name="action_shuffle_off">خلط (إيقاف)</string>
+    <string name="deletion_confirmed_updating">تم تأكيد الحذف، جاري تحديث القائمة...</string>
+    <string name="deletion_cancelled_or_error">لم يتم حذف الأغنية (ألغى المستخدم/خطأ).</string>
+    <string name="error_loading_queue_items">تعذر تحميل الأغاني في قائمة الانتظار.</string>
+    <string name="error_creating_media_items">خطأ أثناء إنشاء عناصر الوسائط.</string>
+    <string name="error_restoring_queue_playback">خطأ أثناء استعادة قائمة انتظار التشغيل.</string>
+    <string name="error_setting_playback_speed">تعذر تغيير سرعة التشغيل.</string>
+    <string name="not_connected_error">غير متصل بالخدمة. يرجى المحاولة مرة أخرى.</string>
+    <string name="error_setting_sleep_timer">تعذر ضبط مؤقت النوم.</string>
+    <string name="sleep_timer_set_for_minutes">تم ضبط مؤقت النوم لمدة %1$d دقائق.</string>
+
+    <string name="connection_error_message">تعذر الاتصال بخدمة التشغيل.</string>
+
+    <string name="notification_channel_name">تشغيل الموسيقى</string>
+    <string name="notification_channel_description">قناة لإشعارات وعناصر تحكم تشغيل الموسيقى</string>
+
+    <string name="music_widget_description">تحكم في الموسيقى من شاشتك الرئيسية</string>
+    <string name="widget_default_title">عنوان الأغنية</string>
+    <string name="widget_default_artist">اسم الفنان</string>
+
+    <string name="search_language_hint">ابحث عن لغة...</string>
+    <string name="select_language_title">اختر اللغة</string>
+    <string name="cd_language_flag">علم اللغة</string>
+    <string name="cd_language_selected">اللغة المختارة</string>
+    <string name="system_language">لغة النظام</string>
+    <string name="selected_language_prefix">المختارة: %1$s</string>
+    <string name="share_app_subject">مشاركة تطبيق %1$s</string>
+    <string name="feedback_subject">%1$s - ملاحظات</string>
+    <string name="sleep_timer_set_for_minutes_toast">سيتوقف بعد %1$d دقائق</string>
+    <string name="sleep_timer_reset_toast">تمت إعادة ضبط المؤقت</string>
+    <string name="cd_podcast_thumbnail">صورة البودكاست</string>
+    <string name="filter_all_sources">الكل</string>
+    <string name="cd_blurred_background_art">صورة خلفية ضبابية</string>
+    <string name="cd_rewind_10_seconds">رجوع 10 ثوانٍ</string>
+    <string name="cd_forward_10_seconds">تقديم 10 ثوانٍ</string>
+    <string name="cd_expand_player">توسيع المشغل</string>
+    <string name="cd_collapse_player">طي المشغل</string>
+    <string name="cd_open_in_browser">فتح في المتصفح</string>
+    <string name="unknown_title">لا يوجد عنوان</string>
+    <string name="online_player_notification_title">مشغل عبر الإنترنت</string>
+    <string name="online_audio_notification_channel_name">بث صوتي عبر الإنترنت</string>
+    <string name="online_audio_notification_channel_desc">خدمة تشغيل الصوت في الخلفية للبودكاست والراديو</string>
+    <string name="now_playing">قيد التشغيل الآن</string>
+    <string name="paused_playback">متوقف مؤقتًا</string>
+    <string name="action_play">تشغيل</string>
+    <string name="action_pause">إيقاف مؤقت</string>
+    <string name="action_stop">إيقاف</string>
+    <string name="error_url_not_found">لم يتم العثور على عنوان URL للرابط.</string>
+    <string name="error_no_app_to_open_link">لم يتم العثور على تطبيق مناسب لفتح هذا الرابط.</string>
+    <string name="error_opening_link">حدث خطأ أثناء فتح الرابط.</string>
+    <string name="message_no_podcasts_found">لم يتم العثور على أي بودكاست.</string>
+    <string name="message_unknown_error">حدث خطأ غير معروف. يرجى المحاولة مرة أخرى لاحقًا.</string>
+    <string name="share_audio_title">مشاركة الصوت</string>
+    <string name="error_no_app_for_sharing">لم يتم العثور على تطبيق مناسب للمشاركة.</string>
+    <string name="message_no_podcasts_found_for_query">لم يتم العثور على نتائج لـ \'%1$s\'.</string>
+    <string name="radio_station_artwork_description">صورة محطة الراديو</string>
+    <string name="play_pause_button_description">زر التشغيل أو الإيقاف المؤقت</string>
+    <string name="message_no_radio_stations_found">لم يتم العثور على أي محطات إذاعية</string>
+    <string name="play_this_station_description">تشغيل هذه المحطة</string>
+    <string name="no_station_selected">لا توجد محطة إذاعية</string>
+    <string name="radio_notification_channel_name">تشغيل الراديو</string>
+    <string name="radio_notification_channel_desc">قناة إشعارات لمحطات الراديو</string>
+    <string name="unknown_radio_station">محطة راديو غير معروفة</string>
+    <string name="unknown_broadcaster">مذيع غير معروف</string>
+    <string name="now_playing_radio">قيد التشغيل الآن (راديو)</string>
+    <string name="paused_radio">الراديو متوقف مؤقتًا</string>
+    <string name="radio_player_notification_title">مشغل الراديو</string>
+    <string name="buffering">جارٍ التحميل...</string>
+    <string name="radio_is_playing">الراديو قيد التشغيل</string>
+    <string name="radio_mini_player_default_title">الراديو فارغ</string>
+    <string name="unknown_radio_station_name">بدون اسم</string>
+    <string name="setting_appearance_title">إعدادات المظهر</string>
+    <string name="tab_themes">السمات</string>
+    <string name="tab_backgrounds">الخلفيات</string>
+    <string name="cd_gallery_indicator">مؤشر الصورة المضافة من المعرض</string>
+    <string name="error_copying_image">تعذر نسخ الصورة</string>
+    <string name="error_opening_image_picker">تعذر فتح منتقي الصور</string>
+    <string name="add_from_gallery">إضافة من المعرض</string>
+    <string name="setting_background_blur_label">ضبابية الخلفية</string>
+    <string name="setting_background_blur_description">اضبط درجة ضبابية صورة الخلفية</string>
+    <string name="label_blur_value_dynamic">الضبابية: %d</string>
+    <string name="toast_blur_applied_restarting">تم تطبيق الضبابية %d. جارٍ إعادة التشغيل...</string>
+    <string name="setting_show_album_art_in_list">عرض صورة الألبوم في القائمة</string>
+    <string name="theme_entry_cosmic_night_dark">ليلة كونية (داكن)</string>
+    <string name="theme_entry_morning_fog_light">ضباب الصباح (فاتح)</string>
+    <string name="theme_entry_green_harmony_light">تناغم أخضر (فاتح)</string>
+    <string name="theme_entry_green_harmony_dark">تناغم أخضر (داكن)</string>
+    <string name="theme_entry_golden_dawn_light">فجر ذهبي (فاتح)</string>
+    <string name="theme_entry_deep_waters_dark">مياه عميقة (داكن)</string>
+    <string name="social">تابعنا!</string>
+
+</resources>

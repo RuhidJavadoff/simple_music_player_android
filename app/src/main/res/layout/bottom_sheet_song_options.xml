@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingTop="16dp"
+    android:paddingBottom="16dp"
+    android:paddingStart="8dp"
+    android:paddingEnd="8dp"
+    android:gravity="center_vertical"
+    android:background="?attr/colorSurfaceContainer" tools:context=".ui.fragment.SongOptionsBottomSheetFragment"> <ImageButton
+    android:id="@+id/btn_option_add_to_favorites"
+    style="@style/SongOptionImageButton"
+    android:src="@drawable/ic_favorite_border"
+    android:contentDescription="@string/cd_song_options_favorite" />
+
+    <ImageButton
+        android:id="@+id/btn_option_share"
+        style="@style/SongOptionImageButton"
+        android:src="@drawable/ic_share"
+        android:contentDescription="@string/cd_song_options_share" />
+
+    <ImageButton
+        android:id="@+id/btn_option_set_ringtone"
+        style="@style/SongOptionImageButton"
+        android:src="@drawable/ic_ringtone"
+        android:contentDescription="@string/cd_song_options_ringtone" />
+
+    <ImageButton
+        android:id="@+id/btn_option_delete"
+        style="@style/SongOptionImageButton"
+        android:src="@drawable/ic_delete"
+        android:contentDescription="@string/cd_song_options_delete" />
+
+</LinearLayout>

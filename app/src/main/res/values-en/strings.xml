@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Simple Music Player</string>
+    <string name="cd_donate">Donate</string>
+    <string name="cd_settings">Settings</string>
+
+    <string name="cd_music_list">Music list</string>
+    <string name="setting_theme_title">Theme</string>
+    <string name="setting_theme_status_default">System default</string>
+    <string name="setting_timer_title">Sleep Timer</string>
+    <string name="setting_timer_status_off">Off</string>
+    <string name="title_podcasts">Podcast</string>
+    <string name="title_radio">Radio</string>
+    <string name="setting_language_title">Language</string>
+    <string name="setting_playback_time_text">Playback Time</string>
+    <string name="setting_hidden_files_text">Hidden Files</string>
+    <string name="setting_recently_deleted_text">Recently Deleted</string>
+    <string name="setting_playback_settings_title">Playback Settings</string>
+
+    <string name="setting_category_more">More</string>
+
+    <string name="setting_version_info">Version</string>
+
+    <string name="pref_category_appearance">Appearance</string>
+    <string name="pref_dark_mode_title">Dark Mode</string>
+    <string name="pref_dark_mode_summary">Automatic / Always light / Always dark</string>
+    <string name="pref_category_links">More Information</string>
+    <string name="pref_other_apps_summary">Discover our other apps</string>
+    <string name="pref_privacy_summary">Read our privacy policy</string>
+    <string name="pref_about_summary">App version and information</string>
+    <string name="pref_follow_summary">Follow us on Telegram</string>
+    <string name="pref_version_title">Version</string>
+
+    <string name="menu_donate">Donate</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_other_apps">Other Apps</string>
+    <string name="menu_privacy">Privacy Policy</string>
+    <string name="menu_about">About App</string>
+    <string name="menu_follow">Follow Us on Telegram</string>
+    <string name="title_activity_settings">Settings</string>
+
+    <string name="cd_logo">App logo</string>
+    <string name="cd_album_art">Album art</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_previous">Previous track</string>
+    <string name="cd_play_pause">Play / Pause</string>
+    <string name="cd_next">Next track</string>
+    <string name="loading">Loading…</string>
+    <string name="error_loading">Could not load music.</string>
+    <string name="no_music_found">No music found.</string>
+    <string name="permission_rationale">Storage access permission is required to display music.</string>
+    <string name="permission_denied_message">Permission to access music files is essential.</string>
+    <string name="channel_name">Music Playback</string>
+    <string name="channel_description">Notifications for background music playback</string>
+    <string name="unknown_song">Unknown Song</string>
+    <string name="unknown_artist">Unknown Artist</string>
+
+    <string name="setting_theme_dialog_title">Choose Theme</string>
+    <string name="confirm">Confirm</string>
+
+    <string name="theme_entry_system">Device Mode (Default)</string>
+    <string name="theme_entry_light">Light Mode</string>
+    <string name="theme_entry_dark">Dark Mode</string>
+    <string name="theme_entry_blue">Blue Theme</string>
+    <string name="theme_entry_green">Green Theme</string>
+    <string name="theme_entry_pink">Pink Theme</string>
+    <string name="theme_entry_purple">Purple Theme</string>
+    <string name="theme_entry_orange">Orange Theme</string>
+    <string name="theme_entry_red">Red Theme</string>
+
+    <string name="notification_title">Playing music</string>
+    <string name="notification_text">Service is active</string>
+
+    <string name="theme_status_system">System default</string>
+    <string name="theme_status_light">Light</string>
+    <string name="theme_status_dark">Dark</string>
+    <string name="theme_status_blue">Blue</string>
+    <string name="theme_status_green">Green</string>
+    <string name="theme_status_pink">Pink</string>
+    <string name="theme_status_purple">Purple</string>
+    <string name="theme_status_orange">Orange</string>
+    <string name="theme_status_red">Red</string>
+
+    <string name="setting_share_app_title">Share App</string>
+    <string name="setting_feedback_title">Send Feedback</string>
+    <string name="share_chooser_title">Share via</string>
+    <string name="feedback_chooser_title">Send email</string>
+    <string name="share_failed">Could not share.</string>
+    <string name="feedback_failed_no_app">No email app found to send feedback.</string>
+    <string name="feedback_failed_generic">Error sending email.</string>
+    <string name="url_open_failed_no_app">No app found to open this link.</string>
+    <string name="url_open_failed_generic">Error opening link.</string>
+
+    <string name="setting_version_info_dynamic">Version %s</string>
+    <string name="setting_version_info_static">Version</string>
+
+    <string name="playback_error_message">Error playing music</string>
+
+    <string name="setting_timer_dialog_title">Sleep Timer</string>
+    <string name="timer_hour_label">hr</string>
+    <string name="timer_minute_label">min</string>
+    <string name="timer_set_button">Set Timer</string>
+    <string name="timer_reset_button">Reset</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="setting_playback_options_title">Playback Options</string>
+    <string name="playback_option_play_with_others">Play with other apps</string>
+    <string name="playback_option_gapless">Gapless playback</string>
+    <string name="playback_option_crossfade">Crossfade</string>
+    <string name="crossfade_value_seconds">%d sec</string>
+
+    <string name="search">Search</string>
+    <string name="search_hint">Song title, artist, or album...</string>
+    <string name="sort">Sort</string>
+
+    <string name="sort_title">Sort Music</string>
+    <string name="sort_by_newest">Newest</string>
+    <string name="sort_by_most_played">Most played</string>
+    <string name="sort_by_a_to_z">A to Z</string>
+    <string name="sort_by_duration">By duration</string>
+
+    <string name="title_home">Home</string>
+    <string name="title_albums">Albums</string>
+    <string name="title_online">Online</string>
+
+    <string name="favorites_description">Your favorite songs</string>
+    <string name="favorites_album_title">Favorites</string>
+    <string name="favorites_album_description">Your favorite songs</string>
+
+    <string name="cd_album_songs_list">List of songs in the album</string>
+
+    <string name="action_delete_song">Delete song</string>
+    <string name="action_share_song">Share song</string>
+    <string name="action_set_as_ringtone">Set as ringtone</string>
+    <string name="action_add_to_favorites">Add to favorites</string>
+    <string name="action_remove_from_favorites">Remove from favorites</string>
+    <string name="cd_song_options_delete">Delete</string>
+    <string name="cd_song_options_share">Share</string>
+    <string name="cd_song_options_ringtone">Ringtone</string>
+    <string name="cd_song_options_favorite">Add/Remove from favorites</string>
+
+    <string name="share_song_via">Share song via...</string>
+    <string name="no_app_to_share">No suitable app found to share.</string>
+    <string name="error_sharing_song">Error sharing song.</string>
+
+    <string name="request_write_settings_permission">Allow modifying system settings to set ringtone.</string>
+    <string name="write_settings_permission_denied">Permission denied to set ringtone.</string>
+    <string name="ringtone_file_not_found">Song file not found.</string>
+    <string name="set_as_ringtone_success">set as ringtone.</string>
+    <string name="set_as_ringtone_failed">Error setting ringtone.</string>
+
+    <string name="delete_song_confirmation_title">Delete Song</string>
+    <string name="delete_song_confirmation_message">Are you sure you want to delete \'%1$s\' from the device?</string>
+    <string name="delete_song_success">\'%1$s\' successfully deleted.</string>
+    <string name="delete_song_failed">Error deleting \'%1$s\'.</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+
+    <string name="album_info_songs">%d songs</string>
+
+    <string name="action_close_selection_mode">Close selection mode</string>
+    <string name="action_select_all">Select all</string>
+    <string name="action_add_to_favorites_multiple">Add to favorites</string>
+    <string name="action_share_multiple">Share</string>
+    <string name="action_delete_multiple">Delete</string>
+    <string name="selection_mode_title_selected">%d selected</string>
+
+    <string name="share_songs_via">Share songs via...</string>
+    <string name="delete_multiple_confirmation_title">Delete Songs</string>
+    <string name="delete_multiple_confirmation_message">Are you sure you want to delete %d songs?</string>
+
+    <string name="action_select_items">Select items</string>
+
+    <string name="action_back">Back</string>
+    <string name="cd_album_art_full">Full screen album art</string>
+    <string name="action_playback_speed">Playback speed</string>
+    <string name="action_sleep_timer">Sleep timer</string>
+    <string name="service_not_connected">Not connected to service.</string>
+
+    <string name="action_repeat_one">Repeat (current song)</string>
+    <string name="action_repeat_all">Repeat (all list)</string>
+    <string name="action_repeat_off">Repeat (off)</string>
+    <string name="action_shuffle_on">Shuffle (On)</string>
+    <string name="action_shuffle_off">Shuffle (Off)</string>
+    <string name="deletion_confirmed_updating">Deletion confirmed, updating list...</string>
+    <string name="deletion_cancelled_or_error">Song not deleted (user cancelled/error).</string>
+    <string name="error_loading_queue_items">Could not load songs in queue.</string>
+    <string name="error_creating_media_items">Error creating music items.</string>
+    <string name="error_restoring_queue_playback">Error restoring playback queue.</string>
+    <string name="error_setting_playback_speed">Could not change playback speed.</string>
+    <string name="not_connected_error">Not connected to service. Please try again.</string>
+    <string name="error_setting_sleep_timer">Could not set sleep timer.</string>
+    <string name="sleep_timer_set_for_minutes">Sleep timer set for %1$d minutes.</string>
+
+    <string name="connection_error_message">Could not connect to playback service.</string>
+
+    <string name="notification_channel_name">Music Playback</string>
+    <string name="notification_channel_description">Channel for music playback controls and information</string>
+
+    <string name="music_widget_description">Control music from your home screen</string>
+    <string name="widget_default_title">Track Title</string>
+    <string name="widget_default_artist">Artist Name</string>
+
+    <string name="search_language_hint">Search language...</string>
+    <string name="select_language_title">Select Language</string>
+    <string name="cd_language_flag">Language flag</string>
+    <string name="cd_language_selected">Selected language</string>
+    <string name="system_language">System Language</string>
+    <string name="selected_language_prefix">Selected: %1$s</string>
+    <string name="share_app_subject">Share %1$s App</string>
+    <string name="feedback_subject">%1$s - Feedback</string>
+    <string name="sleep_timer_set_for_minutes_toast">Will stop in %1$d minutes</string>
+    <string name="sleep_timer_reset_toast">Timer reset</string>
+    <string name="cd_podcast_thumbnail">Podcast thumbnail</string>
+    <string name="filter_all_sources">All</string>
+    <string name="cd_blurred_background_art">Blurred background art</string>
+    <string name="cd_rewind_10_seconds">Rewind 10 seconds</string>
+    <string name="cd_forward_10_seconds">Forward 10 seconds</string>
+    <string name="cd_expand_player">Expand player</string>
+    <string name="cd_collapse_player">Collapse player</string>
+    <string name="cd_open_in_browser">Open in browser</string>
+    <string name="unknown_title">No title</string>
+    <string name="online_player_notification_title">Online Player</string>
+    <string name="online_audio_notification_channel_name">Online Audio Stream</string>
+    <string name="online_audio_notification_channel_desc">Background audio playback service for podcasts and radio</string>
+    <string name="now_playing">Now playing</string>
+    <string name="paused_playback">Paused</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_stop">Stop</string>
+    <string name="error_url_not_found">URL for link not found.</string>
+    <string name="error_no_app_to_open_link">No suitable app found to open this link.</string>
+    <string name="error_opening_link">An error occurred while opening the link.</string>
+    <string name="message_no_podcasts_found">No podcasts found.</string>
+    <string name="message_unknown_error">An unknown error occurred. Please try again later.</string>
+    <string name="share_audio_title">Share Audio</string>
+    <string name="error_no_app_for_sharing">No suitable app found for sharing.</string>
+    <string name="message_no_podcasts_found_for_query">No results found for \'%1$s\'.</string>
+    <string name="radio_station_artwork_description">Radio station artwork</string>
+    <string name="play_pause_button_description">Play or Pause button</string>
+    <string name="message_no_radio_stations_found">No radio stations found</string>
+    <string name="play_this_station_description">Play this station</string>
+    <string name="no_station_selected">No radio</string>
+    <string name="radio_notification_channel_name">Radio Playback</string>
+    <string name="radio_notification_channel_desc">Notification channel for radio stations</string>
+    <string name="unknown_radio_station">Unknown Radio Station</string>
+    <string name="unknown_broadcaster">Unknown Broadcaster</string>
+    <string name="now_playing_radio">Now Playing (Radio)</string>
+    <string name="paused_radio">Radio Paused</string>
+    <string name="radio_player_notification_title">Radio Player</string>
+    <string name="buffering">buffering...</string>
+    <string name="radio_is_playing">Radio is playing</string>
+    <string name="radio_mini_player_default_title">Radio is empty</string>
+    <string name="unknown_radio_station_name">Untitled</string>
+    <string name="setting_appearance_title">Appearance Settings</string>
+    <string name="tab_themes">Themes</string>
+    <string name="tab_backgrounds">Backgrounds</string>
+    <string name="cd_gallery_indicator">Gallery added image indicator</string>
+    <string name="error_copying_image">Could not copy image</string>
+    <string name="error_opening_image_picker">Could not open image picker</string>
+    <string name="add_from_gallery">Add from Gallery</string>
+    <string name="setting_background_blur_label">Background Blur</string>
+    <string name="setting_background_blur_description">Adjust the blur level of the background image</string>
+    <string name="label_blur_value_dynamic">Blur: %d</string>
+    <string name="toast_blur_applied_restarting">Blur applied as %d. Restarting...</string>
+    <string name="setting_show_album_art_in_list">Show album art in list</string>
+    <string name="theme_entry_cosmic_night_dark">Cosmic Night (Dark)</string>
+    <string name="theme_entry_morning_fog_light">Morning Fog (Light)</string>
+    <string name="theme_entry_green_harmony_light">Green Harmony (Light)</string>
+    <string name="theme_entry_green_harmony_dark">Green Harmony (Dark)</string>
+    <string name="theme_entry_golden_dawn_light">Golden Dawn (Light)</string>
+    <string name="theme_entry_deep_waters_dark">Deep Waters (Dark)</string>
+    <string name="social">Follow us!</string>
+
+</resources>

@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nnwom Player a Ɛnyɛ Den</string>
+
+    <string name="cd_donate">Ma Adɔeɛ</string>
+    <string name="cd_settings">Nsiesieɛ</string>
+    <string name="cd_podcast_thumbnail">Podcast mfonini ketewa</string>
+    <string name="filter_all_sources">Nneɛma nyinaa</string>
+    <string name="cd_blurred_background_art">Akyi mfonini a ɛnyɛɛ kama</string>
+    <string name="cd_rewind_10_seconds">San w\'akyi simma 10</string>
+    <string name="cd_forward_10_seconds">Kɔ w\'anim simma 10</string>
+    <string name="cd_expand_player">Trɛw player no mu</string>
+    <string name="cd_collapse_player">Bu player no ano</string>
+    <string name="cd_open_in_browser">Bue wɔ browser mu</string>
+    <string name="unknown_title">Din nni hɔ</string>
+    <string name="online_player_notification_title">Online Player</string>
+    <string name="online_audio_notification_channel_name">Online Audio Stream</string>
+    <string name="online_audio_notification_channel_desc">Akyi nnyigyei bɔ sohwɛ ma podcast ne radio</string>
+    <string name="now_playing">Ɛrebɔ seesei</string>
+    <string name="paused_playback">Wɔagyae kakra</string>
+    <string name="action_play">Bɔ</string>
+    <string name="action_pause">Gyae kakra</string>
+    <string name="action_stop">Gyae</string>
+    <string name="error_url_not_found">Yennhu URL mma link no.</string>
+    <string name="error_no_app_to_open_link">App a ɛfata a wɔde bue link yi nni hɔ.</string>
+    <string name="error_opening_link">Mfomsoɔ aba bere a yɛrebue link no.</string>
+    <string name="message_no_podcasts_found">Yennhu podcast biara.</string>
+    <string name="message_unknown_error">Mfomsoɔ bi a yennhu aba. Yɛsrɛ wo, bɔ mmɔden bio akyire yi.</string>
+    <string name="share_audio_title">Kyɛ Audio</string>
+    <string name="error_no_app_for_sharing">App a ɛfata a wɔde bɛkyɛ nni hɔ.</string>
+    <string name="message_no_podcasts_found_for_query">Yennhu hwee mma \'%1$s\'.</string>
+    <string name="radio_station_artwork_description">Radio station mfonini</string>
+    <string name="play_pause_button_description">Play anaa Pause button</string>
+    <string name="message_no_radio_stations_found">Yennhu radio station biara</string>
+    <string name="play_this_station_description">Bɔ station yi</string>
+    <string name="no_station_selected">Radio nni hɔ</string>
+    <string name="radio_notification_channel_name">Radio Bɔ</string>
+    <string name="radio_notification_channel_desc">Notification channel ma radio stations</string>
+    <string name="unknown_radio_station">Radio Station a Yennim</string>
+    <string name="unknown_broadcaster">Ɔdawurubɔfo a Yennim</string>
+    <string name="now_playing_radio">Ɛrebɔ Seesei (Radio)</string>
+    <string name="paused_radio">Wɔagyae Radio no kakra</string>
+    <string name="radio_player_notification_title">Radio Player</string>
+    <string name="buffering">ɛretwe...</string>
+    <string name="radio_is_playing">Radio rebɔ</string>
+    <string name="radio_mini_player_default_title">Radio no da mpan</string>
+    <string name="unknown_radio_station_name">Edin nni hɔ</string>
+    <string name="setting_appearance_title">Ahosiesie Nsiesieɛ</string>
+    <string name="tab_themes">Themes</string>
+    <string name="tab_backgrounds">Akyi Nneɛma</string>
+    <string name="cd_gallery_indicator">Gallery mfonini a wɔde aka ho nsɛnkyerɛnne</string>
+    <string name="error_copying_image">Yɛantumi ankɔpi mfonini no</string>
+    <string name="error_opening_image_picker">Yɛantumi ambue mfonini yifo no</string>
+    <string name="add_from_gallery">Fa fri Gallery ka ho</string>
+    <string name="setting_background_blur_label">Akyi Mfonini a Ɛnyɛ Kama</string>
+    <string name="setting_background_blur_description">Siesie akyi mfonini no kama a ɛnyɛ no</string>
+    <string name="label_blur_value_dynamic">Ɛnyɛ kama: %d</string>
+    <string name="toast_blur_applied_restarting">Wɔde kama a ɛnyɛ %d ayɛ adwuma. Ɛresan ahyɛ ase...</string>
+    <string name="setting_show_album_art_in_list">Kyerɛ album mfonini wɔ list no mu</string>
+    <string name="theme_entry_cosmic_night_dark">Cosmic Anadwo (Tuntum)</string>
+    <string name="theme_entry_morning_fog_light">Anɔpa Mununkum (Hann)</string>
+    <string name="theme_entry_green_harmony_light">Green Harmony (Hann)</string>
+    <string name="theme_entry_green_harmony_dark">Green Harmony (Tuntum)</string>
+    <string name="theme_entry_golden_dawn_light">Sika Adwoa (Hann)</string>
+    <string name="theme_entry_deep_waters_dark">Nsuo a Ɛmu Dɔ (Tuntum)</string>
+    <string name="social">Di yɛn akyi!</string>
+    <string name="cd_music_list">Nnwom Nkontabuo</string>
+
+    <string name="setting_theme_title">Ahosiesie</string>
+    <string name="setting_theme_status_default">Sɛnea Sistɛm Teɛ</string>
+    <string name="setting_timer_title">Nna Berɛ Sɔhwɛ</string>
+    <string name="setting_timer_status_off">Adum</string>
+    <string name="title_podcasts">Podikast</string>
+    <string name="title_radio">Radio</string>
+    <string name="setting_language_title">Kasa</string>
+    <string name="setting_playback_time_text">Berɛ a Wɔbɔ</string>
+    <string name="setting_hidden_files_text">Faayɛl Nsianhinta</string>
+    <string name="setting_recently_deleted_text">Nneɛma a Wɔapopa Nkyɛeɛ</string>
+    <string name="setting_playback_settings_title">Nnwom Bɔ Nsiesieɛ</string>
+
+    <string name="setting_category_more">Nkaebɔ</string>
+
+    <string name="setting_version_info">Su</string>
+
+    <string name="pref_category_appearance">Sɛnea Ɛte</string>
+    <string name="pref_dark_mode_title">Sum Kabii</string>
+    <string name="pref_dark_mode_summary">Otomatiki / Daa Hann / Daa Sum</string>
+    <string name="pref_category_links">Nkaebɔ Pii</string>
+    <string name="pref_other_apps_summary">Hwɛ yɛn app ahodoɔ foforɔ</string>
+    <string name="pref_privacy_summary">Kenkan yɛn ahintasɛm ho mmara</string>
+    <string name="pref_about_summary">App su ne nkaebɔ</string>
+    <string name="pref_follow_summary">Di yɛn akyi wɔ Telegram</string>
+    <string name="pref_version_title">Su</string>
+
+    <string name="menu_donate">Ma Adɔeɛ</string>
+    <string name="menu_settings">Nsiesieɛ</string>
+    <string name="menu_other_apps">App Ahodoɔ Foforɔ</string>
+    <string name="menu_privacy">Ahintasɛm Ho Mmara</string>
+    <string name="menu_about">App Ho Nsɛm</string>
+    <string name="menu_follow">Di Yɛn Akyi wɔ Telegram</string>
+    <string name="title_activity_settings">Nsiesieɛ</string>
+
+    <string name="cd_logo">App Ahyɛnsodeɛ</string>
+    <string name="cd_album_art">Album Mfonini</string>
+    <string name="cd_more_options">Nneɛma Pii a Wubetumi Ayɛ</string>
+    <string name="cd_previous">Nnwom a Etwa Toɔ</string>
+    <string name="cd_play_pause">Bɔ / Gyae Kakra</string>
+    <string name="cd_next">Nnwom a Edi Hɔ</string>
+    <string name="loading">Ɛrehyɛ...</string>
+    <string name="error_loading">Wantumi anhyɛ nnwom.</string>
+    <string name="no_music_found">Nnwom biara nni hɔ.</string>
+    <string name="permission_rationale">Wɔhwehwɛ kwan a wɔde bɛkɔ faayɛl mu na ama wɔatumi ayi nnwom adi.</string>
+    <string name="permission_denied_message">Ɛho hia sɛ woma kwan ma yɛkɔ wo nnwom faayɛl mu.</string>
+    <string name="channel_name">Nnwom Bɔ</string>
+    <string name="channel_description">Nkaebɔ a ɛfa nnwom a ɛrebɔ wɔ akyire ho</string>
+    <string name="unknown_song">Nnwom a Wɔnnim</string>
+    <string name="unknown_artist">Nnwomtoni a Wɔnnim</string>
+
+    <string name="setting_theme_dialog_title">Yi Ahosiesie</string>
+    <string name="confirm">Ma So</string>
+
+    <string name="theme_entry_system">Sɛnea Afidie no Te (Default)</string>
+    <string name="theme_entry_light">Hann Kabii</string>
+    <string name="theme_entry_dark">Sum Kabii</string>
+    <string name="theme_entry_blue">Ahosiesie Bruu</string>
+    <string name="theme_entry_green">Ahosiesie Ahabammono</string>
+    <string name="theme_entry_pink">Ahosiesie Pink</string>
+    <string name="theme_entry_purple">Ahosiesie Purple</string>
+    <string name="theme_entry_orange">Ahosiesie Akokɔsrade</string>
+    <string name="theme_entry_red">Ahosiesie Kɔkɔɔ</string>
+
+    <string name="notification_title">Nnwom rebɔ</string>
+    <string name="notification_text">Servis no reyɛ adwuma</string>
+
+    <string name="theme_status_system">Sɛnea Sistɛm Teɛ</string>
+    <string name="theme_status_light">Hann</string>
+    <string name="theme_status_dark">Sum</string>
+    <string name="theme_status_blue">Bruu</string>
+    <string name="theme_status_green">Ahabammono</string>
+    <string name="theme_status_pink">Pink</string>
+    <string name="theme_status_purple">Purple</string>
+    <string name="theme_status_orange">Akokɔsrade</string>
+    <string name="theme_status_red">Kɔkɔɔ</string>
+
+    <string name="setting_share_app_title">Kyɛ App No</string>
+    <string name="setting_feedback_title">Ma Nsɛntitiriw</string>
+    <string name="share_chooser_title">Fa So Kyɛ</string>
+    <string name="feedback_chooser_title">Mane Email</string>
+    <string name="share_failed">Wantumi ankyɛ.</string>
+    <string name="feedback_failed_no_app">Email app biara nni hɔ a wɔde bɛma nsɛntitiriw.</string>
+    <string name="feedback_failed_generic">Mfomsoɔ aba email manesɛm mu.</string>
+    <string name="url_open_failed_no_app">App biara nni hɔ a ɛbɛtumi abue link yi.</string>
+    <string name="url_open_failed_generic">Mfomsoɔ aba link bue mu.</string>
+
+    <string name="setting_version_info_dynamic">Su %s</string>
+    <string name="setting_version_info_static">Su</string>
+
+    <string name="playback_error_message">Mfomsoɔ aba nnwom bɔ mu</string>
+
+    <string name="setting_timer_dialog_title">Nna Berɛ Sɔhwɛ</string>
+    <string name="timer_hour_label">hɔ</string>
+    <string name="timer_minute_label">min</string>
+    <string name="timer_set_button">Hyehyɛ Berɛ</string>
+    <string name="timer_reset_button">San Hwehwɛ Mu</string>
+    <string name="cancel">Twa Mu</string>
+
+    <string name="setting_playback_options_title">Nnwom Bɔ Akwankyerɛ</string>
+    <string name="playback_option_play_with_others">Bɔ ne app ahodoɔ foforɔ</string>
+    <string name="playback_option_gapless">Bɔ a ɛntwa mu</string>
+    <string name="playback_option_crossfade">Nnwom Nkabom</string>
+    <string name="crossfade_value_seconds">%d sek</string>
+
+    <string name="search">Hwehwɛ</string>
+    <string name="search_hint">Nnwom din, nnwomtoni, anaa album...</string>
+    <string name="sort">Tɔ Hɔ</string>
+
+    <string name="sort_title">Tɔ Nnwom Hɔ</string>
+    <string name="sort_by_newest">Deɛ Ayɛ Foforɔ Di Kan</string>
+    <string name="sort_by_most_played">Deɛ Wɔabɔ Pii</string>
+    <string name="sort_by_a_to_z">A kɔsi Z</string>
+    <string name="sort_by_duration">Sɛnea Nnwom no Ware Te</string>
+
+    <string name="title_home">Fie</string>
+    <string name="title_albums">Album Ahodoɔ</string>
+    <string name="title_online">Wɔ Intanɛt So</string>
+
+    <string name="favorites_description">Nnwom a wopɛ</string>
+    <string name="favorites_album_title">Nneɛma a Wɔpɛ</string>
+    <string name="favorites_album_description">Nnwom a wopɛ</string>
+
+    <string name="cd_album_songs_list">Nnwom a ɛwɔ album no mu nkontabuo</string>
+
+    <string name="action_delete_song">Popa nnwom</string>
+    <string name="action_share_song">Kyɛ nnwom</string>
+    <string name="action_set_as_ringtone">Yɛ no frɛ nnyegyeeɛ</string>
+    <string name="action_add_to_favorites">Fa ka neɛma a wopɛ ho</string>
+    <string name="action_remove_from_favorites">Yi firi neɛma a wopɛ mu</string>
+    <string name="cd_song_options_delete">Popa</string>
+    <string name="cd_song_options_share">Kyɛ</string>
+    <string name="cd_song_options_ringtone">Frɛ Nnyegyeeɛ</string>
+    <string name="cd_song_options_favorite">Fa ka ho/Yi firi neɛma a wopɛ mu</string>
+
+    <string name="share_song_via">Fa nnwom kyɛ wɔ...</string>
+    <string name="no_app_to_share">App a ɛfata biara nni hɔ a wɔde bɛkyɛ.</string>
+    <string name="error_sharing_song">Mfomsoɔ aba nnwom kyɛ mu.</string>
+
+    <string name="request_write_settings_permission">Ma kwan ma yɛnsakra sistɛm nsiesieɛ na yɛde ayɛ frɛ nnyegyeeɛ.</string>
+    <string name="write_settings_permission_denied">Wɔamma kwan sɛ wɔde yɛ frɛ nnyegyeeɛ.</string>
+    <string name="ringtone_file_not_found">Wɔanhu nnwom faayɛl no.</string>
+    <string name="set_as_ringtone_success">Wɔde \'%1$s\' ayɛ frɛ nnyegyeeɛ yie.</string>
+    <string name="set_as_ringtone_failed">Mfomsoɔ aba frɛ nnyegyeeɛ yɛ mu.</string>
+
+    <string name="delete_song_confirmation_title">Popa Nnwom</string>
+    <string name="delete_song_confirmation_message">Wopɛ sɛ wopopa \'%1$s\' firi afidie no so ampa?</string>
+    <string name="delete_song_success">Wɔapopa \'%1$s\' yie.</string>
+    <string name="delete_song_failed">Mfomsoɔ aba \'%1$s\' popa mu.</string>
+    <string name="action_delete">Popa</string>
+    <string name="action_cancel">Twa Mu</string>
+
+    <string name="album_info_songs">%d nnwom</string>
+
+    <string name="action_close_selection_mode">To yiyɛ kabii mu</string>
+    <string name="action_select_all">Yi ne nyinaa</string>
+    <string name="action_add_to_favorites_multiple">Fa ka neɛma a wopɛ ho</string>
+    <string name="action_share_multiple">Kyɛ</string>
+    <string name="action_delete_multiple">Popa</string>
+    <string name="selection_mode_title_selected">%d na wɔayi</string>
+
+    <string name="share_songs_via">Fa nnwom ahodoɔ kyɛ wɔ...</string>
+    <string name="delete_multiple_confirmation_title">Popa Nnwom Ahodoɔ</string>
+    <string name="delete_multiple_confirmation_message">Wopɛ sɛ wopopa nnwom %d ampa?</string>
+
+    <string name="action_select_items">Yi nneɛma</string>
+
+    <string name="action_back">San Akyire</string>
+    <string name="cd_album_art_full">Album mfonini kɛseɛ</string>
+    <string name="action_playback_speed">Nnwom bɔ ntɛmntɛmyɛ</string>
+    <string name="action_sleep_timer">Nna berɛ sɔhwɛ</string>
+    <string name="service_not_connected">Nkɔnsɔnkɔnsɔn nni servis no ho.</string>
+
+    <string name="action_repeat_one">San Bɔ (nnwom a ɛrebɔ yi)</string>
+    <string name="action_repeat_all">San Bɔ (nkontabuo no nyinaa)</string>
+    <string name="action_repeat_off">San Bɔ (adum)</string>
+    <string name="action_shuffle_on">Bobɔ Mu (Ɛda)</string>
+    <string name="action_shuffle_off">Bobɔ Mu (Adum)</string>
+    <string name="deletion_confirmed_updating">Wɔama popa no so, wɔreyɛ nkontabuo no foforɔ...</string>
+    <string name="deletion_cancelled_or_error">Wɔampopa nnwom no (deɛ ɔde di dwuma no atwa mu/mfomsoɔ).</string>
+    <string name="error_loading_queue_items">Wantumi anhyɛ nnwom a ɛwɔ nkontabuo no mu.</string>
+    <string name="error_creating_media_items">Mfomsoɔ aba nnwom nneɛma yɛ mu.</string>
+    <string name="error_restoring_queue_playback">Mfomsoɔ aba nnwom bɔ nkontabuo sanba mu.</string>
+    <string name="error_setting_playback_speed">Wantumi ansakra nnwom bɔ ntɛmntɛmyɛ.</string>
+    <string name="not_connected_error">Nkɔnsɔnkɔnsɔn nni servis no ho. Yɛsrɛ wo san sɔ hwɛ.</string>
+    <string name="error_setting_sleep_timer">Wantumi anhyɛ nna berɛ sɔhwɛ.</string>
+    <string name="sleep_timer_set_for_minutes">Wɔahyehyɛ nna berɛ sɔhwɛ ama simma %1$d.</string>
+
+    <string name="connection_error_message">Wantumi ankɔnsɔnkɔnsɔn nnwom bɔ servis no ho.</string>
+
+    <string name="notification_channel_name">Nnwom Bɔ</string>
+    <string name="notification_channel_description">Kankyeeɛ ma nnwom bɔ nsiesieɛ ne nkaebɔ</string>
+
+    <string name="music_widget_description">Di nnwom so firi wo fie skrin so</string>
+    <string name="widget_default_title">Nnwom Din</string>
+    <string name="widget_default_artist">Nnwomtoni Din</string>
+
+    <string name="search_language_hint">Batla puo...</string>
+    <string name="select_language_title">Tlhopha Puo</string>
+    <string name="cd_language_flag">Folaga ya puo</string>
+    <string name="cd_language_selected">Puo e e tlhopilweng</string>
+    <string name="system_language">Puo ya Sesistimi</string>
+    <string name="selected_language_prefix">E tlhopilwe: %1$s</string>
+    <string name="share_app_subject">Abelana ka %1$s App</string>
+    <string name="feedback_subject">%1$s - Kakgelo</string>
+    <string name="sleep_timer_set_for_minutes_toast">E tla ema morago ga metsotso e %1$d</string>
+    <string name="sleep_timer_reset_toast">Sebalamotlha se setilwe gape</string>
+
+</resources>

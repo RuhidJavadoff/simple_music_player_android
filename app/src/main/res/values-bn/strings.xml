@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">সহজ সঙ্গীত প্লেয়ার</string>
+    <string name="cd_podcast_thumbnail">পডকাস্ট থাম্বনেইল</string>
+    <string name="filter_all_sources">সব</string>
+    <string name="cd_blurred_background_art">ঝাপসা পটভূমি শিল্প</string>
+    <string name="cd_rewind_10_seconds">১০ সেকেন্ড পেছনে</string>
+    <string name="cd_forward_10_seconds">১০ সেকেন্ড সামনে</string>
+    <string name="cd_expand_player">প্লেয়ার বড় করুন</string>
+    <string name="cd_collapse_player">প্লেয়ার ছোট করুন</string>
+    <string name="cd_open_in_browser">ব্রাউজারে খুলুন</string>
+    <string name="unknown_title">শিরোনামহীন</string>
+    <string name="online_player_notification_title">অনলাইন প্লেয়ার</string>
+    <string name="online_audio_notification_channel_name">অনলাইন অডিও স্ট্রিমিং</string>
+    <string name="online_audio_notification_channel_desc">পডকাস্ট এবং রেডিওর জন্য ব্যাকগ্রাউন্ড অডিও প্লেব্যাক পরিষেবা</string>
+    <string name="now_playing">এখন চলছে</string>
+    <string name="paused_playback">বিরাম দেওয়া হয়েছে</string>
+    <string name="action_play">প্লে</string>
+    <string name="action_pause">বিরাম</string>
+    <string name="action_stop">থামা‌ও</string>
+    <string name="error_url_not_found">লিঙ্কের জন্য URL পাওয়া যায়নি।</string>
+    <string name="error_no_app_to_open_link">এই লিঙ্কটি খোলার জন্য উপযুক্ত কোনো অ্যাপ পাওয়া যায়নি।</string>
+    <string name="error_opening_link">লিঙ্ক খোলার সময় একটি ত্রুটি ঘটেছে।</string>
+    <string name="message_no_podcasts_found">কোনো পডকাস্ট পাওয়া যায়নি।</string>
+    <string name="message_unknown_error">একটি অজানা ত্রুটি ঘটেছে। অনুগ্রহ করে পরে আবার চেষ্টা করুন।</string>
+    <string name="share_audio_title">অডিও শেয়ার করুন</string>
+    <string name="error_no_app_for_sharing">শেয়ার করার জন্য উপযুক্ত কোনো অ্যাপ পাওয়া যায়নি।</string>
+    <string name="message_no_podcasts_found_for_query">\'%1$s\' এর জন্য কোনো ফলাফল পাওয়া যায়নি।</string>
+    <string name="radio_station_artwork_description">রেডিও স্টেশনের ছবি</string>
+    <string name="play_pause_button_description">প্লে বা পজ বোতাম</string>
+    <string name="message_no_radio_stations_found">কোনো রেডিও স্টেশন পাওয়া যায়নি</string>
+    <string name="play_this_station_description">এই স্টেশনটি চালান</string>
+    <string name="no_station_selected">কোনো রেডিও নেই</string>
+    <string name="radio_notification_channel_name">রেডিও প্লেব্যাক</string>
+    <string name="radio_notification_channel_desc">রেডিও স্টেশনগুলির জন্য বিজ্ঞপ্তি চ্যানেল</string>
+    <string name="unknown_radio_station">অজানা রেডিও স্টেশন</string>
+    <string name="unknown_broadcaster">অজানা সম্প্রচারকারী</string>
+    <string name="now_playing_radio">এখন চলছে (রেডিও)</string>
+    <string name="paused_radio">রেডিও বিরামপ্রাপ্ত</string>
+    <string name="radio_player_notification_title">রেডিও প্লেয়ার</string>
+    <string name="buffering">বাফার হচ্ছে...</string>
+    <string name="radio_is_playing">রেডিও চলছে</string>
+    <string name="radio_mini_player_default_title">রেডিও খালি</string>
+    <string name="unknown_radio_station_name">নামহীন</string>
+    <string name="setting_appearance_title">বাহ্যিক রূপ সেটিংস</string>
+    <string name="tab_themes">থিম</string>
+    <string name="tab_backgrounds">পটভূমি</string>
+    <string name="cd_gallery_indicator">গ্যালারি থেকে যোগ করা ছবির নির্দেশক</string>
+    <string name="error_copying_image">ছবি কপি করা যায়নি</string>
+    <string name="error_opening_image_picker">ছবি নির্বাচক খোলা যায়নি</string>
+    <string name="add_from_gallery">গ্যালারি থেকে যোগ করুন</string>
+    <string name="setting_background_blur_label">পটভূমি ঝাপসা</string>
+    <string name="setting_background_blur_description">পটভূমির ছবির ঝাপসা স্তর সামঞ্জস্য করুন</string>
+    <string name="label_blur_value_dynamic">ঝাপসা: %d</string>
+    <string name="toast_blur_applied_restarting">ঝাপসা %d হিসাবে প্রয়োগ করা হয়েছে। পুনরায় শুরু হচ্ছে...</string>
+    <string name="setting_show_album_art_in_list">তালিকায় অ্যালবাম আর্ট দেখান</string>
+    <string name="theme_entry_cosmic_night_dark">কসমিক নাইট (ডার্ক)</string>
+    <string name="theme_entry_morning_fog_light">মর্নিং ফগ (লাইট)</string>
+    <string name="theme_entry_green_harmony_light">গ্রিন হারমনি (লাইট)</string>
+    <string name="theme_entry_green_harmony_dark">গ্রিন হারমনি (ডার্ক)</string>
+    <string name="theme_entry_golden_dawn_light">গোল্ডেন ডন (লাইট)</string>
+    <string name="theme_entry_deep_waters_dark">ডিপ ওয়াটার্স (ডার্ক)</string>
+    <string name="social">আমাদের অনুসরণ করুন!</string>
+    <string name="cd_donate">দান করুন</string>
+    <string name="cd_settings">সেটিংস</string>
+    <string name="title_podcasts">পডকাস্ট</string>
+    <string name="title_radio">রেডিও</string>
+
+    <string name="cd_music_list">সঙ্গীত তালিকা</string>
+
+    <string name="setting_theme_title">থিম</string>
+    <string name="setting_theme_status_default">সিস্টেম ডিফল্ট</string>
+    <string name="setting_timer_title">ঘুম টাইমার</string>
+    <string name="setting_timer_status_off">বন্ধ</string>
+
+    <string name="setting_language_title">ভাষা</string>
+    <string name="setting_playback_time_text">প্লেব্যাকের সময়</string>
+    <string name="setting_hidden_files_text">লুকানো ফাইল</string>
+    <string name="setting_recently_deleted_text">সম্প্রতি মুছে ফেলা</string>
+    <string name="setting_playback_settings_title">প্লেব্যাক সেটিংস</string>
+
+    <string name="setting_category_more">আরও</string>
+
+    <string name="setting_version_info">সংস্করণ</string>
+
+    <string name="pref_category_appearance">উপস্থিতি</string>
+    <string name="pref_dark_mode_title">ডার্ক মোড</string>
+    <string name="pref_dark_mode_summary">স্বয়ংক্রিয় / সর্বদা হালকা / সর্বদা অন্ধকার</string>
+    <string name="pref_category_links">অতিরিক্ত তথ্য</string>
+    <string name="pref_other_apps_summary">আমাদের অন্যান্য অ্যাপগুলি আবিষ্কার করুন</string>
+    <string name="pref_privacy_summary">আমাদের গোপনীয়তা নীতি পড়ুন</string>
+    <string name="pref_about_summary">অ্যাপ সংস্করণ এবং তথ্য</string>
+    <string name="pref_follow_summary">টেলিগ্রামে আমাদের অনুসরণ করুন</string>
+    <string name="pref_version_title">সংস্করণ</string>
+
+    <string name="menu_donate">দান করুন</string>
+    <string name="menu_settings">সেটিংস</string>
+    <string name="menu_other_apps">অন্যান্য অ্যাপ</string>
+    <string name="menu_privacy">গোপনীয়তা নীতি</string>
+    <string name="menu_about">অ্যাপ সম্পর্কে</string>
+    <string name="menu_follow">টেলিগ্রামে আমাদের অনুসরণ করুন</string>
+    <string name="title_activity_settings">সেটিংস</string>
+
+    <string name="cd_logo">অ্যাপ লোগো</string>
+    <string name="cd_album_art">অ্যালবাম আর্ট</string>
+    <string name="cd_more_options">আরও বিকল্প</string>
+    <string name="cd_previous">পূর্ববর্তী গান</string>
+    <string name="cd_play_pause">চালান / বিরতি দিন</string>
+    <string name="cd_next">পরবর্তী গান</string>
+    <string name="loading">লোড হচ্ছে…</string>
+    <string name="error_loading">সঙ্গীত লোড করা যায়নি।</string>
+    <string name="no_music_found">কোনো সঙ্গীত পাওয়া যায়নি।</string>
+    <string name="permission_rationale">সঙ্গীত প্রদর্শনের জন্য স্টোরেজ অ্যাক্সেসের অনুমতি প্রয়োজন।</string>
+    <string name="permission_denied_message">সঙ্গীত ফাইল অ্যাক্সেস করার অনুমতি অপরিহার্য।</string>
+    <string name="channel_name">সঙ্গীত প্লেব্যাক</string>
+    <string name="channel_description">পটভূমিতে সঙ্গীত প্লেব্যাকের জন্য বিজ্ঞপ্তি</string>
+    <string name="unknown_song">অজানা গান</string>
+    <string name="unknown_artist">অজানা শিল্পী</string>
+
+    <string name="setting_theme_dialog_title">থিম নির্বাচন করুন</string>
+    <string name="confirm">নিশ্চিত করুন</string>
+
+    <string name="theme_entry_system">ডিভাইস মোড (ডিফল্ট)</string>
+    <string name="theme_entry_light">লাইট মোড</string>
+    <string name="theme_entry_dark">ডার্ক মোড</string>
+    <string name="theme_entry_blue">নীল থিম</string>
+    <string name="theme_entry_green">সবুজ থিম</string>
+    <string name="theme_entry_pink">গোলাপী থিম</string>
+    <string name="theme_entry_purple">বেগুনি থিম</string>
+    <string name="theme_entry_orange">কমলা থিম</string>
+    <string name="theme_entry_red">লাল থিম</string>
+
+    <string name="notification_title">সঙ্গীত চলছে</string>
+    <string name="notification_text">পরিষেবা সক্রিয়</string>
+
+    <string name="theme_status_system">সিস্টেম ডিফল্ট</string>
+    <string name="theme_status_light">হালকা</string>
+    <string name="theme_status_dark">অন্ধকার</string>
+    <string name="theme_status_blue">নীল</string>
+    <string name="theme_status_green">সবুজ</string>
+    <string name="theme_status_pink">গোলাপী</string>
+    <string name="theme_status_purple">বেগুনি</string>
+    <string name="theme_status_orange">কমলা</string>
+    <string name="theme_status_red">লাল</string>
+
+    <string name="setting_share_app_title">অ্যাপ শেয়ার করুন</string>
+    <string name="setting_feedback_title">মতামত পাঠান</string>
+    <string name="share_chooser_title">এর মাধ্যমে শেয়ার করুন</string>
+    <string name="feedback_chooser_title">ইমেইল পাঠান</string>
+    <string name="share_failed">শেয়ার করা যায়নি।</string>
+    <string name="feedback_failed_no_app">মতামত পাঠানোর জন্য কোনো ইমেইল অ্যাপ পাওয়া যায়নি।</string>
+    <string name="feedback_failed_generic">ইমেইল পাঠানোর সময় ত্রুটি হয়েছে।</string>
+    <string name="url_open_failed_no_app">এই লিঙ্কটি খোলার জন্য কোনো অ্যাপ পাওয়া যায়নি।</string>
+    <string name="url_open_failed_generic">লিঙ্ক খোলার সময় ত্রুটি হয়েছে।</string>
+
+    <string name="setting_version_info_dynamic">সংস্করণ %s</string>
+    <string name="setting_version_info_static">সংস্করণ</string>
+
+    <string name="playback_error_message">সঙ্গীত চালানোর সময় একটি ত্রুটি ঘটেছে</string>
+
+    <string name="setting_timer_dialog_title">ঘুম টাইমার</string>
+    <string name="timer_hour_label">ঘন্টা</string>
+    <string name="timer_minute_label">মিনিট</string>
+    <string name="timer_set_button">সময় সেট করুন</string>
+    <string name="timer_reset_button">রিসেট করুন</string>
+    <string name="cancel">বাতিল করুন</string>
+
+    <string name="setting_playback_options_title">প্লেব্যাক বিকল্প</string>
+    <string name="playback_option_play_with_others">অন্যান্য অ্যাপের সাথে চালান</string>
+    <string name="playback_option_gapless">ফাঁকবিহীন প্লেব্যাক</string>
+    <string name="playback_option_crossfade">ক্রসফেড</string>
+    <string name="crossfade_value_seconds">%d সেকেন্ড</string>
+
+    <string name="search">অনুসন্ধান</string>
+    <string name="search_hint">গানের শিরোনাম, শিল্পী বা অ্যালবাম...</string>
+    <string name="sort">সাজান</string>
+
+    <string name="sort_title">সঙ্গীত সাজান</string>
+    <string name="sort_by_newest">নতুনগুলো আগে</string>
+    <string name="sort_by_most_played">সবচেয়ে বেশিবার চালানো</string>
+    <string name="sort_by_a_to_z">A থেকে Z</string>
+    <string name="sort_by_duration">সময়কাল অনুসারে</string>
+
+    <string name="title_home">হোম</string>
+    <string name="title_albums">অ্যালবাম</string>
+    <string name="title_online">অনলাইন</string>
+
+    <string name="favorites_description">আপনার প্রিয় গান</string>
+    <string name="favorites_album_title">প্রিয়</string>
+    <string name="favorites_album_description">আপনার প্রিয় গান</string>
+
+    <string name="cd_album_songs_list">অ্যালবামের গানের তালিকা</string>
+
+    <string name="action_delete_song">গান মুছুন</string>
+    <string name="action_share_song">গান শেয়ার করুন</string>
+    <string name="action_set_as_ringtone">রিংটোন হিসেবে সেট করুন</string>
+    <string name="action_add_to_favorites">পছন্দের তালিকায় যোগ করুন</string>
+    <string name="action_remove_from_favorites">পছন্দের তালিকা থেকে সরান</string>
+    <string name="cd_song_options_delete">মুছুন</string>
+    <string name="cd_song_options_share">শেয়ার করুন</string>
+    <string name="cd_song_options_ringtone">রিংটোন</string>
+    <string name="cd_song_options_favorite">পছন্দের তালিকায় যোগ/সরান</string>
+
+    <string name="share_song_via">এর মাধ্যমে গান শেয়ার করুন...</string>
+    <string name="no_app_to_share">শেয়ার করার জন্য কোনো উপযুক্ত অ্যাপ পাওয়া যায়নি।</string>
+    <string name="error_sharing_song">গান শেয়ার করার সময় ত্রুটি হয়েছে।</string>
+
+    <string name="request_write_settings_permission">রিংটোন সেট করার জন্য সিস্টেম সেটিংস পরিবর্তন করার অনুমতি দিন।</string>
+    <string name="write_settings_permission_denied">রিংটোন সেট করার অনুমতি প্রত্যাখ্যান করা হয়েছে।</string>
+    <string name="ringtone_file_not_found">গানের ফাইল পাওয়া যায়নি।</string>
+    <string name="set_as_ringtone_success">\'%1$s\' রিংটোন হিসেবে সেট করা হয়েছে।</string>
+    <string name="set_as_ringtone_failed">রিংটোন সেট করার সময় ত্রুটি হয়েছে।</string>
+
+    <string name="delete_song_confirmation_title">গান মুছুন</string>
+    <string name="delete_song_confirmation_message">আপনি কি নিশ্চিত যে আপনি ডিভাইস থেকে \'%1$s\' মুছতে চান?</string>
+    <string name="delete_song_success">\'%1$s\' সফলভাবে মুছে ফেলা হয়েছে।</string>
+    <string name="delete_song_failed">\'%1$s\' মোছার সময় ত্রুটি হয়েছে।</string>
+    <string name="action_delete">মুছুন</string>
+    <string name="action_cancel">বাতিল করুন</string>
+
+    <string name="album_info_songs">%d টি গান</string>
+
+    <string name="action_close_selection_mode">নির্বাচন মোড বন্ধ করুন</string>
+    <string name="action_select_all">সব নির্বাচন করুন</string>
+    <string name="action_add_to_favorites_multiple">পছন্দের তালিকায় যোগ করুন</string>
+    <string name="action_share_multiple">শেয়ার করুন</string>
+    <string name="action_delete_multiple">মুছুন</string>
+    <string name="selection_mode_title_selected">%d টি নির্বাচিত</string>
+
+    <string name="share_songs_via">এর মাধ্যমে গান শেয়ার করুন...</string>
+    <string name="delete_multiple_confirmation_title">গান মুছুন</string>
+    <string name="delete_multiple_confirmation_message">আপনি কি নিশ্চিত যে আপনি %d টি গান মুছতে চান?</string>
+
+    <string name="action_select_items">আইটেম নির্বাচন করুন</string>
+
+    <string name="action_back">ফিরে যান</string>
+    <string name="cd_album_art_full">পূর্ণ স্ক্রীন অ্যালবাম আর্ট</string>
+    <string name="action_playback_speed">প্লেব্যাকের গতি</string>
+    <string name="action_sleep_timer">ঘুম টাইমার</string>
+    <string name="service_not_connected">পরিষেবার সাথে সংযুক্ত নয়।</string>
+
+    <string name="action_repeat_one">পুনরাবৃত্তি (বর্তমান গান)</string>
+    <string name="action_repeat_all">পুনরাবৃত্তি (সম্পূর্ণ তালিকা)</string>
+    <string name="action_repeat_off">পুনরাবৃত্তি (বন্ধ)</string>
+    <string name="action_shuffle_on">এলোমেলো (চালু)</string>
+    <string name="action_shuffle_off">এলোমেলো (বন্ধ)</string>
+    <string name="deletion_confirmed_updating">মোছা নিশ্চিত করা হয়েছে, তালিকা আপডেট করা হচ্ছে...</string>
+    <string name="deletion_cancelled_or_error">গান মোছা হয়নি (ব্যবহারকারী বাতিল করেছেন/ত্রুটি)।</string>
+    <string name="error_loading_queue_items">সারিতে থাকা গানগুলি লোড করা যায়নি।</string>
+    <string name="error_creating_media_items">মিডিয়া আইটেম তৈরি করার সময় ত্রুটি হয়েছে।</string>
+    <string name="error_restoring_queue_playback">প্লেব্যাক সারি পুনরুদ্ধার করার সময় ত্রুটি হয়েছে।</string>
+    <string name="error_setting_playback_speed">প্লেব্যাকের গতি পরিবর্তন করা যায়নি।</string>
+    <string name="not_connected_error">পরিষেবার সাথে সংযুক্ত নয়। অনুগ্রহ করে আবার চেষ্টা করুন।</string>
+    <string name="error_setting_sleep_timer">ঘুম টাইমার সেট করা যায়নি।</string>
+    <string name="sleep_timer_set_for_minutes">ঘুম টাইমার %1$d মিনিটের জন্য সেট করা হয়েছে।</string>
+
+    <string name="connection_error_message">প্লেব্যাক পরিষেবার সাথে সংযোগ করা যায়নি।</string>
+
+    <string name="notification_channel_name">সঙ্গীত প্লেব্যাক</string>
+    <string name="notification_channel_description">সঙ্গীত প্লেব্যাক নিয়ন্ত্রণ এবং তথ্যের জন্য চ্যানেল</string>
+
+    <string name="music_widget_description">আপনার হোম স্ক্রীন থেকে সঙ্গীত নিয়ন্ত্রণ করুন</string>
+    <string name="widget_default_title">গানের শিরোনাম</string>
+    <string name="widget_default_artist">শিল্পীর নাম</string>
+
+    <string name="search_language_hint">ভাষা অনুসন্ধান করুন...</string>
+    <string name="select_language_title">ভাষা নির্বাচন করুন</string>
+    <string name="cd_language_flag">ভাষার পতাকা</string>
+    <string name="cd_language_selected">নির্বাচিত ভাষা</string>
+    <string name="system_language">সিস্টেমের ভাষা</string>
+    <string name="selected_language_prefix">নির্বাচিত: %1$s</string>
+    <string name="share_app_subject">%1$s অ্যাপটি শেয়ার করুন</string>
+    <string name="feedback_subject">%1$s - মতামত</string>
+    <string name="sleep_timer_set_for_minutes_toast">%1$d মিনিট পর বন্ধ হবে</string>
+    <string name="sleep_timer_reset_toast">টাইমার রিসেট করা হয়েছে</string>
+
+</resources>

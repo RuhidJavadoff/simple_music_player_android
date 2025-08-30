@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Musik Pleya Nyore</string>
+
+    <string name="cd_donate">Ipa Mupiro</string>
+    <string name="cd_settings">Zvirongwa</string>
+    <string name="cd_podcast_thumbnail">Chifananidzo chepodcast</string>
+    <string name="filter_all_sources">Zvose</string>
+    <string name="cd_blurred_background_art">Mufananidzo wekumashure wakadzima</string>
+    <string name="cd_rewind_10_seconds">Dzosera masekonzi gumi</string>
+    <string name="cd_forward_10_seconds">Endesa mberi masekonzi gumi</string>
+    <string name="cd_expand_player">Wedzera chinoridza</string>
+    <string name="cd_collapse_player">Peta chinoridza</string>
+    <string name="cd_open_in_browser">Vhura mubrowser</string>
+    <string name="unknown_title">Hapana zita</string>
+    <string name="online_player_notification_title">Chinoridza chePamhepo</string>
+    <string name="online_audio_notification_channel_name">Rwizi rweAudio rwePamhepo</string>
+    <string name="online_audio_notification_channel_desc">Sevhisi yekuridza odhiyo kumashure yemapodcast neredhiyo</string>
+    <string name="now_playing">Zviri kurira iyezvino</string>
+    <string name="paused_playback">Zvambomiswa</string>
+    <string name="action_play">Ridza</string>
+    <string name="action_pause">Misa kwekanguva</string>
+    <string name="action_stop">Misa</string>
+    <string name="error_url_not_found">URL yelink haina kuwanikwa.</string>
+    <string name="error_no_app_to_open_link">Hapana purogiramu yakakodzera yeku vhura link iyi.</string>
+    <string name="error_opening_link">Pane chikanganiso chakaitika pakuvhura link.</string>
+    <string name="message_no_podcasts_found">Hapana mapodcast akawanikwa.</string>
+    <string name="message_unknown_error">Pane chikanganiso chisingazivikanwe chakaitika. Ndokumbirawo edzezve gare gare.</string>
+    <string name="share_audio_title">Goverana Audio</string>
+    <string name="error_no_app_for_sharing">Hapana purogiramu yakakodzera yekugoverana.</string>
+    <string name="message_no_podcasts_found_for_query">Hapana zvawanikwa zve \'%1$s\'.</string>
+    <string name="radio_station_artwork_description">Mufananidzo wechiteshi che redhiyo</string>
+    <string name="play_pause_button_description">Bhatani reKuridza kana Kumisa Kwekanguva</string>
+    <string name="message_no_radio_stations_found">Hapana zviteshi zveredhiyo zvakawanikwa</string>
+    <string name="play_this_station_description">Ridza chiteshi ichi</string>
+    <string name="no_station_selected">Hapana redhiyo</string>
+    <string name="radio_notification_channel_name">Kurira kweRedhiyo</string>
+    <string name="radio_notification_channel_desc">Chiteshi chezviziviso che zviteshi zve redhiyo</string>
+    <string name="unknown_radio_station">Chiteshi cheRedhiyo Chisingazivikanwe</string>
+    <string name="unknown_broadcaster">Mutepfenyuri Asingazivikanwe</string>
+    <string name="now_playing_radio">Zviri Kurira Iyezvino (Redhiyo)</string>
+    <string name="paused_radio">Redhiyo Yambomiswa</string>
+    <string name="radio_player_notification_title">Chinoridza cheRedhiyo</string>
+    <string name="buffering">kurodha...</string>
+    <string name="radio_is_playing">Redhiyo iri kurira</string>
+    <string name="radio_mini_player_default_title">Redhiyo haina chinhu</string>
+    <string name="unknown_radio_station_name">Isina zita</string>
+    <string name="setting_appearance_title">Zvirongwa zveMaonekero</string>
+    <string name="tab_themes">Madingindira</string>
+    <string name="tab_backgrounds">ZvekuMashure</string>
+    <string name="cd_gallery_indicator">Chiratidzo chemufananidzo wakawedzerwa kubva kugalari</string>
+    <string name="error_copying_image">Mufananidzo hauna kukwanisa kukopwa</string>
+    <string name="error_opening_image_picker">Chisarudzo chemifananidzo hachina kukwanisa kuvhurwa</string>
+    <string name="add_from_gallery">Wedzera kubva kuGalari</string>
+    <string name="setting_background_blur_label">Kudzima kwekuMashure</string>
+    <string name="setting_background_blur_description">Chinja danho rekudzima kwemufananidzo wekumashure</string>
+    <string name="label_blur_value_dynamic">Kudzima: %d</string>
+    <string name="toast_blur_applied_restarting">Kudzima %d kwaiswa. Kutangazve...</string>
+    <string name="setting_show_album_art_in_list">Ratidza mifananidzo yemaarubhamu mulisti</string>
+    <string name="theme_entry_cosmic_night_dark">Husiku hweCosmic (Dema)</string>
+    <string name="theme_entry_morning_fog_light">Mhute yeMangwanani (Chiedza)</string>
+    <string name="theme_entry_green_harmony_light">Runyararo rweGreen (Chiedza)</string>
+    <string name="theme_entry_green_harmony_dark">Runyararo rweGreen (Dema)</string>
+    <string name="theme_entry_golden_dawn_light">Mambakwedza eNdarama (Chiedza)</string>
+    <string name="theme_entry_deep_waters_dark">Mvura Yakadzika (Dema)</string>
+    <string name="social">Titeverei!</string>
+    <string name="cd_music_list">Rondedzero yeMimhanzi</string>
+    <string name="title_podcasts">Podikasti</string>
+    <string name="title_radio">Redhiyo</string>
+    <string name="setting_theme_title">Dingindira</string>
+    <string name="setting_theme_status_default">ZveSystem</string>
+    <string name="setting_timer_title">Nguva Yekurara</string>
+    <string name="setting_timer_status_off">Yakadzimwa</string>
+
+    <string name="setting_language_title">Mutauro</string>
+    <string name="setting_playback_time_text">Nguva Yekuridza</string>
+    <string name="setting_hidden_files_text">Mafaira Akavanzika</string>
+    <string name="setting_recently_deleted_text">Ichangobva Kudzimwa</string>
+    <string name="setting_playback_settings_title">Zvirongwa Zvekuridza</string>
+
+    <string name="setting_category_more">Zvimwe</string>
+
+    <string name="setting_version_info">Vhezheni</string>
+
+    <string name="pref_category_appearance">Maonekero</string>
+    <string name="pref_dark_mode_title">Modhi Yerima</string>
+    <string name="pref_dark_mode_summary">Otomatiki / Nguva Dzose Chiedza / Nguva Dzose Rima</string>
+    <string name="pref_category_links">Rumwe Ruzivo</string>
+    <string name="pref_other_apps_summary">Wana mamwe maapplication edu</string>
+    <string name="pref_privacy_summary">Verenga mutemo wedu wekuvanzika</string>
+    <string name="pref_about_summary">Vhezheni yeApp neruzivo</string>
+    <string name="pref_follow_summary">Titevere paTelegram</string>
+    <string name="pref_version_title">Vhezheni</string>
+
+    <string name="menu_donate">Ipa Mupiro</string>
+    <string name="menu_settings">Zvirongwa</string>
+    <string name="menu_other_apps">Mamwe MaApp</string>
+    <string name="menu_privacy">Mutemo Wekuvanzika</string>
+    <string name="menu_about">Nezve App</string>
+    <string name="menu_follow">Titevere paTelegram</string>
+    <string name="title_activity_settings">Zvirongwa</string>
+
+    <string name="cd_logo">Logo yeApp</string>
+    <string name="cd_album_art">Chifananidzo cheAlbum</string>
+    <string name="cd_more_options">Zvimwe Zvekusarudza</string>
+    <string name="cd_previous">Rwiyo Rwapfuura</string>
+    <string name="cd_play_pause">Ridza / Imbomira</string>
+    <string name="cd_next">Rwiyo Runotevera</string>
+    <string name="loading">Kurodha...</string>
+    <string name="error_loading">Kutadza kurodha mimhanzi.</string>
+    <string name="no_music_found">Hapana mimhanzi yawanikwa.</string>
+    <string name="permission_rationale">Mvumo yekuwana mafaira inodiwa kuratidza mimhanzi.</string>
+    <string name="permission_denied_message">Mvumo yekuwana mafaira emimhanzi yakakosha.</string>
+    <string name="channel_name">Kuridza Mimhanzi</string>
+    <string name="channel_description">Notifikesheni dzekuridza mimhanzi kumashure</string>
+    <string name="unknown_song">Rwiyo Rusingazivikanwe</string>
+    <string name="unknown_artist">Muimbi Asingazivikanwe</string>
+
+    <string name="setting_theme_dialog_title">Sarudza Dingindira</string>
+    <string name="confirm">Enderera</string>
+
+    <string name="theme_entry_system">Modhi yeChishandiso (Default)</string>
+    <string name="theme_entry_light">Modhi yeChiedza</string>
+    <string name="theme_entry_dark">Modhi yeRima</string>
+    <string name="theme_entry_blue">Dingindira reBlue</string>
+    <string name="theme_entry_green">Dingindira reGreen</string>
+    <string name="theme_entry_pink">Dingindira rePink</string>
+    <string name="theme_entry_purple">Dingindira rePurple</string>
+    <string name="theme_entry_orange">Dingindira reOrange</string>
+    <string name="theme_entry_red">Dingindira reRed</string>
+
+    <string name="notification_title">Mimhanzi iri kurira</string>
+    <string name="notification_text">Sevhisi iri kushanda</string>
+
+    <string name="theme_status_system">ZveSystem</string>
+    <string name="theme_status_light">Chiedza</string>
+    <string name="theme_status_dark">Rima</string>
+    <string name="theme_status_blue">Blue</string>
+    <string name="theme_status_green">Green</string>
+    <string name="theme_status_pink">Pink</string>
+    <string name="theme_status_purple">Purple</string>
+    <string name="theme_status_orange">Orange</string>
+    <string name="theme_status_red">Red</string>
+
+    <string name="setting_share_app_title">Goverana App</string>
+    <string name="setting_feedback_title">Tumira Pfungwa</string>
+    <string name="share_chooser_title">Goverana ne</string>
+    <string name="feedback_chooser_title">Tumira email</string>
+    <string name="share_failed">Kutadza kugoverana.</string>
+    <string name="feedback_failed_no_app">Hapana email app yawanikwa kutumira pfungwa.</string>
+    <string name="feedback_failed_generic">Kanganiso pakutumira email.</string>
+    <string name="url_open_failed_no_app">Hapana app yawanikwa yekuvhura link iyi.</string>
+    <string name="url_open_failed_generic">Kanganiso pakuvhura link.</string>
+
+    <string name="setting_version_info_dynamic">Vhezheni %s</string>
+    <string name="setting_version_info_static">Vhezheni</string>
+
+    <string name="playback_error_message">Kanganiso pakuridza mimhanzi</string>
+
+    <string name="setting_timer_dialog_title">Nguva Yekurara</string>
+    <string name="timer_hour_label">awa</string>
+    <string name="timer_minute_label">min</string>
+    <string name="timer_set_button">Isa Nguva</string>
+    <string name="timer_reset_button">Dzima</string>
+    <string name="cancel">Kanzura</string>
+
+    <string name="setting_playback_options_title">Zvirongwa Zvekuridza</string>
+    <string name="playback_option_play_with_others">Ridza nemamwe maapp</string>
+    <string name="playback_option_gapless">Kuridza kusingamire</string>
+    <string name="playback_option_crossfade">Kupfuudza</string>
+    <string name="crossfade_value_seconds">%d sek</string>
+
+    <string name="search">Tsvaga</string>
+    <string name="search_hint">Zita rerwiyo, muimbi, kana album...</string>
+    <string name="sort">Rongedza</string>
+
+    <string name="sort_title">Rongedza Mimhanzi</string>
+    <string name="sort_by_newest">Zvitsva Kutanga</string>
+    <string name="sort_by_most_played">Zvinonyanya Kuridzwa</string>
+    <string name="sort_by_a_to_z">A kusvika Z</string>
+    <string name="sort_by_duration">Neurefu hweRwiyo</string>
+
+    <string name="title_home">Kumba</string>
+    <string name="title_albums">MaAlbum</string>
+    <string name="title_online">PaIndaneti</string>
+
+    <string name="favorites_description">Nziyo dzaunofarira</string>
+    <string name="favorites_album_title">Zvinofarirwa</string>
+    <string name="favorites_album_description">Nziyo dzaunofarira</string>
+
+    <string name="cd_album_songs_list">Rondedzero yenziyo mualbum</string>
+
+    <string name="action_delete_song">Dzima rwiyo</string>
+    <string name="action_share_song">Goverana rwiyo</string>
+    <string name="action_set_as_ringtone">Isa seringtone</string>
+    <string name="action_add_to_favorites">Wedzera kune zvinofarirwa</string>
+    <string name="action_remove_from_favorites">Bvisa kubva pane zvinofarirwa</string>
+    <string name="cd_song_options_delete">Dzima</string>
+    <string name="cd_song_options_share">Goverana</string>
+    <string name="cd_song_options_ringtone">Ringtone</string>
+    <string name="cd_song_options_favorite">Wedzera/Bvisa kubva pane zvinofarirwa</string>
+
+    <string name="share_song_via">Goverana rwiyo ne...</string>
+    <string name="no_app_to_share">Hapana app yakakodzera yawanikwa yekugoverana.</string>
+    <string name="error_sharing_song">Kanganiso pakugoverana rwiyo.</string>
+
+    <string name="request_write_settings_permission">Bvumira kushandura zvirongwa zvesystem kuti uise ringtone.</string>
+    <string name="write_settings_permission_denied">Mvumo yekuseta ringtone yarambwa.</string>
+    <string name="ringtone_file_not_found">Faira yerwiyo haina kuwanikwa.</string>
+    <string name="set_as_ringtone_success">\'%1$s\' yaiswa seringtone.</string>
+    <string name="set_as_ringtone_failed">Kanganiso pakuseta ringtone.</string>
+
+    <string name="delete_song_confirmation_title">Dzima Rwiyo</string>
+    <string name="delete_song_confirmation_message">Une chokwadi here kuti unoda kudzima \'%1$s\' kubva pachishandiso?</string>
+    <string name="delete_song_success">\'%1$s\' yadzimwa zvinobudirira.</string>
+    <string name="delete_song_failed">Kanganiso pakudzima \'%1$s\'.</string>
+    <string name="action_delete">Dzima</string>
+    <string name="action_cancel">Kanzura</string>
+
+    <string name="album_info_songs">%d nziyo</string>
+
+    <string name="action_close_selection_mode">Vhara modhi yekusarudza</string>
+    <string name="action_select_all">Sarudza zvese</string>
+    <string name="action_add_to_favorites_multiple">Wedzera kune zvinofarirwa</string>
+    <string name="action_share_multiple">Goverana</string>
+    <string name="action_delete_multiple">Dzima</string>
+    <string name="selection_mode_title_selected">%d zvasarudzwa</string>
+
+    <string name="share_songs_via">Goverana nziyo ne...</string>
+    <string name="delete_multiple_confirmation_title">Dzima Nziyo</string>
+    <string name="delete_multiple_confirmation_message">Une chokwadi here kuti unoda kudzima %d nziyo?</string>
+
+    <string name="action_select_items">Sarudza zvinhu</string>
+
+    <string name="action_back">Dzokera</string>
+    <string name="cd_album_art_full">Chifananidzo cheAlbum chakazara</string>
+    <string name="action_playback_speed">Spidhi yekuridza</string>
+    <string name="action_sleep_timer">Nguva yekurara</string>
+    <string name="service_not_connected">Haina kubatana nesevhisi.</string>
+
+    <string name="action_repeat_one">Dzokorora (rwiyo rwazvino)</string>
+    <string name="action_repeat_all">Dzokorora (rondedzero yese)</string>
+    <string name="action_repeat_off">Dzokorora (yakadzimwa)</string>
+    <string name="action_shuffle_on">Sanganisa (Yakabatidzwa)</string>
+    <string name="action_shuffle_off">Sanganisa (Yakadzimwa)</string>
+    <string name="deletion_confirmed_updating">Kudzima kwabvumwa, rondedzero iri kuvandudzwa...</string>
+    <string name="deletion_cancelled_or_error">Rwiyo harina kudzima (mushandisi akanzura/kanganiso).</string>
+    <string name="error_loading_queue_items">Kutadza kurodha nziyo mumutsara.</string>
+    <string name="error_creating_media_items">Kanganiso pakugadzira zvinhu zvemimhanzi.</string>
+    <string name="error_restoring_queue_playback">Kanganiso pakudzoreredza mutsara wekuridza.</string>
+    <string name="error_setting_playback_speed">Kutadza kushandura spidhi yekuridza.</string>
+    <string name="not_connected_error">Haina kubatana nesevhisi. Ndapota edza zvakare.</string>
+    <string name="error_setting_sleep_timer">Kutadza kuseta nguva yekurara.</string>
+    <string name="sleep_timer_set_for_minutes">Nguva yekurara yaiswa kwemaminitsi %1$d.</string>
+
+    <string name="connection_error_message">Kutadza kubatana nesevhisi yekuridza.</string>
+
+    <string name="notification_channel_name">Kuridza Mimhanzi</string>
+    <string name="notification_channel_description">Chiteshi chenotifikesheni nemakontrol ekuridza mimhanzi</string>
+
+    <string name="music_widget_description">Kontrola mimhanzi kubva pahomwe skrini yako</string>
+    <string name="widget_default_title">Zita reRwiyo</string>
+    <string name="widget_default_artist">Zita reMuimbi</string>
+
+
+    <string name="search_language_hint">Tafuta lugha...</string>
+    <string name="select_language_title">Chagua Lugha</string>
+    <string name="cd_language_flag">Bendera ya lugha</string>
+    <string name="cd_language_selected">Lugha iliyochaguliwa</string>
+    <string name="system_language">Lugha ya Mfumo</string>
+    <string name="selected_language_prefix">Imechaguliwa: %1$s</string>
+    <string name="share_app_subject">Shiriki Programu ya %1$s</string>
+    <string name="feedback_subject">%1$s - Maoni</string>
+    <string name="sleep_timer_set_for_minutes_toast">Itasimama baada ya dakika %1$d</string>
+    <string name="sleep_timer_reset_toast">Kipima muda kimewekwa upya</string>
+
+
+</resources>

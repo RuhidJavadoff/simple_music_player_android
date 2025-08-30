@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="dark_mode_entries">
+        <item>Sistemə uyğun</item>
+        <item>Açıq Rejim</item>
+        <item>Tünd Rejim</item>
+    </string-array>
+    <string-array name="dark_mode_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <string-array name="theme_color_entries">
+        <item>Cihaz Rejimi (Default)</item> <item>Açıq Rejim</item> <item>Tünd Rejim</item> <item>Mavi Tema</item>
+        <item>Yaşıl Tema</item>
+        <item>Çəhrayı/Magenta Tema</item>
+        <item>Bənövşəyi Tema</item>
+        <item>Narıncı Tema</item>
+        <item>Qırmızı Tema</item>
+    </string-array>
+
+    <string-array name="theme_color_values">
+        <item>system</item> <item>light</item> <item>dark</item> <item>blue</item>   <item>green</item>  <item>pink</item>   <item>purple</item> <item>orange</item> <item>red</item>    </string-array>
+//maraqli hisse
+    <string-array name="music_quotes_or_facts">
+        <item>موسیقی روح کی غذا ہے۔</item>
+        <item>ایک گانا ہزار الفاظ کے برابر ہے۔</item>
+        <item>موسیقی کے بغیر زندگی ایک غلطی ہوگی۔ - نطشے</item>
+        <item>نوٹوں کے درمیان خاموشی بھی موسیقی ہے۔</item>
+        <item>آج ایک نئی صنف دریافت کریں!</item>
+        <item>پاپ موسیقی 1950 کی دہائی میں شروع ہوئی۔</item>
+        <item>دنیا بھر میں سب سے زیادہ فروخت ہونے والا البم مائیکل جیکسن کا "تھرلر" ہے۔</item>
+        <item>آئیگون کاظیموا – آذربائیجان کی دیوا۔</item>
+        <item>پاسٹر کون، قازانار کون؟</item> <item>ریسپیکٹ ایپی – باکو ریپ کی آواز۔</item>
+        <item>بریلینٹ – اسٹیج کی خوبصورت توانائی۔</item>
+        <item>میری یوسف – وہ آواز جو ریگے کو باکو لائی۔</item>
+        <item>رویا – جذبات کی لے۔</item>
+        <item>"باکو ریپ" – مائیکروفون پر گلی کی روح۔</item>
+        <item>سودا – رومانس کی علامت۔</item>
+        <item>چنگیز مصطفیٰ یف – گٹار سے بات کرنے والی آواز۔</item>
+        <item>"آذربائیجانی موسیقی – مُغام اور جدیدیت کا امتزاج۔"</item>
+        <item>بیونسے – عالمی اسٹیج کی ملکہ۔</item>
+        <item>ایمینیم – مائیکروفون کا استاد۔</item>
+        <item>کے-پاپ – رقص میں تبدیل شدہ دھن۔</item>
+        <item>ایڈ شیران – گٹار سے لکھے گئے جذبات۔</item>
+        <item>بلی آئilish – خاموشی میں ایک گونج۔</item>
+        <item>شکیرا – لاطینی خون میں ردھم۔</item>
+        <item>ریحانہ – بارباڈوس سے دنیا تک ایک لہر۔</item>
+        <item>ٹریوس اسکاٹ – اسٹیج پر دھماکے کا اثر۔</item>
+        <item>اڈیل – ٹوٹے ہوئے دلوں کا ترانہ۔</item>
+        <item>موسیقی – دنیا کی مشترکہ زبان۔</item>
+        <item>نصرت فتح علی خان – قوالی موسیقی کی روح۔</item>
+        <item>رونا لیلیٰ – بنگالی اور ہندی دنیا کا لیجنڈ۔</item>
+        <item>انجلیک کڈجو – افریقی اسٹیج کی آواز۔</item>
+        <item>یوسو این ڈور – سینیگال میں ایک آواز، دنیا میں ایک علامت۔</item>
+        <item>اومو سنگارے – مالی موسیقی کی ملکہ۔</item>
+        <item>دیماش کُدائبرجن – قازقستانی آواز کا کرشمہ۔</item>
+        <item>مونیسا رضایوا – ازبک پاپ موسیقی کا چہرہ۔</item>
+        <item>سیوارا نذرخان – الیکٹرو مُغام اور قومی داستان۔</item>
+        <item>آلا پوگاچیووا – سوویت موسیقی کا لیجنڈ۔</item>
+        <item>میاگی &amp; اینڈی پانڈا – روسی ریپ اور شہری موسیقی کے منظر نامے کے علمبردار۔</item>
+
+
+    </string-array>
+
+</resources>

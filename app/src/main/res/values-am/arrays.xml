@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="dark_mode_entries">
+        <item>Sistemə uyğun</item>
+        <item>Açıq Rejim</item>
+        <item>Tünd Rejim</item>
+    </string-array>
+    <string-array name="dark_mode_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+
+        <string-array name="music_quotes_or_facts">
+            <item>ሙዚቃ የነፍስ ምግብ ነው።</item>
+            <item>አንድ ዘፈን ሺህ ቃላት ዋጋ አለው።</item>
+            <item>ሙዚቃ የሌለበት ሕይወት ስህተት ይሆን ነበር። - ኒቼ</item>
+            <item>በኖታዎች መካከል ያለው ዝምታም ሙዚቃ ነው።</item>
+            <item>ዛሬ አዲስ የሙዚቃ ዘውግ ያግኙ!</item>
+            <item>የፖፕ ሙዚቃ በ1950ዎቹ ተጀምሯል።</item>
+            <item>በዓለም ላይ በጣም የተሸጠው አልበም የማይክል ጃክሰን "Thriller" ነው።</item>
+            <item>አይጉን ካዚሞቫ – የአዘርባጃን ዲቫ።</item>
+            <item>ፓስተር ማን ነው፣ ቃዛናር ማን ነው?</item> <item>ሪስፔክት ኤፒ – የባኩ ራፕ ድምፅ።</item>
+            <item>ብሩህ – የመድረኩ ውብ ጉልበት።</item>
+            <item>ሚሪ ዩሲፍ – ሬጌን ወደ ባኩ ያመጣው ድምፅ።</item>
+            <item>ሮያ – የስሜት ምት።</item>
+            <item>"ባኩ ራፕ" – የማይክሮፎን ላይ የጎዳና መንፈስ።</item>
+            <item>ሴቭዳ – የፍቅር ምልክት።</item>
+            <item>ቺንግዝ ሙስጠፋየቭ – በጊታር የሚናገር ድምፅ።</item>
+            <item>"የአዘርባጃን ሙዚቃ – የሙጋምና የዘመናዊ ውህደት።"</item>
+            <item>ቢዮንሴ – የዓለም መድረክ ንግሥት።</item>
+            <item>ኤሚነም – የማይክሮፎን ሊቅ።</item>
+            <item>ኬ-ፖፕ – ወደ ዳንስ የተቀየረ ዜማ።</item>
+            <item>ኤድ ሺራን – በጊታር የተጻፉ ስሜቶች።</item>
+            <item>ቢሊ አይሊሽ – በዝምታ ውስጥ ያለ প্রতিধ্বনি።</item>
+            <item>ሻኪራ – ምት በላቲን ደም ውስጥ አለ።</item>
+            <item>ሪሃና – ከባርቤዶስ ወደ ዓለም የመጣ ማዕበል።</item>
+            <item>ትራቪስ ስኮት – በመድረክ ላይ የፍንዳታ ውጤት።</item>
+            <item>አዴል – የተሰበሩ ልቦች መዝሙር።</item>
+            <item>ሙዚቃ – የዓለም የጋራ ቋንቋ።</item>
+            <item>ኑስራት ፋጤህ አሊ ካን – የቃዋሊ ሙዚቃ ነፍስ።</item>
+            <item>ሩና ላይላ – የቤንጋሊ እና የሂንዲ ዓለም አፈ ታሪክ።</item>
+            <item>አንጀሊክ ኪጆ – የአፍሪካ መድረክ ድምፅ።</item>
+            <item>ዩሱ ንዱር – በሴኔጋል ውስጥ ድምፅ፣ በዓለም ላይ ምልክት።</item>
+            <item>ኡሙ ሳንጋሬ – የማሊ ሙዚቃ ንግሥት።</item>
+            <item>ዲማሽ ኩዳይበርገን – የካዛክኛ የድምፅ ክስተት።</item>
+            <item>ሙኒሳ ሪዛዬቫ – የኡዝቤክ ፖፕ ሙዚቃ ገጽታ።</item>
+            <item>ሴቫራ ናዛርካን – ኤሌክትሮ-ሙጋም እና ብሔራዊ ተረት።</item>
+            <item>አላ ፑጋቼቫ – የሶቪየት ህብረት ሙዚቃ አፈ ታሪክ።</item>
+            <item>ሚያጊ እና አንዲ ፓንዳ – የሩሲያ ራፕ እና የከተማ ትዕይንት ፈር ቀዳጆች።</item>
+        </string-array>
+
+
+
+</resources>

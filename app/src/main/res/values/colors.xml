@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="selected_item_background">#E0E0E0</color>
+    <color name="md_theme_light_primaryContainer">#EADDFF</color>
+    <color name="md_theme_light_onPrimaryContainer">#21005D</color>
+    <color name="md_theme_light_secondary">#625B71</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#E8DEF8</color>
+    <color name="md_theme_light_onSecondaryContainer">#1D192B</color>
+    <color name="md_theme_light_tertiary">#7D5260</color>
+    <color name="md_theme_light_onTertiary">#FFFFFF</color>
+    <color name="md_theme_light_tertiaryContainer">#FFD8E4</color>
+    <color name="md_theme_light_onTertiaryContainer">#31111D</color>
+    <color name="md_theme_light_error">#B3261E</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_errorContainer">#F9DEDC</color>
+    <color name="md_theme_light_onErrorContainer">#410E0B</color>
+    <color name="md_theme_light_background">#FFFBFE</color>
+    <color name="md_theme_light_onBackground">#1C1B1F</color>
+    <color name="md_theme_light_surface">#FFFBFE</color>
+    <color name="md_theme_light_onSurface">#1C1B1F</color>
+    <color name="md_theme_light_surfaceVariant">#E7E0EC</color>
+    <color name="md_theme_light_onSurfaceVariant">#49454F</color>
+    <color name="md_theme_light_outline">#79747E</color>
+    <color name="md_theme_light_inverseSurface">#313033</color>
+    <color name="md_theme_light_inverseOnSurface">#F4EFF4</color>
+    <color name="md_theme_light_inversePrimary">#D0BCFF</color>
+    <color name="md_theme_light_surfaceContainerLowest">#FFFFFF</color>
+    <color name="md_theme_light_surfaceContainerLow">#F7F2FA</color>
+    <color name="md_theme_light_surfaceContainer">#F3EDF7</color>
+    <color name="md_theme_light_surfaceContainerHigh">#EEE8F4</color>
+    <color name="md_theme_light_surfaceContainerHighest">#E8E0EF</color>
+
+    <color name="md_theme_dark_primary">#D0BCFF</color>
+    <color name="md_theme_dark_onPrimary">#381E72</color>
+    <color name="md_theme_dark_primaryContainer">#4F378B</color>
+    <color name="md_theme_dark_onPrimaryContainer">#EADDFF</color>
+    <color name="md_theme_dark_secondary">#CCC2DC</color>
+    <color name="md_theme_dark_onSecondary">#332D41</color>
+    <color name="md_theme_dark_secondaryContainer">#4A4458</color>
+    <color name="md_theme_dark_onSecondaryContainer">#E8DEF8</color>
+    <color name="md_theme_dark_tertiary">#EFB8C8</color>
+    <color name="md_theme_dark_onTertiary">#492532</color>
+    <color name="md_theme_dark_tertiaryContainer">#633B48</color>
+    <color name="md_theme_dark_onTertiaryContainer">#FFD8E4</color>
+    <color name="md_theme_dark_error">#F2B8B5</color>
+    <color name="md_theme_dark_onError">#601410</color>
+    <color name="md_theme_dark_errorContainer">#8C1D18</color>
+    <color name="md_theme_dark_onErrorContainer">#F9DEDC</color>
+    <color name="md_theme_dark_background">#1C1B1F</color>
+    <color name="md_theme_dark_onBackground">#E6E1E5</color>
+    <color name="md_theme_dark_surface">#1C1B1F</color>
+    <color name="md_theme_dark_onSurface">#E6E1E5</color>
+    <color name="md_theme_dark_surfaceVariant">#49454F</color>
+    <color name="md_theme_dark_onSurfaceVariant">#CAC4D0</color>
+    <color name="md_theme_dark_outline">#938F99</color>
+    <color name="md_theme_dark_inverseSurface">#E6E1E5</color>
+    <color name="md_theme_dark_inverseOnSurface">#313033</color>
+    <color name="md_theme_dark_inversePrimary">#6750A4</color>
+    <color name="md_theme_dark_surfaceContainerLowest">#0F0D14</color>
+    <color name="md_theme_dark_surfaceContainerLow">#1C1B22</color>
+    <color name="md_theme_dark_surfaceContainer">#201F26</color>
+    <color name="md_theme_dark_surfaceContainerHigh">#2B2930</color>
+    <color name="md_theme_dark_surfaceContainerHighest">#36343B</color>
+
+    <color name="theme_green_primary_light">#006D3D</color>
+    <color name="theme_green_onPrimary_light">#FFFFFF</color>
+    <color name="theme_green_primaryContainer_light">#9AF6B8</color>
+    <color name="theme_green_onPrimaryContainer_light">#00210F</color>
+    <color name="theme_green_secondary_light">#4F6353</color>
+    <color name="theme_green_onSecondary_light">#FFFFFF</color>
+    <color name="theme_green_secondaryContainer_light">#D2E8D4</color>
+    <color name="theme_green_onSecondaryContainer_light">#0D1F13</color>
+    <color name="theme_green_tertiary_light">#3E6473</color>
+    <color name="theme_green_onTertiary_light">#FFFFFF</color>
+    <color name="theme_green_tertiaryContainer_light">#C0E9FB</color>
+    <color name="theme_green_onTertiaryContainer_light">#001F29</color>
+    <color name="theme_green_background_light">#F0FDF4</color> <color name="theme_green_onBackground_light">#181D19</color>
+    <color name="theme_green_surface_light">#F8FEF4</color>    <color name="theme_green_onSurface_light">#1A1C1A</color>
+    <color name="theme_green_surfaceVariant_light">#DCE5DB</color>
+    <color name="theme_green_onSurfaceVariant_light">#404942</color>
+    <color name="theme_green_outline_light">#707971</color>
+    <color name="theme_green_surfaceContainerLowest_light">#E3F8E7</color> <color name="theme_green_surfaceContainerLow_light">#D9F0DB</color>    <color name="theme_green_surfaceContainer_light">#CEE8D0</color>     <color name="theme_green_surfaceContainerHigh_light">#C2E0C5</color>   <color name="theme_green_surfaceContainerHighest_light">#B6D8BA</color> <color name="theme_blue_primary_light">#0061A4</color>
+    <color name="theme_blue_onPrimary_light">#FFFFFF</color>
+    <color name="theme_blue_primaryContainer_light">#D1E4FF</color>
+    <color name="theme_blue_onPrimaryContainer_light">#001D36</color>
+    <color name="theme_blue_secondary_light">#535F70</color>
+    <color name="theme_blue_onSecondary_light">#FFFFFF</color>
+    <color name="theme_blue_secondaryContainer_light">#D6E3F7</color>
+    <color name="theme_blue_onSecondaryContainer_light">#101C2B</color>
+    <color name="theme_blue_tertiary_light">#6B5778</color>
+    <color name="theme_blue_onTertiary_light">#FFFFFF</color>
+    <color name="theme_blue_tertiaryContainer_light">#F2DAFF</color>
+    <color name="theme_blue_onTertiaryContainer_light">#251431</color>
+    <color name="theme_blue_background_light">#EFF5FF</color>   <color name="theme_blue_onBackground_light">#1A1C1E</color>
+    <color name="theme_blue_surface_light">#F8FAFF</color>     <color name="theme_blue_onSurface_light">#1A1C1E</color>
+    <color name="theme_blue_surfaceVariant_light">#DFE3EB</color>
+    <color name="theme_blue_onSurfaceVariant_light">#42474E</color>
+    <color name="theme_blue_outline_light">#73777F</color>
+    <color name="theme_blue_surfaceContainerLowest_light">#E0EAFF</color>  <color name="theme_blue_surfaceContainerLow_light">#D6E0FA</color>     <color name="theme_blue_surfaceContainer_light">#CCD6F0</color>      <color name="theme_blue_surfaceContainerHigh_light">#C2CCEA</color>    <color name="theme_blue_surfaceContainerHighest_light">#B6C2E0</color>
+
+
+    <color name="theme_pink_primary_light">#FF80AB</color>    <color name="theme_pink_onPrimary_light">#54002A</color>    <color name="theme_pink_primaryContainer_light">#7A003F</color> <color name="theme_pink_onPrimaryContainer_light">#FFD9E2</color><color name="theme_pink_secondary_light">#E3BDC6</color>   <color name="theme_pink_onSecondary_light">#422931</color>   <color name="theme_pink_secondaryContainer_light">#5B3F47</color> <color name="theme_pink_onSecondaryContainer_light">#FFD9E4</color> <color name="theme_pink_tertiary_light">#ECBC92</color>    <color name="theme_pink_onTertiary_light">#462A0A</color>    <color name="theme_pink_tertiaryContainer_light">#604020</color>  <color name="theme_pink_onTertiaryContainer_light">#FFDCC0</color>  <color name="theme_pink_background_light">#4D0024</color>    <color name="theme_pink_onBackground_light">#FFFFFF</color>  <color name="theme_pink_surface_light">#58002B</color>       <color name="theme_pink_onSurface_light">#FFFFFF</color>     <color name="theme_pink_surfaceVariant_light">#514347</color> <color name="theme_pink_onSurfaceVariant_light">#D5C2C6</color> <color name="theme_pink_outline_light">#A08C90</color>       <color name="theme_pink_surfaceContainerLowest_light">#3D001E</color>  <color name="theme_pink_surfaceContainerLow_light">#4D0024</color>    <color name="theme_pink_surfaceContainer_light">#58002B</color>     <color name="theme_pink_surfaceContainerHigh_light">#6E103A</color>   <color name="theme_pink_surfaceContainerHighest_light">#85244F</color> <color name="theme_purple_primary_light">#EE00FF</color>    <color name="theme_purple_onPrimary_light">#FFFFFF</color>    <color name="theme_purple_primaryContainer_light">#580063</color> <color name="theme_purple_onPrimaryContainer_light">#F6D9FF</color><color name="theme_purple_secondary_light">#D3BBF0</color>   <color name="theme_purple_onSecondary_light">#3B2A4F</color>   <color name="theme_purple_secondaryContainer_light">#534268</color> <color name="theme_purple_onSecondaryContainer_light">#F3DAFF</color> <color name="theme_purple_tertiary_light">#F0B9AF</color>    <color name="theme_purple_onTertiary_light">#4A2520</color>    <color name="theme_purple_tertiaryContainer_light">#643B35</color>  <color name="theme_purple_onTertiaryContainer_light">#FFDAD5</color>  <color name="theme_purple_background_light">#6D0075</color>    <color name="theme_purple_onBackground_light">#FFFFFF</color>  <color name="theme_purple_surface_light">#5A0061</color>       <color name="theme_purple_onSurface_light">#FFFFFF</color>     <color name="theme_purple_surfaceVariant_light">#4D434F</color> <color name="theme_purple_onSurfaceVariant_light">#D0C3CE</color> <color name="theme_purple_outline_light">#A897AE</color>       <color name="theme_purple_surfaceContainerLowest_light">#400048</color>  <color name="theme_purple_surfaceContainerLow_light">#5A0061</color>    <color name="theme_purple_surfaceContainer_light">#6D0075</color>     <color name="theme_purple_surfaceContainerHigh_light">#8A2494</color>   <color name="theme_purple_surfaceContainerHighest_light">#A747B3</color> ```
+
+
+
+
+    <color name="theme_orange_primary_light">#9A4600</color> <color name="theme_orange_onPrimary_light">#FFFFFF</color>
+    <color name="theme_orange_primaryContainer_light">#FFDBCE</color>
+    <color name="theme_orange_onPrimaryContainer_light">#3E0400</color> <color name="theme_orange_secondary_light">#77574C</color>
+    <color name="theme_orange_onSecondary_light">#FFFFFF</color>
+    <color name="theme_orange_secondaryContainer_light">#FFDBCE</color>
+    <color name="theme_orange_onSecondaryContainer_light">#2C150E</color>
+    <color name="theme_orange_tertiary_light">#6A5F31</color>
+    <color name="theme_orange_onTertiary_light">#FFFFFF</color>
+    <color name="theme_orange_tertiaryContainer_light">#F3E3A9</color>
+    <color name="theme_orange_onTertiaryContainer_light">#221C00</color>
+    <color name="theme_orange_background_light">#FFF8F2</color>    <color name="theme_orange_onBackground_light">#1F1B1A</color>
+    <color name="theme_orange_surface_light">#FFFCFA</color>      <color name="theme_orange_onSurface_light">#1F1B1A</color>
+    <color name="theme_orange_surfaceVariant_light">#F0E0DA</color>
+    <color name="theme_orange_onSurfaceVariant_light">#4E4541</color>
+    <color name="theme_orange_outline_light">#81756F</color>
+    <color name="theme_orange_surfaceContainerLowest_light">#FFEFE8</color>  <color name="theme_orange_surfaceContainerLow_light">#FFEDE3</color>     <color name="theme_orange_surfaceContainer_light">#FFDACF</color>      <color name="theme_orange_surfaceContainerHigh_light">#FCD3C5</color>    <color name="theme_orange_surfaceContainerHighest_light">#F8C7B9</color>  <color name="theme_red_primary_light">#BA1A1A</color> <color name="theme_red_onPrimary_light">#FFFFFF</color>
+    <color name="theme_red_primaryContainer_light">#FFDAD6</color>
+    <color name="theme_red_onPrimaryContainer_light">#410002</color> <color name="theme_red_secondary_light">#775656</color>
+    <color name="theme_red_onSecondary_light">#FFFFFF</color>
+    <color name="theme_red_secondaryContainer_light">#FFDAD6</color>
+    <color name="theme_red_onSecondaryContainer_light">#2C1515</color>
+    <color name="theme_red_tertiary_light">#755A2F</color>
+    <color name="theme_red_onTertiary_light">#FFFFFF</color>
+    <color name="theme_red_tertiaryContainer_light">#FFDEAD</color>
+    <color name="theme_red_onTertiaryContainer_light">#281800</color>
+    <color name="theme_red_background_light">#FFF8F7</color>    <color name="theme_red_onBackground_light">#1F1A1A</color>
+    <color name="theme_red_surface_light">#FFFCFA</color>      <color name="theme_red_onSurface_light">#1F1A1A</color>
+    <color name="theme_red_surfaceVariant_light">#F0DEDE</color>
+    <color name="theme_red_onSurfaceVariant_light">#4E4343</color>
+    <color name="theme_red_outline_light">#817373</color>
+    <color name="theme_red_surfaceContainerLowest_light">#FFEBEA</color>   <color name="theme_red_surfaceContainerLow_light">#FFDFDD</color>    <color name="theme_red_surfaceContainer_light">#FFD9D7</color>     <color name="theme_red_surfaceContainerHigh_light">#FCD2CF</color>   <color name="theme_red_surfaceContainerHighest_light">#F8C6C4</color>
+    <color name="favorite_icon_tint">#E91E63</color>
+    <color name="default_icon_tint">#757575</color>
+
+//vidget ucun
+
+
+    <color name="md_theme_light_primary">#6750A4</color>
+
+    <color name="widget_background_color">#F0F0F0</color>
+    <color name="widget_text_primary">#DE000000</color>
+    <color name="widget_text_secondary">#8A000000</color>
+    <color name="widget_icon_tint">#A6000000</color>
+
+
+
+    <color name="default_theme_icon_color">#606060</color>
+    <color name="default_theme_card_color">#F5F5F5</color>
+
+    //yeni rengler
+    <color name="tab_icon_text_selected_color">#FF6200EE</color>
+    <color name="tab_icon_text_unselected_color">#8A000000</color>
+
+
+    //yeni rengler
+    <color name="overlay_default_light_theme">#33E7E0EC</color>
+
+    <color name="overlay_default_dark_theme">#331C1B1F</color>
+
+    <color name="overlay_green_theme_light">#33F8FEF4</color>
+    <color name="overlay_blue_theme_light">#33F8FAFF</color>
+    <color name="overlay_pink_theme_light">#3358002B</color>
+    <color name="overlay_purple_theme_light">#335A0061</color>
+    <color name="overlay_orange_theme_light">#33FFFCFA</color>
+    <color name="overlay_red_theme_light">#33FFFCFA</color>
+
+    <color name="overlay_cosmic_night_dark">#661C1B22</color>
+    <color name="overlay_morning_fog_light">#66F4FDFA</color>
+    <color name="overlay_green_harmony_light">#66FBFFFA</color>
+    <color name="overlay_green_harmony_dark">#661E1E1E</color>
+    <color name="overlay_golden_dawn_light">#66FFFDF5</color>
+    <color name="overlay_deep_waters_dark">#661A2B3C</color>
+
+    <color name="theme_cosmic_night_dark_primary">#B39DDB</color>
+    <color name="theme_cosmic_night_dark_onPrimary">#1D0060</color>
+    <color name="theme_cosmic_night_dark_primaryContainer">#4A148C</color>
+    <color name="theme_cosmic_night_dark_onPrimaryContainer">#E9DDFF</color>
+    <color name="theme_cosmic_night_dark_secondary">#FFB74D</color>
+    <color name="theme_cosmic_night_dark_onSecondary">#462600</color>
+    <color name="theme_cosmic_night_dark_background">#120F1C</color>
+    <color name="theme_cosmic_night_dark_onBackground">#E6E0F3</color>
+    <color name="theme_cosmic_night_dark_surface">#1C1B22</color>
+    <color name="theme_cosmic_night_dark_onSurface">#E6E0F3</color>
+
+    <color name="theme_morning_fog_light_primary">#00796B</color>
+    <color name="theme_morning_fog_light_onPrimary">#FFFFFF</color>
+    <color name="theme_morning_fog_light_primaryContainer">#A7FFEB</color>
+    <color name="theme_morning_fog_light_onPrimaryContainer">#00251A</color>
+    <color name="theme_morning_fog_light_secondary">#FF7043</color>
+    <color name="theme_morning_fog_light_onSecondary">#FFFFFF</color>
+    <color name="theme_morning_fog_light_background">#F4FDFA</color>
+    <color name="theme_morning_fog_light_onBackground">#1A1C1B</color>
+    <color name="theme_morning_fog_light_surface">#F4FDFA</color>
+    <color name="theme_morning_fog_light_onSurface">#1A1C1B</color>
+
+    <color name="theme_green_harmony_light_primary">#4CAF50</color>
+    <color name="theme_green_harmony_light_onPrimary">#FFFFFF</color>
+    <color name="theme_green_harmony_light_primaryContainer">#C8E6C9</color>
+    <color name="theme_green_harmony_light_onPrimaryContainer">#1B5E20</color>
+    <color name="theme_green_harmony_light_secondary">#FFC107</color>
+    <color name="theme_green_harmony_light_onSecondary">#000000</color>
+    <color name="theme_green_harmony_light_background">#F1F8E9</color>
+    <color name="theme_green_harmony_light_onBackground">#333333</color>
+    <color name="theme_green_harmony_light_surface">#FBFFFA</color>
+    <color name="theme_green_harmony_light_onSurface">#333333</color>
+
+    <color name="theme_green_harmony_dark_primary">#AED581</color>
+    <color name="theme_green_harmony_dark_onPrimary">#1B5E20</color>
+    <color name="theme_green_harmony_dark_primaryContainer">#33691E</color>
+    <color name="theme_green_harmony_dark_onPrimaryContainer">#C8E6C9</color>
+    <color name="theme_green_harmony_dark_secondary">#FFEB3B</color>
+    <color name="theme_green_harmony_dark_onSecondary">#000000</color>
+    <color name="theme_green_harmony_dark_background">#121212</color>
+    <color name="theme_green_harmony_dark_onBackground">#E0E0E0</color>
+    <color name="theme_green_harmony_dark_surface">#1E1E1E</color>
+    <color name="theme_green_harmony_dark_onSurface">#E0E0E0</color>
+
+    <color name="theme_golden_dawn_light_primary">#FFA726</color>
+    <color name="theme_golden_dawn_light_onPrimary">#FFFFFF</color>
+    <color name="theme_golden_dawn_light_primaryContainer">#FFCC80</color>
+    <color name="theme_golden_dawn_light_onPrimaryContainer">#5D4037</color>
+    <color name="theme_golden_dawn_light_secondary">#FFCA28</color>
+    <color name="theme_golden_dawn_light_onSecondary">#4E342E</color>
+    <color name="theme_golden_dawn_light_background">#FFF8E1</color>
+    <color name="theme_golden_dawn_light_onBackground">#3E2723</color>
+    <color name="theme_golden_dawn_light_surface">#FFFDF5</color>
+    <color name="theme_golden_dawn_light_onSurface">#3E2723</color>
+
+    <color name="theme_deep_waters_dark_primary">#64B5F6</color>
+    <color name="theme_deep_waters_dark_onPrimary">#0D47A1</color>
+    <color name="theme_deep_waters_dark_primaryContainer">#1976D2</color>
+    <color name="theme_deep_waters_dark_onPrimaryContainer">#BBDEFB</color>
+    <color name="theme_deep_waters_dark_secondary">#4DD0E1</color>
+    <color name="theme_deep_waters_dark_onSecondary">#004D40</color>
+    <color name="theme_deep_waters_dark_background">#0D1B2A</color>
+    <color name="theme_deep_waters_dark_onBackground">#E0E0E0</color>
+    <color name="theme_deep_waters_dark_surface">#1A2B3C</color>
+    <color name="theme_deep_waters_dark_onSurface">#E0E0E0</color>
+
+
+</resources>

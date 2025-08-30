@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="dark_mode_entries">
+        <item>Sistemə uyğun</item>
+        <item>Açıq Rejim</item>
+        <item>Tünd Rejim</item>
+    </string-array>
+    <string-array name="dark_mode_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <string-array name="theme_color_entries">
+        <item>Cihaz Rejimi (Default)</item> <item>Açıq Rejim</item> <item>Tünd Rejim</item> <item>Mavi Tema</item>
+        <item>Yaşıl Tema</item>
+        <item>Çəhrayı/Magenta Tema</item>
+        <item>Bənövşəyi Tema</item>
+        <item>Narıncı Tema</item>
+        <item>Qırmızı Tema</item>
+    </string-array>
+
+    <string-array name="theme_color_values">
+        <item>system</item> <item>light</item> <item>dark</item> <item>blue</item>   <item>green</item>  <item>pink</item>   <item>purple</item> <item>orange</item> <item>red</item>    </string-array>
+//maraqli hisse
+    <string-array name="music_quotes_or_facts">
+        <item>Müzik ruhun gıdasıdır.</item>
+        <item>Bir şarkı bin söze bedeldir.</item>
+        <item>Müziksiz bir hayat hata olurdu. - Nietzsche</item>
+        <item>Notalar arasındaki sessizlik de müziktir.</item>
+        <item>Bugün yeni bir tür keşfet!</item>
+        <item>Pop müzik 1950\'lerde ortaya çıktı.</item>
+        <item>Dünyanın en çok satan albümü Michael Jackson\'ın "Thriller" albümüdür.</item>
+        <item>Aygün Kazımova – Azerbaycan\'ın divası.</item>
+        <item>Paster kim, Kazanan kim?</item> <item>Respeckt Epi – Bakü rap\'inin sesi.</item>
+        <item>Brilliant – sahnenin zarif enerjisi.</item>
+        <item>Miri Yusif – Reggae\'yi Bakü\'ye getiren ses.</item>
+        <item>Röya – duygunun ritmi.</item>
+        <item>"Bakü Rap" – mikrofonda sokak ruhu.</item>
+        <item>Sevda – romantizmin sembolü.</item>
+        <item>Çingiz Mustafayev – gitarla konuşan ses.</item>
+        <item>"Azerbaycan müziği – muğam ve modernin birleşimi."</item>
+        <item>Beyoncé – dünya sahnesinin kraliçesi.</item>
+        <item>Eminem – mikrofonun efendisi.</item>
+        <item>K-pop – dansa dönüşen melodi.</item>
+        <item>Ed Sheeran – gitarla yazılmış duygular.</item>
+        <item>Billie Eilish – sessizlikteki yankı.</item>
+        <item>Shakira – ritim Latin kanında var.</item>
+        <item>Rihanna – Barbados\'tan dünyaya bir dalga.</item>
+        <item>Travis Scott – sahnede patlama etkisi.</item>
+        <item>Adele – kırık kalplerin marşı.</item>
+        <item>Müzik – dünyanın ortak dili.</item>
+        <item>Nusrat Fateh Ali Khan – Kavvali müziğinin ruhu.</item>
+        <item>Runa Laila – Bengal ve Hint dünyasının efsanesi.</item>
+        <item>Angelique Kidjo – Afrika sahnesinin sesi.</item>
+        <item>Youssou N’Dour – Senegal\'de bir ses, dünyada bir sembol.</item>
+        <item>Oumou Sangaré – Mali müziğinin kraliçesi.</item>
+        <item>Dimash Kudaibergen – Kazak vokal fenomeni.</item>
+        <item>Munisa Rizayeva – Özbek pop müziğinin yüzü.</item>
+        <item>Sevara Nazarkhan – elektro-muğam ve milli masal.</item>
+        <item>Alla Pugaçova – SSCB müziğinin efsanesi.</item>
+        <item>Miyagi &amp; Andy Panda – Rus rap ve urban sahnesinin öncüleri.</item>
+
+    </string-array>
+
+</resources>

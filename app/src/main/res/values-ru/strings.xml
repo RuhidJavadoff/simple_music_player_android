@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Простой музыкальный плеер</string>
+
+    <string name="cd_donate">Пожертвовать</string>
+    <string name="cd_settings">Настройки</string>
+    <string name="cd_podcast_thumbnail">Обложка подкаста</string>
+    <string name="filter_all_sources">Все</string>
+    <string name="cd_blurred_background_art">Размытый фон</string>
+    <string name="cd_rewind_10_seconds">Перемотать на 10 секунд назад</string>
+    <string name="cd_forward_10_seconds">Перемотать на 10 секунд вперед</string>
+    <string name="cd_expand_player">Развернуть плеер</string>
+    <string name="cd_collapse_player">Свернуть плеер</string>
+    <string name="cd_open_in_browser">Открыть в браузере</string>
+    <string name="unknown_title">Без названия</string>
+    <string name="online_player_notification_title">Онлайн-плеер</string>
+    <string name="online_audio_notification_channel_name">Онлайн-аудиопоток</string>
+    <string name="online_audio_notification_channel_desc">Сервис фонового воспроизведения аудио для подкастов и радио</string>
+    <string name="now_playing">Сейчас играет</string>
+    <string name="paused_playback">Пауза</string>
+    <string name="action_play">Воспроизвести</string>
+    <string name="action_pause">Пауза</string>
+    <string name="action_stop">Стоп</string>
+    <string name="error_url_not_found">URL-адрес для ссылки не найден.</string>
+    <string name="error_no_app_to_open_link">Не найдено подходящее приложение для открытия этой ссылки.</string>
+    <string name="error_opening_link">Произошла ошибка при открытии ссылки.</string>
+    <string name="message_no_podcasts_found">Подкасты не найдены.</string>
+    <string name="message_unknown_error">Произошла неизвестная ошибка. Пожалуйста, попробуйте позже.</string>
+    <string name="share_audio_title">Поделиться аудио</string>
+    <string name="error_no_app_for_sharing">Не найдено подходящее приложение для отправки.</string>
+    <string name="message_no_podcasts_found_for_query">Нет результатов для \'%1$s\'.</string>
+    <string name="radio_station_artwork_description">Обложка радиостанции</string>
+    <string name="play_pause_button_description">Кнопка Воспроизвести или Пауза</string>
+    <string name="message_no_radio_stations_found">Радиостанции не найдены</string>
+    <string name="play_this_station_description">Включить эту станцию</string>
+    <string name="no_station_selected">Радио нет</string>
+    <string name="radio_notification_channel_name">Воспроизведение радио</string>
+    <string name="radio_notification_channel_desc">Канал уведомлений для радиостанций</string>
+    <string name="unknown_radio_station">Неизвестная радиостанция</string>
+    <string name="unknown_broadcaster">Неизвестный вещатель</string>
+    <string name="now_playing_radio">Сейчас играет (Радио)</string>
+    <string name="paused_radio">Радио на паузе</string>
+    <string name="radio_player_notification_title">Радио плеер</string>
+    <string name="buffering">буферизация...</string>
+    <string name="radio_is_playing">Радио играет</string>
+    <string name="radio_mini_player_default_title">Радио пусто</string>
+    <string name="unknown_radio_station_name">Без имени</string>
+    <string name="setting_appearance_title">Настройки внешнего вида</string>
+    <string name="tab_themes">Темы</string>
+    <string name="tab_backgrounds">Фоны</string>
+    <string name="cd_gallery_indicator">Индикатор изображения, добавленного из галереи</string>
+    <string name="error_copying_image">Не удалось скопировать изображение</string>
+    <string name="error_opening_image_picker">Не удалось открыть выбор изображения</string>
+    <string name="add_from_gallery">Добавить из галереи</string>
+    <string name="setting_background_blur_label">Размытие фона</string>
+    <string name="setting_background_blur_description">Настройте степень размытия фонового изображения</string>
+    <string name="label_blur_value_dynamic">Размытие: %d</string>
+    <string name="toast_blur_applied_restarting">Размытие %d применено. Перезапуск...</string>
+    <string name="setting_show_album_art_in_list">Показывать обложки альбомов в списке</string>
+    <string name="theme_entry_cosmic_night_dark">Космическая ночь (Тёмная)</string>
+    <string name="theme_entry_morning_fog_light">Утренний туман (Светлая)</string>
+    <string name="theme_entry_green_harmony_light">Зелёная гармония (Светлая)</string>
+    <string name="theme_entry_green_harmony_dark">Зелёная гармония (Тёмная)</string>
+    <string name="theme_entry_golden_dawn_light">Золотой рассвет (Светлая)</string>
+    <string name="theme_entry_deep_waters_dark">Глубокие воды (Тёмная)</string>
+    <string name="social">Следите за нами!</string>
+    <string name="cd_music_list">Список музыки</string>
+    <string name="title_podcasts">Подкаст</string>
+    <string name="title_radio">Радио</string>
+    <string name="setting_theme_title">Тема</string>
+    <string name="setting_theme_status_default">По умолчанию</string>
+    <string name="setting_timer_title">Таймер сна</string>
+    <string name="setting_timer_status_off">Выключен</string>
+
+    <string name="setting_language_title">Язык</string>
+    <string name="setting_playback_time_text">Время воспроизведения</string>
+    <string name="setting_hidden_files_text">Скрытые файлы</string>
+    <string name="setting_recently_deleted_text">Недавно удаленные</string>
+    <string name="setting_playback_settings_title">Настройки воспроизведения</string>
+
+    <string name="setting_category_more">Больше</string>
+
+    <string name="setting_version_info">Версия</string>
+
+    <string name="pref_category_appearance">Внешний вид</string>
+    <string name="pref_dark_mode_title">Темный режим</string>
+    <string name="pref_dark_mode_summary">Автоматически / Всегда светлый / Всегда темный</string>
+    <string name="pref_category_links">Дополнительная информация</string>
+    <string name="pref_other_apps_summary">Ознакомьтесь с другими нашими приложениями</string>
+    <string name="pref_privacy_summary">Прочитайте нашу политику конфиденциальности</string>
+    <string name="pref_about_summary">Версия приложения и информация</string>
+    <string name="pref_follow_summary">Подписывайтесь на нас в Telegram</string>
+    <string name="pref_version_title">Версия</string>
+
+    <string name="menu_donate">Пожертвовать</string>
+    <string name="menu_settings">Настройки</string>
+    <string name="menu_other_apps">Другие приложения</string>
+    <string name="menu_privacy">Политика конфиденциальности</string>
+    <string name="menu_about">О приложении</string>
+    <string name="menu_follow">Подписывайтесь на нас в Telegram</string>
+    <string name="title_activity_settings">Настройки</string>
+
+    <string name="cd_logo">Логотип приложения</string>
+    <string name="cd_album_art">Обложка альбома</string>
+    <string name="cd_more_options">Больше опций</string>
+    <string name="cd_previous">Предыдущая песня</string>
+    <string name="cd_play_pause">Воспроизвести / Пауза</string>
+    <string name="cd_next">Следующая песня</string>
+    <string name="loading">Загрузка…</string>
+    <string name="error_loading">Не удалось загрузить музыку.</string>
+    <string name="no_music_found">Музыка не найдена.</string>
+    <string name="permission_rationale">Для отображения музыки требуется разрешение на доступ к хранилищу.</string>
+    <string name="permission_denied_message">Разрешение на доступ к музыкальным файлам необходимо.</string>
+    <string name="channel_name">Воспроизведение музыки</string>
+    <string name="channel_description">Уведомления о фоновом воспроизведении музыки</string>
+    <string name="unknown_song">Неизвестная песня</string>
+    <string name="unknown_artist">Неизвестный исполнитель</string>
+
+    <string name="setting_theme_dialog_title">Выберите тему</string>
+    <string name="confirm">Подтвердить</string>
+
+    <string name="theme_entry_system">Режим устройства (По умолчанию)</string>
+    <string name="theme_entry_light">Светлый режим</string>
+    <string name="theme_entry_dark">Темный режим</string>
+    <string name="theme_entry_blue">Синяя тема</string>
+    <string name="theme_entry_green">Зеленая тема</string>
+    <string name="theme_entry_pink">Розовая тема</string>
+    <string name="theme_entry_purple">Фиолетовая тема</string>
+    <string name="theme_entry_orange">Оранжевая тема</string>
+    <string name="theme_entry_red">Красная тема</string>
+
+    <string name="notification_title">Музыка играет</string>
+    <string name="notification_text">Сервис активен</string>
+
+    <string name="theme_status_system">По умолчанию</string>
+    <string name="theme_status_light">Светлая</string>
+    <string name="theme_status_dark">Темная</string>
+    <string name="theme_status_blue">Синяя</string>
+    <string name="theme_status_green">Зеленая</string>
+    <string name="theme_status_pink">Розовая</string>
+    <string name="theme_status_purple">Фиолетовая</string>
+    <string name="theme_status_orange">Оранжевая</string>
+    <string name="theme_status_red">Красная</string>
+
+    <string name="setting_share_app_title">Поделиться приложением</string>
+    <string name="setting_feedback_title">Отправить отзыв</string>
+    <string name="share_chooser_title">Поделиться через</string>
+    <string name="feedback_chooser_title">Отправить e-mail</string>
+    <string name="share_failed">Не удалось поделиться.</string>
+    <string name="feedback_failed_no_app">Не найдено почтовое приложение для отправки отзыва.</string>
+    <string name="feedback_failed_generic">Ошибка при отправке e-mail.</string>
+    <string name="url_open_failed_no_app">Не найдено приложение для открытия этой ссылки.</string>
+    <string name="url_open_failed_generic">Ошибка при открытии ссылки.</string>
+
+    <string name="setting_version_info_dynamic">Версия %s</string>
+    <string name="setting_version_info_static">Версия</string>
+
+    <string name="playback_error_message">Произошла ошибка при воспроизведении музыки</string>
+
+    <string name="setting_timer_dialog_title">Таймер сна</string>
+    <string name="timer_hour_label">ч</string>
+    <string name="timer_minute_label">мин</string>
+    <string name="timer_set_button">Установить время</string>
+    <string name="timer_reset_button">Сбросить</string>
+    <string name="cancel">Отмена</string>
+
+    <string name="setting_playback_options_title">Настройки воспроизведения</string>
+    <string name="playback_option_play_with_others">Воспроизводить с другими приложениями</string>
+    <string name="playback_option_gapless">Бесшовное воспроизведение</string>
+    <string name="playback_option_crossfade">Плавный переход</string>
+    <string name="crossfade_value_seconds">%d сек</string>
+
+    <string name="search">Поиск</string>
+    <string name="search_hint">Название песни, исполнитель или альбом...</string>
+    <string name="sort">Сортировать</string>
+
+    <string name="sort_title">Сортировать музыку</string>
+    <string name="sort_by_newest">Сначала новые</string>
+    <string name="sort_by_most_played">Самые прослушиваемые</string>
+    <string name="sort_by_a_to_z">От А до Я</string>
+    <string name="sort_by_duration">По длительности</string>
+
+    <string name="title_home">Главная</string>
+    <string name="title_albums">Альбомы</string>
+    <string name="title_online">Онлайн</string>
+
+    <string name="favorites_description">Ваши любимые песни</string>
+    <string name="favorites_album_title">Избранное</string>
+    <string name="favorites_album_description">Ваши любимые песни</string>
+
+    <string name="cd_album_songs_list">Список песен в альбоме</string>
+
+    <string name="action_delete_song">Удалить песню</string>
+    <string name="action_share_song">Поделиться песней</string>
+    <string name="action_set_as_ringtone">Установить как рингтон</string>
+    <string name="action_add_to_favorites">Добавить в избранное</string>
+    <string name="action_remove_from_favorites">Удалить из избранного</string>
+    <string name="cd_song_options_delete">Удалить</string>
+    <string name="cd_song_options_share">Поделиться</string>
+    <string name="cd_song_options_ringtone">Рингтон</string>
+    <string name="cd_song_options_favorite">Добавить/Удалить из избранного</string>
+
+    <string name="share_song_via">Поделиться песней через...</string>
+    <string name="no_app_to_share">Не найдено подходящее приложение для отправки.</string>
+    <string name="error_sharing_song">Ошибка при отправке песни.</string>
+
+    <string name="request_write_settings_permission">Разрешите изменять системные настройки, чтобы установить рингтон.</string>
+    <string name="write_settings_permission_denied">Разрешение на установку рингтона отклонено.</string>
+    <string name="ringtone_file_not_found">Файл песни не найден.</string>
+    <string name="set_as_ringtone_success">\'%1$s\' установлен как рингтон.</string>
+    <string name="set_as_ringtone_failed">Ошибка при установке рингтона.</string>
+
+    <string name="delete_song_confirmation_title">Удалить песню</string>
+    <string name="delete_song_confirmation_message">Вы уверены, что хотите удалить \'%1$s\' с устройства?</string>
+    <string name="delete_song_success">\'%1$s\' успешно удален.</string>
+    <string name="delete_song_failed">Ошибка при удалении \'%1$s\'.</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_cancel">Отмена</string>
+
+    <string name="album_info_songs">%d песен</string>
+
+    <string name="action_close_selection_mode">Закрыть режим выбора</string>
+    <string name="action_select_all">Выбрать все</string>
+    <string name="action_add_to_favorites_multiple">Добавить в избранное</string>
+    <string name="action_share_multiple">Поделиться</string>
+    <string name="action_delete_multiple">Удалить</string>
+    <string name="selection_mode_title_selected">Выбрано: %d</string>
+
+    <string name="share_songs_via">Поделиться песнями через...</string>
+    <string name="delete_multiple_confirmation_title">Удалить песни</string>
+    <string name="delete_multiple_confirmation_message">Вы уверены, что хотите удалить %d песен?</string>
+
+    <string name="action_select_items">Выберите элементы</string>
+
+    <string name="action_back">Назад</string>
+    <string name="cd_album_art_full">Обложка альбома (полный экран)</string>
+    <string name="action_playback_speed">Скорость воспроизведения</string>
+    <string name="action_sleep_timer">Таймер сна</string>
+    <string name="service_not_connected">Нет подключения к сервису.</string>
+
+    <string name="action_repeat_one">Повтор (текущая песня)</string>
+    <string name="action_repeat_all">Повтор (весь список)</string>
+    <string name="action_repeat_off">Повтор (выключен)</string>
+    <string name="action_shuffle_on">Перемешать (Вкл)</string>
+    <string name="action_shuffle_off">Перемешать (Выкл)</string>
+    <string name="deletion_confirmed_updating">Удаление подтверждено, список обновляется...</string>
+    <string name="deletion_cancelled_or_error">Песня не удалена (пользователь отменил/ошибка).</string>
+    <string name="error_loading_queue_items">Не удалось загрузить песни в очередь.</string>
+    <string name="error_creating_media_items">Ошибка при создании медиа-элементов.</string>
+    <string name="error_restoring_queue_playback">Ошибка при восстановлении очереди воспроизведения.</string>
+    <string name="error_setting_playback_speed">Не удалось изменить скорость воспроизведения.</string>
+    <string name="not_connected_error">Нет подключения к сервису. Пожалуйста, попробуйте снова.</string>
+    <string name="error_setting_sleep_timer">Не удалось установить таймер сна.</string>
+    <string name="sleep_timer_set_for_minutes">Таймер сна установлен на %1$d минут.</string>
+
+    <string name="connection_error_message">Не удалось подключиться к сервису воспроизведения.</string>
+
+    <string name="notification_channel_name">Воспроизведение музыки</string>
+    <string name="notification_channel_description">Канал для уведомлений и управления воспроизведением музыки</string>
+
+    <string name="music_widget_description">Управляйте музыкой с главного экрана</string>
+    <string name="widget_default_title">Название трека</string>
+    <string name="widget_default_artist">Имя исполнителя</string>
+
+
+    <string name="search_language_hint">Поиск языка...</string>
+    <string name="select_language_title">Выберите язык</string>
+    <string name="cd_language_flag">Флаг языка</string>
+    <string name="cd_language_selected">Выбранный язык</string>
+    <string name="system_language">Системный язык</string>
+    <string name="selected_language_prefix">Выбрано: %1$s</string>
+    <string name="share_app_subject">Поделиться приложением %1$s</string>
+    <string name="feedback_subject">%1$s - Отзыв</string>
+    <string name="sleep_timer_set_for_minutes_toast">Остановится через %1$d минут</string>
+    <string name="sleep_timer_reset_toast">Таймер сброшен</string>
+
+
+</resources>

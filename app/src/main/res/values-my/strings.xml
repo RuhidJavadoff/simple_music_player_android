@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ရိုးရှင်းသော တေးဂီတ ማጫወቻ</string>
+
+    <string name="cd_donate">လှူဒါန်းပါ</string>
+    <string name="cd_settings">ဆက်တင်များ</string>
+    <string name="cd_podcast_thumbnail">ပေါ့ဒ်ကတ်စ် থামネイル</string>
+    <string name="filter_all_sources">အားလုံး</string>
+    <string name="cd_blurred_background_art">ဝေဝါးသော နောက်ခံပုံ</string>
+    <string name="cd_rewind_10_seconds">စက္ကန့် ၁၀ နောက်ပြန်ရစ်ပါ</string>
+    <string name="cd_forward_10_seconds">စက္ကန့် ၁၀ ရှေ့ဆက်သွားပါ</string>
+    <string name="cd_expand_player">ဖွင့်စက်ကို ချဲ့ပါ</string>
+    <string name="cd_collapse_player">ဖွင့်စက်ကို ခေါက်ပါ</string>
+    <string name="cd_open_in_browser">ဘရောက်ဇာတွင် ဖွင့်ပါ</string>
+    <string name="unknown_title">ခေါင်းစဉ်မရှိပါ</string>
+    <string name="online_player_notification_title">အွန်လိုင်း ဖွင့်စက်</string>
+    <string name="online_audio_notification_channel_name">အွန်လိုင်း အသံလွှင့်မှု</string>
+    <string name="online_audio_notification_channel_desc">ပေါ့ဒ်ကတ်စ်များနှင့် ရေဒီယိုအတွက် နောက်ခံအသံဖွင့် ဝန်ဆောင်မှု</string>
+    <string name="now_playing">ယခု ဖွင့်နေသည်</string>
+    <string name="paused_playback">ခေတ္တရပ်ထားသည်</string>
+    <string name="action_play">ဖွင့်ပါ</string>
+    <string name="action_pause">ခေတ္တရပ်ပါ</string>
+    <string name="action_stop">ရပ်ပါ</string>
+    <string name="error_url_not_found">လင့်ခ်အတွက် URL ရှာမတွေ့ပါ။</string>
+    <string name="error_no_app_to_open_link">ဤလင့်ခ်ကိုဖွင့်ရန် သင့်လျော်သောအက်ပ် ရှာမတွေ့ပါ။</string>
+    <string name="error_opening_link">လင့်ခ်ဖွင့်နေစဉ် အမှားအယွင်းတစ်ခု ဖြစ်ပွားခဲ့သည်။</string>
+    <string name="message_no_podcasts_found">ပေါ့ဒ်ကတ်စ်များ ရှာမတွေ့ပါ။</string>
+    <string name="message_unknown_error">မသိနိုင်သော အမှားအယွင်းတစ်ခု ဖြစ်ပွားခဲ့သည်။ ကျေးဇူးပြု၍ နောက်မှ ထပ်ကြိုးစားပါ။</string>
+    <string name="share_audio_title">အသံ မျှဝေပါ</string>
+    <string name="error_no_app_for_sharing">မျှဝေရန် သင့်လျော်သောအက်ပ် ရှာမတွေ့ပါ။</string>
+    <string name="message_no_podcasts_found_for_query">\'%1$s\' အတွက် ရလဒ်များ ရှာမတွေ့ပါ။</string>
+    <string name="radio_station_artwork_description">ရေဒီယိုစခန်း ပုံ</string>
+    <string name="play_pause_button_description">ဖွင့်/ခေတ္တရပ် ခလုတ်</string>
+    <string name="message_no_radio_stations_found">ရေဒီယိုစခန်းများ ရှာမတွေ့ပါ</string>
+    <string name="play_this_station_description">ဤစခန်းကို ဖွင့်ပါ</string>
+    <string name="no_station_selected">ရေဒီယို မရှိပါ</string>
+    <string name="radio_notification_channel_name">ရေဒီယို ဖွင့်ခြင်း</string>
+    <string name="radio_notification_channel_desc">ရေဒီယိုစခန်းများအတွက် အသိပေးချက် ချန်နယ်</string>
+    <string name="unknown_radio_station">မသိသော ရေဒီယိုစခန်း</string>
+    <string name="unknown_broadcaster">မသိသော ထုတ်လွှင့်သူ</string>
+    <string name="now_playing_radio">ယခု ဖွင့်နေသည် (ရေဒီယို)</string>
+    <string name="paused_radio">ရေဒီယို ခေတ္တရပ်ထားသည်</string>
+    <string name="radio_player_notification_title">ရေဒီယို ဖွင့်စက်</string>
+    <string name="buffering">ဒေတာဆွဲနေသည်...</string>
+    <string name="radio_is_playing">ရေဒီယို ဖွင့်နေသည်</string>
+    <string name="radio_mini_player_default_title">ရေဒီယို ဗလာဖြစ်နေသည်</string>
+    <string name="unknown_radio_station_name">အမည်မရှိ</string>
+    <string name="setting_appearance_title">အသွင်အပြင် ဆက်တင်များ</string>
+    <string name="tab_themes">အခင်းအကျင်းများ</string>
+    <string name="tab_backgrounds">နောက်ခံပုံများ</string>
+    <string name="cd_gallery_indicator">ပြခန်းမှ ထည့်ထားသော ပုံ အညွှန်း</string>
+    <string name="error_copying_image">ပုံကို ကူးယူ၍မရပါ</string>
+    <string name="error_opening_image_picker">ပုံရွေးချယ်စက်ကို ဖွင့်၍မရပါ</string>
+    <string name="add_from_gallery">ပြခန်းမှ ထည့်ပါ</string>
+    <string name="setting_background_blur_label">နောက်ခံ ဝေဝါးမှု</string>
+    <string name="setting_background_blur_description">နောက်ခံပုံ၏ ဝေဝါးမှုအဆင့်ကို ချိန်ညှိပါ</string>
+    <string name="label_blur_value_dynamic">ဝေဝါးမှု: %d</string>
+    <string name="toast_blur_applied_restarting">ဝေဝါးမှု %d ကို အသုံးပြုပြီးပါပြီ။ ပြန်လည်စတင်နေသည်...</string>
+    <string name="setting_show_album_art_in_list">စာရင်းတွင် အယ်လ်ဘမ်ပုံကို ပြပါ</string>
+    <string name="theme_entry_cosmic_night_dark">စကြဝဠာည (အမှောင်)</string>
+    <string name="theme_entry_morning_fog_light">နံနက်ခင်းမြူ (အလင်း)</string>
+    <string name="theme_entry_green_harmony_light">စိမ်းလန်းသော သဟဇာတ (အလင်း)</string>
+    <string name="theme_entry_green_harmony_dark">စိမ်းလန်းသော သဟဇာတ (အမှောင်)</string>
+    <string name="theme_entry_golden_dawn_light">ရွှေရောင် အရုဏ်ဦး (အလင်း)</string>
+    <string name="theme_entry_deep_waters_dark">နက်ရှိုင်းသော ရေပြင် (အမှောင်)</string>
+    <string name="social">ကျွန်ုပ်တို့ကို လိုက်နာပါ!</string>
+    <string name="cd_music_list">တေးဂီတ စာရင်း</string>
+    <string name="title_podcasts">ပေါ့ဒ်ကတ်</string>
+    <string name="title_radio">ရေဒီယို</string>
+    <string name="setting_theme_title">အခင်းအကျင်း</string>
+    <string name="setting_theme_status_default">စနစ် မူလအတိုင်း</string>
+    <string name="setting_timer_title">အိပ်ချိန်တိုင်းစက်</string>
+    <string name="setting_timer_status_off">ပိတ်ထားသည်</string>
+
+    <string name="setting_language_title">ဘာသာစကား</string>
+    <string name="setting_playback_time_text">ဖွင့်ချိန်</string>
+    <string name="setting_hidden_files_text">ဝှက်ထားသော ဖိုင်များ</string>
+    <string name="setting_recently_deleted_text">မကြာသေးမီက ဖျက်လိုက်သည်များ</string>
+    <string name="setting_playback_settings_title">ဖွင့်ခြင်း ဆက်တင်များ</string>
+
+    <string name="setting_category_more">နောက်ထပ်</string>
+
+    <string name="setting_version_info">ဗားရှင်း</string>
+
+    <string name="pref_category_appearance">အသွင်အပြင်</string>
+    <string name="pref_dark_mode_title">အမှောင်မုဒ်</string>
+    <string name="pref_dark_mode_summary">အလိုအလျောက် / အမြဲတမ်း အလင်း / အမြဲတမ်း အမှောင်</string>
+    <string name="pref_category_links">နောက်ထပ် သတင်းအချက်အလက်</string>
+    <string name="pref_other_apps_summary">ကျွန်ုပ်တို့၏ အခြားအက်ပ်များကို ရှာဖွေပါ</string>
+    <string name="pref_privacy_summary">ကျွန်ုပ်တို့၏ ကိုယ်ရေးကိုယ်တာ မူဝါဒကို ဖတ်ပါ</string>
+    <string name="pref_about_summary">အက်ပ် ဗားရှင်းနှင့် သတင်းအချက်အလက်</string>
+    <string name="pref_follow_summary">Telegram တွင် ကျွန်ုပ်တို့ကို Follow လုပ်ပါ</string>
+    <string name="pref_version_title">ဗားရှင်း</string>
+
+    <string name="menu_donate">လှူဒါန်းပါ</string>
+    <string name="menu_settings">ဆက်တင်များ</string>
+    <string name="menu_other_apps">အခြား အက်ပ်များ</string>
+    <string name="menu_privacy">ကိုယ်ရေးကိုယ်တာ မူဝါဒ</string>
+    <string name="menu_about">အက်ပ် အကြောင်း</string>
+    <string name="menu_follow">Telegram တွင် ကျွန်ုပ်တို့ကို Follow လုပ်ပါ</string>
+    <string name="title_activity_settings">ဆက်တင်များ</string>
+
+    <string name="cd_logo">အက်ပ် လိုဂို</string>
+    <string name="cd_album_art">အယ်လ်ဘမ်ပုံ</string>
+    <string name="cd_more_options">နောက်ထပ် ရွေးချယ်စရာများ</string>
+    <string name="cd_previous">ယခင် သီချင်း</string>
+    <string name="cd_play_pause">ဖွင့်/ခဏရပ်</string>
+    <string name="cd_next">နောက်တစ်ပုဒ်</string>
+    <string name="loading">ဖွင့်နေသည်...</string>
+    <string name="error_loading">တေးဂီတကို ဖွင့်၍မရပါ။</string>
+    <string name="no_music_found">တေးဂီတ မတွေ့ပါ။</string>
+    <string name="permission_rationale">တေးဂီတပြသရန် သိုလှောင်ခန်းဝင်ရောက်ခွင့် လိုအပ်သည်။</string>
+    <string name="permission_denied_message">တေးဂီတဖိုင်များ ဝင်ရောက်ကြည့်ရှုရန် ခွင့်ပြုချက်သည် မရှိမဖြစ်လိုအပ်သည်။</string>
+    <string name="channel_name">တေးဂီတ ဖွင့်ခြင်း</string>
+    <string name="channel_description">နောက်ခံ တေးဂီတဖွင့်ခြင်းအတွက် အသိပေးချက်များ</string>
+    <string name="unknown_song">အမည်မသိ သီချင်း</string>
+    <string name="unknown_artist">အမည်မသိ အဆိုတော်</string>
+
+    <string name="setting_theme_dialog_title">အခင်းအကျင်း ရွေးပါ</string>
+    <string name="confirm">အတည်ပြုပါ</string>
+
+    <string name="theme_entry_system">စက်ပစ္စည်းမုဒ် (မူလအတိုင်း)</string>
+    <string name="theme_entry_light">အလင်းမုဒ်</string>
+    <string name="theme_entry_dark">အမှောင်မုဒ်</string>
+    <string name="theme_entry_blue">အပြာရောင် အခင်းအကျင်း</string>
+    <string name="theme_entry_green">အစိမ်းရောင် အခင်းအကျင်း</string>
+    <string name="theme_entry_pink">ပန်းရောင် အခင်းအကျင်း</string>
+    <string name="theme_entry_purple">ခရမ်းရောင် အခင်းအကျင်း</string>
+    <string name="theme_entry_orange">လိမ္မော်ရောင် အခင်းအကျင်း</string>
+    <string name="theme_entry_red">အနီရောင် အခင်းအကျင်း</string>
+
+    <string name="notification_title">တေးဂီတ ဖွင့်နေသည်</string>
+    <string name="notification_text">ဝန်ဆောင်မှု အသက်ဝင်နေသည်</string>
+
+    <string name="theme_status_system">စနစ် မူလအတိုင်း</string>
+    <string name="theme_status_light">အလင်း</string>
+    <string name="theme_status_dark">အမှောင်</string>
+    <string name="theme_status_blue">အပြာ</string>
+    <string name="theme_status_green">အစိမ်း</string>
+    <string name="theme_status_pink">ပန်းရောင်</string>
+    <string name="theme_status_purple">ခရမ်း</string>
+    <string name="theme_status_orange">လိမ္မော်</string>
+    <string name="theme_status_red">အနီ</string>
+
+    <string name="setting_share_app_title">အက်ပ်ကို မျှဝေပါ</string>
+    <string name="setting_feedback_title">တုံ့ပြန်ချက် ပေးပို့ပါ</string>
+    <string name="share_chooser_title">မှတဆင့် မျှဝေပါ</string>
+    <string name="feedback_chooser_title">အီးမေးလ် ပေးပို့ပါ</string>
+    <string name="share_failed">မျှဝေ၍ မရပါ။</string>
+    <string name="feedback_failed_no_app">တုံ့ပြန်ချက် ပေးပို့ရန် အီးမေးလ်အက်ပ် မတွေ့ပါ။</string>
+    <string name="feedback_failed_generic">အီးမေးလ် ပေးပို့ရာတွင် အမှားအယွင်း ဖြစ်ပွားခဲ့သည်။</string>
+    <string name="url_open_failed_no_app">ဤလင့်ခ်ကို ဖွင့်ရန် အက်ပ် မတွေ့ပါ။</string>
+    <string name="url_open_failed_generic">လင့်ခ် ဖွင့်ရာတွင် အမှားအယွင်း ဖြစ်ပွားခဲ့သည်။</string>
+
+    <string name="setting_version_info_dynamic">ဗားရှင်း %s</string>
+    <string name="setting_version_info_static">ဗားရှင်း</string>
+
+    <string name="playback_error_message">တေးဂီတ ဖွင့်ရာတွင် အမှားအယွင်း ဖြစ်ပွားခဲ့သည်</string>
+
+    <string name="setting_timer_dialog_title">အိပ်ချိန်တိုင်းစက်</string>
+    <string name="timer_hour_label">နာရီ</string>
+    <string name="timer_minute_label">မိနစ်</string>
+    <string name="timer_set_button">အချိန် သတ်မှတ်ပါ</string>
+    <string name="timer_reset_button">ပြန်လည်သတ်မှတ်ပါ</string>
+    <string name="cancel">မလုပ်တော့ပါ</string>
+
+    <string name="setting_playback_options_title">ဖွင့်ခြင်း ရွေးချယ်စရာများ</string>
+    <string name="playback_option_play_with_others">အခြား အက်ပ်များဖြင့် ဖွင့်ပါ</string>
+    <string name="playback_option_gapless">ကြားဖြတ်မရှိ ဖွင့်ခြင်း</string>
+    <string name="playback_option_crossfade">အကူးအပြောင်း</string>
+    <string name="crossfade_value_seconds">%d စက္ကန့်</string>
+
+    <string name="search">ရှာဖွေပါ</string>
+    <string name="search_hint">သီချင်းခေါင်းစဉ်၊ အဆိုတော်၊ သို့မဟုတ် အယ်လ်ဘမ်...</string>
+    <string name="sort">စီစဉ်ပါ</string>
+
+    <string name="sort_title">တေးဂီတ စီစဉ်ပါ</string>
+    <string name="sort_by_newest">အသစ်ဆုံး ဦးစွာ</string>
+    <string name="sort_by_most_played">အများဆုံး ဖွင့်ခဲ့သည်</string>
+    <string name="sort_by_a_to_z">A မှ Z</string>
+    <string name="sort_by_duration">ကြာချိန်အလိုက်</string>
+
+    <string name="title_home">ပင်မစာမျက်နှာ</string>
+    <string name="title_albums">အယ်လ်ဘမ်များ</string>
+    <string name="title_online">အွန်လိုင်း</string>
+
+    <string name="favorites_description">သင်အကြိုက်ဆုံး သီချင်းများ</string>
+    <string name="favorites_album_title">အကြိုက်ဆုံးများ</string>
+    <string name="favorites_album_description">သင်အကြိုက်ဆုံး သီချင်းများ</string>
+
+    <string name="cd_album_songs_list">အယ်လ်ဘမ်ရှိ သီချင်းများစာရင်း</string>
+
+    <string name="action_delete_song">သီချင်း ဖျက်ပါ</string>
+    <string name="action_share_song">သီချင်း မျှဝေပါ</string>
+    <string name="action_set_as_ringtone">ဖုန်းမြည်သံအဖြစ် သတ်မှတ်ပါ</string>
+    <string name="action_add_to_favorites">အကြိုက်ဆုံးများထဲသို့ ထည့်ပါ</string>
+    <string name="action_remove_from_favorites">အကြိုက်ဆုံးများမှ ဖယ်ရှားပါ</string>
+    <string name="cd_song_options_delete">ဖျက်ပါ</string>
+    <string name="cd_song_options_share">မျှဝေပါ</string>
+    <string name="cd_song_options_ringtone">ဖုန်းမြည်သံ</string>
+    <string name="cd_song_options_favorite">အကြိုက်ဆုံးများထဲသို့ ထည့်/ဖယ်ရှား</string>
+
+    <string name="share_song_via">မှတဆင့် သီချင်း မျှဝေပါ...</string>
+    <string name="no_app_to_share">မျှဝေရန် သင့်တော်သော အက်ပ် မတွေ့ပါ။</string>
+    <string name="error_sharing_song">သီချင်း မျှဝေရာတွင် အမှားအယွင်း ဖြစ်ပွားခဲ့သည်။</string>
+
+    <string name="request_write_settings_permission">ဖုန်းမြည်သံ သတ်မှတ်ရန် စနစ်ဆက်တင်များ ပြင်ဆင်ခွင့်ပြုပါ။</string>
+    <string name="write_settings_permission_denied">ဖုန်းမြည်သံ သတ်မှတ်ရန် ခွင့်ပြုချက် ငြင်းပယ်ခံရသည်။</string>
+    <string name="ringtone_file_not_found">သီချင်းဖိုင် မတွေ့ပါ။</string>
+    <string name="set_as_ringtone_success">\'%1$s\' ကို ဖုန်းမြည်သံအဖြစ် အောင်မြင်စွာ သတ်မှတ်ပြီးပါပြီ။</string>
+    <string name="set_as_ringtone_failed">ဖုန်းမြည်သံ သတ်မှတ်ရာတွင် အမှားအယွင်း ဖြစ်ပွားခဲ့သည်။</string>
+
+    <string name="delete_song_confirmation_title">သီချင်း ဖျက်ပါ</string>
+    <string name="delete_song_confirmation_message">\'%1$s\' ကို စက်ပစ္စည်းမှ အမှန်တကယ် ဖျက်လိုပါသလား။</string>
+    <string name="delete_song_success">\'%1$s\' ကို အောင်မြင်စွာ ဖျက်ပြီးပါပြီ။</string>
+    <string name="delete_song_failed">\'%1$s\' ကို ဖျက်ရာတွင် အမှားအယွင်း ဖြစ်ပွားခဲ့သည်။</string>
+    <string name="action_delete">ဖျက်ပါ</string>
+    <string name="action_cancel">မလုပ်တော့ပါ</string>
+
+    <string name="album_info_songs">%d ပုဒ်</string>
+
+    <string name="action_close_selection_mode">ရွေးချယ်မှုမုဒ်ကို ပိတ်ပါ</string>
+    <string name="action_select_all">အားလုံး ရွေးပါ</string>
+    <string name="action_add_to_favorites_multiple">အကြိုက်ဆုံးများထဲသို့ ထည့်ပါ</string>
+    <string name="action_share_multiple">မျှဝေပါ</string>
+    <string name="action_delete_multiple">ဖျက်ပါ</string>
+    <string name="selection_mode_title_selected">%d ခု ရွေးထားသည်</string>
+
+    <string name="share_songs_via">မှတဆင့် သီချင်းများ မျှဝေပါ...</string>
+    <string name="delete_multiple_confirmation_title">သီချင်းများ ဖျက်ပါ</string>
+    <string name="delete_multiple_confirmation_message">သီချင်း %d ပုဒ်ကို အမှန်တကယ် ဖျက်လိုပါသလား။</string>
+
+    <string name="action_select_items">အရာများ ရွေးပါ</string>
+
+    <string name="action_back">နောက်သို့</string>
+    <string name="cd_album_art_full">မျက်နှာပြင်အပြည့် အယ်လ်ဘမ်ပုံ</string>
+    <string name="action_playback_speed">ဖွင့်နှုန်း</string>
+    <string name="action_sleep_timer">အိပ်ချိန်တိုင်းစက်</string>
+    <string name="service_not_connected">ဝန်ဆောင်မှုနှင့် ချိတ်ဆက်မထားပါ။</string>
+
+    <string name="action_repeat_one">ထပ်ကျော့ (လက်ရှိသီချင်း)</string>
+    <string name="action_repeat_all">ထပ်ကျော့ (စာရင်းအားလုံး)</string>
+    <string name="action_repeat_off">ထပ်ကျော့ (ပိတ်ထားသည်)</string>
+    <string name="action_shuffle_on">ရောသမမွှေ (ဖွင့်ထားသည်)</string>
+    <string name="action_shuffle_off">ရောသမမွှေ (ပိတ်ထားသည်)</string>
+    <string name="deletion_confirmed_updating">ဖျက်ခြင်း အတည်ပြုပြီး၊ စာရင်းကို အပ်ဒိတ်လုပ်နေသည်...</string>
+    <string name="deletion_cancelled_or_error">သီချင်း မဖျက်ရသေးပါ (အသုံးပြုသူ ပယ်ဖျက်သည်/အမှား)။</string>
+    <string name="error_loading_queue_items">တန်းစီနေသော သီချင်းများကို ဖွင့်၍မရပါ။</string>
+    <string name="error_creating_media_items">တေးဂီတအရာများ ဖန်တီးရာတွင် အမှားအယွင်း ဖြစ်ပွားခဲ့သည်။</string>
+    <string name="error_restoring_queue_playback">ဖွင့်ခြင်းတန်းစီကို ပြန်လည်ရယူရာတွင် အမှားအယွင်း ဖြစ်ပွားခဲ့သည်။</string>
+    <string name="error_setting_playback_speed">ဖွင့်နှုန်း ပြောင်း၍မရပါ။</string>
+    <string name="not_connected_error">ဝန်ဆောင်မှုနှင့် ချိတ်ဆက်မထားပါ။ ကျေးဇူးပြု၍ နောက်တစ်ကြိမ် ကြိုးစားပါ။</string>
+    <string name="error_setting_sleep_timer">အိပ်ချိန်တိုင်းစက် သတ်မှတ်၍မရပါ။</string>
+    <string name="sleep_timer_set_for_minutes">အိပ်ချိန်တိုင်းစက်ကို %1$d မိနစ်အတွက် သတ်မှတ်ထားသည်။</string>
+
+    <string name="connection_error_message">ဖွင့်ခြင်းဝန်ဆောင်မှုနှင့် ချိတ်ဆက်၍မရပါ။</string>
+
+    <string name="notification_channel_name">တေးဂီတ ဖွင့်ခြင်း</string>
+    <string name="notification_channel_description">တေးဂီတဖွင့်ခြင်း ထိန်းချုပ်မှုများနှင့် သတင်းအချက်အလက်များအတွက် လိုင်း</string>
+
+    <string name="music_widget_description">သင်၏ ပင်မမျက်နှာပြင်မှ တေးဂီတကို ထိန်းချုပ်ပါ</string>
+    <string name="widget_default_title">သီချင်းခေါင်းစဉ်</string>
+    <string name="widget_default_artist">အဆိုတော်အမည်</string>
+
+    <string name="search_language_hint">ဘာသာစကား ရှာပါ...</string>
+    <string name="select_language_title">ဘာသာစကား ရွေးချယ်ပါ</string>
+    <string name="cd_language_flag">ဘာသာစကား အလံ</string>
+    <string name="cd_language_selected">ရွေးချယ်ထားသော ဘာသာစကား</string>
+    <string name="system_language">စနစ် ဘာသာစကား</string>
+    <string name="selected_language_prefix">ရွေးချယ်ထားသည်: %1$s</string>
+    <string name="share_app_subject">%1$s အက်ပ်ကို မျှဝေပါ</string>
+    <string name="feedback_subject">%1$s - တုံ့ပြန်ချက်</string>
+    <string name="sleep_timer_set_for_minutes_toast">%1$d မိနစ်အကြာတွင် ရပ်တန့်ပါမည်</string>
+    <string name="sleep_timer_reset_toast">အချိန်တိုင်းစက် ပြန်လည်သတ်မှတ်ပြီးပါပြီ</string>
+
+</resources>

@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Хêsanвилерин манидин плеер</string>
+
+    <string name="cd_donate">Пул гун</string>
+    <string name="cd_settings">Настройкаяр</string>
+
+    <string name="cd_music_list">Манийрин сиягь</string>
+    <string name="cd_podcast_thumbnail">Подкастдин шикил</string>
+    <string name="filter_all_sources">Вири</string>
+    <string name="cd_blurred_background_art">Кьулухъ фондин михьи тушир шикил</string>
+    <string name="cd_rewind_10_seconds">10 секунд кьулухъ</string>
+    <string name="cd_forward_10_seconds">10 секунд вилик</string>
+    <string name="cd_expand_player">Плеер чIехирун</string>
+    <string name="cd_collapse_player">Плеер гъвечIирун</string>
+    <string name="cd_open_in_browser">Браузерда ахъаюн</string>
+    <string name="unknown_title">ТIвар авач</string>
+    <string name="online_player_notification_title">Онлайн Плеер</string>
+    <string name="online_audio_notification_channel_name">Онлайн Аудио Гун</string>
+    <string name="online_audio_notification_channel_desc">Подкастриз ва радиодиз кьулухъ фондин сес гудай сервис</string>
+    <string name="now_playing">Агьвалатда къугъвазва</string>
+    <string name="paused_playback">Паузада</string>
+    <string name="action_play">Къугъваз</string>
+    <string name="action_pause">Пауза</string>
+    <string name="action_stop">Акъвазрун</string>
+    <string name="error_url_not_found">Гилавун патал URL жагъанач.</string>
+    <string name="error_no_app_to_open_link">И гилав ахъаюн патал къулай программа жагъанач.</string>
+    <string name="error_opening_link">Гилав ахъадайла гъалатI хьана.</string>
+    <string name="message_no_podcasts_found">Сад подкастни жагъанач.</string>
+    <string name="message_unknown_error">ТІимил гъалатI хьана. Аялухъай, са тIимил геж мад ахтармиша.</string>
+    <string name="share_audio_title">Аудио Пайдахъ</string>
+    <string name="error_no_app_for_sharing">Пайдахъун патал къулай программа жагъанач.</string>
+    <string name="message_no_podcasts_found_for_query">\'%1$s\' патал нетижа жагъанач.</string>
+    <string name="radio_station_artwork_description">Радиостанциядин шикил</string>
+    <string name="play_pause_button_description">Къугъваз ва я Пауза кнопка</string>
+    <string name="message_no_radio_stations_found">Сад радиостанцияни жагъанач</string>
+    <string name="play_this_station_description">И станция къугъваз</string>
+    <string name="no_station_selected">Радио авач</string>
+    <string name="radio_notification_channel_name">Радио Къугъвазун</string>
+    <string name="radio_notification_channel_desc">Радиостанцийриз хабардин канал</string>
+    <string name="unknown_radio_station">ТІимил радиостанция</string>
+    <string name="unknown_broadcaster">ТІимил Гудайди</string>
+    <string name="now_playing_radio">Агьвалатда Къугъвазва (Радио)</string>
+    <string name="paused_radio">Радио Акъвазарна</string>
+    <string name="radio_player_notification_title">Радио Плеер</string>
+    <string name="buffering">юкьванвай...</string>
+    <string name="radio_is_playing">Радио къугъвазва</string>
+    <string name="radio_mini_player_default_title">Радио буш я</string>
+    <string name="unknown_radio_station_name">ТIварсуз</string>
+    <string name="setting_appearance_title">АкьалтIайвилин Айарар</string>
+    <string name="tab_themes">Темаяр</string>
+    <string name="tab_backgrounds">Кьулухъ Фонар</string>
+    <string name="cd_gallery_indicator">Галереядай алава авунвай шикилдин индикатор</string>
+    <string name="error_copying_image">Шикил копия хьанач</string>
+    <string name="error_opening_image_picker">Шикил хкягъдайди ахъа хьанач</string>
+    <string name="add_from_gallery">Галереядай Алава Ая</string>
+    <string name="setting_background_blur_label">Кьулухъ Фондин Михьивал</string>
+    <string name="setting_background_blur_description">Кьулухъ фондин шикилдин михьивал дережа кьатIа</string>
+    <string name="label_blur_value_dynamic">Михьивал: %d</string>
+    <string name="toast_blur_applied_restarting">Михьивал %d хьиз къайдада эцигна. ЦIийи кьилелай эгечIзава...</string>
+    <string name="setting_show_album_art_in_list">Альбомдин шикилар сиягьда къалура</string>
+    <string name="theme_entry_cosmic_night_dark">Космосдин Йиф (МичIи)</string>
+    <string name="theme_entry_morning_fog_light">Экуьнин Чиг (Экв)</string>
+    <string name="theme_entry_green_harmony_light">Къацу Гармония (Экв)</string>
+    <string name="theme_entry_green_harmony_dark">Къацу Гармония (МичIи)</string>
+    <string name="theme_entry_golden_dawn_light">Къизилдин Экв (Экв)</string>
+    <string name="theme_entry_deep_waters_dark">Дерин Ятар (МичIи)</string>
+    <string name="social">Чидихъ галаз!</string>
+    <string name="setting_theme_title">Тема</string>
+    <string name="setting_theme_status_default">Системадинвал</string>
+    <string name="setting_timer_title">Ахвардин таймер</string>
+    <string name="setting_timer_status_off">Акаднач</string>
+    <string name="title_podcasts">Подкаст</string>
+    <string name="title_radio">Радио</string>
+    <string name="setting_language_title">ЧIал</string>
+    <string name="setting_playback_time_text">Ягъунин вахт</string>
+    <string name="setting_hidden_files_text">Чуьнуьхнавай файлар</string>
+    <string name="setting_recently_deleted_text">Эхиримжи вахтара алуднавайбур</string>
+    <string name="setting_playback_settings_title">Ягъунин настройкаяр</string>
+
+    <string name="setting_category_more">Мад</string>
+
+    <string name="setting_version_info">Версия</string>
+
+    <string name="pref_category_appearance">Аквaдайвал</string>
+    <string name="pref_dark_mode_title">МичIи режим</string>
+    <string name="pref_dark_mode_summary">Автомат/Гьамиша экв/Гьамиша мичIи</string>
+    <string name="pref_category_links">Алава малумат</string>
+    <string name="pref_other_apps_summary">Чи маса программаяр килиг</string>
+    <string name="pref_privacy_summary">Чи махсусвилин къайдаяр кIел</string>
+    <string name="pref_about_summary">Программадин версия ва малуматар</string>
+    <string name="pref_follow_summary">Telegram-да чихъ галкI</string>
+    <string name="pref_version_title">Версия</string>
+
+    <string name="menu_donate">Пул гун</string>
+    <string name="menu_settings">Настройкаяр</string>
+    <string name="menu_other_apps">Маса программаяр</string>
+    <string name="menu_privacy">Махсусвилин къайдаяр</string>
+    <string name="menu_about">Программадин гьакъиндай</string>
+    <string name="menu_follow">Telegram-да чихъ галкI</string>
+    <string name="title_activity_settings">Настройкаяр</string>
+
+    <string name="cd_logo">Программадин логотип</string>
+    <string name="cd_album_art">Альбомдин шикил</string>
+    <string name="cd_more_options">Мад ихтиярар</string>
+    <string name="cd_previous">Виликан мани</string>
+    <string name="cd_play_pause">Ягъ/АкIур</string>
+    <string name="cd_next">Мад мани</string>
+    <string name="loading">ТуькIуьрзава…</string>
+    <string name="error_loading">Манияр туькIуьриз хьанач.</string>
+    <string name="no_music_found">Мани жагъанач.</string>
+    <string name="permission_rationale">Манияр къалурун патал складдиз ихтияр герек я.</string>
+    <string name="permission_denied_message">Манийрин файлриз ихтияр гун лазим я.</string>
+    <string name="channel_name">Мани ягъун</string>
+    <string name="channel_description">Кьулухъай мани ягъунин хабарар</string>
+    <string name="unknown_song">ТIвар чин тийизвай мани</string>
+    <string name="unknown_artist">ТIвар чин тийизвай манидар</string>
+
+    <string name="setting_theme_dialog_title">Тема хкягъ</string>
+    <string name="confirm">Тестикьар</string>
+
+    <string name="theme_entry_system">Аппаратдин режим (Дефолт)</string>
+    <string name="theme_entry_light">Эквдин режим</string>
+    <string name="theme_entry_dark">МичIи режим</string>
+    <string name="theme_entry_blue">ЦIару тема</string>
+    <string name="theme_entry_green">Къацу тема</string>
+    <string name="theme_entry_pink">Яргъируьн тема</string>
+    <string name="theme_entry_purple">Menewşei tema</string>
+    <string name="theme_entry_orange">Наринждин тема</string>
+    <string name="theme_entry_red">Яру тема</string>
+
+    <string name="notification_title">Мани ягъзава</string>
+    <string name="notification_text">Сервис актив я</string>
+
+    <string name="theme_status_system">Системадинвал</string>
+    <string name="theme_status_light">Экв</string>
+    <string name="theme_status_dark">МичIи</string>
+    <string name="theme_status_blue">ЦIару</string>
+    <string name="theme_status_green">Къацу</string>
+    <string name="theme_status_pink">Яргъируьн</string>
+    <string name="theme_status_purple">Menewşei</string>
+    <string name="theme_status_orange">Наринж</string>
+    <string name="theme_status_red">Яру</string>
+
+    <string name="setting_share_app_title">Программа пайла</string>
+    <string name="setting_feedback_title">Фикир ракъур</string>
+    <string name="share_chooser_title">Инал пайла</string>
+    <string name="feedback_chooser_title">E-mail ракъур</string>
+    <string name="share_failed">Пайлариз хьанач.</string>
+    <string name="feedback_failed_no_app">Фикир ракъурун патал e-mail программа жагъанач.</string>
+    <string name="feedback_failed_generic">E-mail ракъурдайла гъалатI хьана.</string>
+    <string name="url_open_failed_no_app">И ссылка ахъаюн патал программа жагъанач.</string>
+    <string name="url_open_failed_generic">Ссылка ахъаюдайла гъалатI хьана.</string>
+
+    <string name="setting_version_info_dynamic">Версия %s</string>
+    <string name="setting_version_info_static">Версия</string>
+
+    <string name="playback_error_message">Мани ягъдайла гъалатI хьана</string>
+
+    <string name="setting_timer_dialog_title">Ахвардин таймер</string>
+    <string name="timer_hour_label">с</string>
+    <string name="timer_minute_label">деq</string>
+    <string name="timer_set_button">Вахт эциг</string>
+    <string name="timer_reset_button">ЦIийи кьилелай эциг</string>
+    <string name="cancel">Ваз кечир</string>
+
+    <string name="setting_playback_options_title">Ягъунин ихтиярар</string>
+    <string name="playback_option_play_with_others">Маса программайрихъ галаз ягъ</string>
+    <string name="playback_option_gapless">Араяр авачиз ягъун</string>
+    <string name="playback_option_crossfade">Сад садалай гьалтун</string>
+    <string name="crossfade_value_seconds">%d сек</string>
+
+    <string name="search">Жагъур</string>
+    <string name="search_hint">Манидин тIвар, манидар, тахьайтIа альбом...</string>
+    <string name="sort">Сиягьламиш</string>
+
+    <string name="sort_title">Манияр сиягьламиш</string>
+    <string name="sort_by_newest">ЦIийибур сифте</string>
+    <string name="sort_by_most_played">Гзаф ягънавайбур</string>
+    <string name="sort_by_a_to_z">А-далай Я-далди</string>
+    <string name="sort_by_duration">Манидин яргъивиляй</string>
+
+    <string name="title_home">КIвалин Ччин</string>
+    <string name="title_albums">Альбомар</string>
+    <string name="title_online">Онлайн</string>
+
+    <string name="favorites_description">Ви рикI алай манияр</string>
+    <string name="favorites_album_title">РикI Алайбур</string>
+    <string name="favorites_album_description">Ви рикI алай манияр</string>
+
+    <string name="cd_album_songs_list">Альбомда авай манийрин сиягь</string>
+
+    <string name="action_delete_song">Мани алуд</string>
+    <string name="action_share_song">Мани пайла</string>
+    <string name="action_set_as_ringtone">Зенгинин ван хьиз эциг</string>
+    <string name="action_add_to_favorites">РикI алайбурук кутуг</string>
+    <string name="action_remove_from_favorites">РикI алайбурай алуд</string>
+    <string name="cd_song_options_delete">Алуд</string>
+    <string name="cd_song_options_share">Пайла</string>
+    <string name="cd_song_options_ringtone">Зенгинин ван</string>
+    <string name="cd_song_options_favorite">РикI алайбурук кутуг/алуд</string>
+
+    <string name="share_song_via">Мани инал пайла...</string>
+    <string name="no_app_to_share">Пайлун патал программа жагъанач.</string>
+    <string name="error_sharing_song">Мани пайлудайла гъалатI хьана.</string>
+
+    <string name="request_write_settings_permission">Зенгинин ван эцигун патал системадин настройкаяр дегишариз ихтияр це.</string>
+    <string name="write_settings_permission_denied">Зенгинин ван эцигиз ихтияр ганач.</string>
+    <string name="ringtone_file_not_found">Манидин файл жагъанач.</string>
+    <string name="set_as_ringtone_success">\'%1$s\' зенгинин ван хьиз эцигна.</string>
+    <string name="set_as_ringtone_failed">Зенгинин ван эцигдайла гъалатI хьана.</string>
+
+    <string name="delete_song_confirmation_title">Мани Алуд</string>
+    <string name="delete_song_confirmation_message">Дугъриданни \'%1$s\' аппаратдай алудиз кIанзавани?</string>
+    <string name="delete_song_success">\'%1$s\' хъсандиз алудна.</string>
+    <string name="delete_song_failed">\'%1$s\' алуддайла гъалатI хьана.</string>
+    <string name="action_delete">Алуд</string>
+    <string name="action_cancel">Ваз кечир</string>
+
+    <string name="album_info_songs">%d мани</string>
+
+    <string name="action_close_selection_mode">Хкягъунин режим акьал</string>
+    <string name="action_select_all">Вири хкягъ</string>
+    <string name="action_add_to_favorites_multiple">РикI алайбурук кутуг</string>
+    <string name="action_share_multiple">Пайла</string>
+    <string name="action_delete_multiple">Алуд</string>
+    <string name="selection_mode_title_selected">%d хкягъна</string>
+
+    <string name="share_songs_via">Манияр инал пайла...</string>
+    <string name="delete_multiple_confirmation_title">Манияр Алуд</string>
+    <string name="delete_multiple_confirmation_message">Дугъриданни %d мани алудиз кIанзавани?</string>
+
+    <string name="action_select_items">Элементар хкягъ</string>
+
+    <string name="action_back">Кьулухъ</string>
+    <string name="cd_album_art_full">Альбомдин шикил (целиком экран)</string>
+    <string name="action_playback_speed">Ягъунин зарбвал</string>
+    <string name="action_sleep_timer">Ахвардин таймер</string>
+    <string name="service_not_connected">Сервисдихъ галкIанач.</string>
+
+    <string name="action_repeat_one">Тикрар (исятдин мани)</string>
+    <string name="action_repeat_all">Тикрар (вири сиягь)</string>
+    <string name="action_repeat_off">Тикрар (акаднач)</string>
+    <string name="action_shuffle_on">Karışdır (Ачух)</string>
+    <string name="action_shuffle_off">Karışdır (Акаднач)</string>
+    <string name="deletion_confirmed_updating">Алудун тестикь хьана, сиягь цIийи жезва...</string>
+    <string name="deletion_cancelled_or_error">Мани алуднач (кардиквиди ваз кечирна/гъалатI).</string>
+    <string name="error_loading_queue_items">Нубатда авай манияр туькIуьриз хьанач.</string>
+    <string name="error_creating_media_items">Медиа элементар туькIуьрдайла гъалатI хьана.</string>
+    <string name="error_restoring_queue_playback">Ягъунин нубат цIийи кьилелай туькIуьрдайла гъалатI хьана.</string>
+    <string name="error_setting_playback_speed">Ягъунин зарбвал дегишариз хьанач.</string>
+    <string name="not_connected_error">Сервисдихъ галкIанач. Заз килиг, мад сеферда ая.</string>
+    <string name="error_setting_sleep_timer">Ахвардин таймер эцигиз хьанач.</string>
+    <string name="sleep_timer_set_for_minutes">Ахвардин таймер %1$d декьикьадиз эцигна.</string>
+
+    <string name="connection_error_message">Ягъунин сервисдихъ галкIиз хьанач.</string>
+
+    <string name="notification_channel_name">Мани ягъун</string>
+    <string name="notification_channel_description">Мани ягъунин контролрин ва малуматрин канал</string>
+
+    <string name="music_widget_description">Ви кIвалин экрандай манияр контрол ая</string>
+    <string name="widget_default_title">Манидин ТIвар</string>
+    <string name="widget_default_artist">Манидардин ТIвар</string>
+
+    <string name="search_language_hint">ЧIал жагъура...</string>
+    <string name="select_language_title">ЧIал хкягъ</string>
+    <string name="cd_language_flag">ЧIалан пайдах</string>
+    <string name="cd_language_selected">Хкягънавай чIал</string>
+    <string name="system_language">Системадин чIал</string>
+    <string name="selected_language_prefix">Хкягъна: %1$s</string>
+    <string name="share_app_subject">%1$s Программа пайла</string>
+    <string name="feedback_subject">%1$s - Фикир</string>
+    <string name="sleep_timer_set_for_minutes_toast">%1$d декьикьадилай акъваздай</string>
+    <string name="sleep_timer_reset_toast">Таймер цIийи кьилелай эцигна</string>
+
+</resources>

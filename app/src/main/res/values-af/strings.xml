@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Eenvoudige Musiekspeler</string>
+
+    <string name="cd_donate">Skenk</string>
+    <string name="cd_settings">Instellings</string>
+    <string name="cd_podcast_thumbnail">Potgooi-duimnael</string>
+    <string name="filter_all_sources">Alles</string>
+    <string name="cd_blurred_background_art">Vervaagde agtergrondkuns</string>
+    <string name="cd_rewind_10_seconds">Spoel 10 sekondes terug</string>
+    <string name="cd_forward_10_seconds">Spoel 10 sekondes vorentoe</string>
+    <string name="cd_expand_player">Brei speler uit</string>
+    <string name="cd_collapse_player">Vou speler in</string>
+    <string name="cd_open_in_browser">Maak in blaaier oop</string>
+    <string name="unknown_title">Geen titel</string>
+    <string name="online_player_notification_title">Aanlyn Speler</string>
+    <string name="online_audio_notification_channel_name">Aanlyn Oudiostroom</string>
+    <string name="online_audio_notification_channel_desc">Agtergrond-oudiospeeldiens vir potgooie en radio</string>
+    <string name="now_playing">Speel nou</string>
+    <string name="paused_playback">Onderbreek</string>
+    <string name="action_play">Speel</string>
+    <string name="action_pause">Onderbreek</string>
+    <string name="action_stop">Stop</string>
+    <string name="error_url_not_found">URL vir skakel nie gevind nie.</string>
+    <string name="error_no_app_to_open_link">Geen geskikte toepassing gevind om hierdie skakel oop te maak nie.</string>
+    <string name="error_opening_link">\'n Fout het voorgekom tydens die opening van die skakel.</string>
+    <string name="message_no_podcasts_found">Geen potgooie gevind nie.</string>
+    <string name="message_unknown_error">\'n Onbekende fout het voorgekom. Probeer asseblief later weer.</string>
+    <string name="share_audio_title">Deel Oudio</string>
+    <string name="error_no_app_for_sharing">Geen geskikte toepassing gevind om mee te deel nie.</string>
+    <string name="message_no_podcasts_found_for_query">Geen resultate gevind vir \'%1$s\'.</string>
+    <string name="radio_station_artwork_description">Radiostasiekunswerk</string>
+    <string name="play_pause_button_description">Speel- of Onderbreek-knoppie</string>
+    <string name="message_no_radio_stations_found">Geen radiostasies gevind nie</string>
+    <string name="play_this_station_description">Speel hierdie stasie</string>
+    <string name="no_station_selected">Geen radio</string>
+    <string name="radio_notification_channel_name">Radiospeel</string>
+    <string name="radio_notification_channel_desc">Kennisgewingkanaal vir radiostasies</string>
+    <string name="unknown_radio_station">Onbekende Radiostasie</string>
+    <string name="unknown_broadcaster">Onbekende Uitsaaier</string>
+    <string name="now_playing_radio">Speel Nou (Radio)</string>
+    <string name="paused_radio">Radio Onderbreek</string>
+    <string name="radio_player_notification_title">Radiospeler</string>
+    <string name="buffering">buffer tans...</string>
+    <string name="radio_is_playing">Radio speel tans</string>
+    <string name="radio_mini_player_default_title">Radio is leeg</string>
+    <string name="unknown_radio_station_name">Naamloos</string>
+    <string name="setting_appearance_title">Voorkomsinstellings</string>
+    <string name="tab_themes">Temas</string>
+    <string name="tab_backgrounds">Agtergronde</string>
+    <string name="cd_gallery_indicator">Galery-bygevoegde prentaanwyser</string>
+    <string name="error_copying_image">Kon nie prent kopieer nie</string>
+    <string name="error_opening_image_picker">Kon nie prentkieser oopmaak nie</string>
+    <string name="add_from_gallery">Voeg by van Galery</string>
+    <string name="setting_background_blur_label">Agtergrondvervaagdheid</string>
+    <string name="setting_background_blur_description">Pas die vervaagdheidsvlak van die agtergrondprent aan</string>
+    <string name="label_blur_value_dynamic">Vervaagdheid: %d</string>
+    <string name="toast_blur_applied_restarting">Vervaagdheid %d toegepas. Herbegin tans...</string>
+    <string name="setting_show_album_art_in_list">Wys albumkuns in lys</string>
+    <string name="theme_entry_cosmic_night_dark">Kosmiese Nag (Donker)</string>
+    <string name="theme_entry_morning_fog_light">Oggendmis (Lig)</string>
+    <string name="theme_entry_green_harmony_light">Groen Harmonie (Lig)</string>
+    <string name="theme_entry_green_harmony_dark">Groen Harmonie (Donker)</string>
+    <string name="theme_entry_golden_dawn_light">Goue Daeraad (Lig)</string>
+    <string name="theme_entry_deep_waters_dark">Diep Waters (Donker)</string>
+    <string name="social">Volg ons!</string>
+    <string name="cd_music_list">Musieklys</string>
+
+    <string name="setting_theme_title">Tema</string>
+    <string name="setting_theme_status_default">Stelsel Verstek</string>
+    <string name="setting_timer_title">Slaap Tydhouer</string>
+    <string name="setting_timer_status_off">Af</string>
+
+    <string name="setting_language_title">Taal</string>
+    <string name="setting_playback_time_text">Speeltyd</string>
+    <string name="setting_hidden_files_text">Verborge Lêers</string>
+    <string name="setting_recently_deleted_text">Onlangs Geskrap</string>
+    <string name="setting_playback_settings_title">Af speel Instellings</string>
+
+    <string name="setting_category_more">Meer</string>
+
+    <string name="setting_version_info">Weergawe</string>
+
+    <string name="pref_category_appearance">Voorkoms</string>
+    <string name="pref_dark_mode_title">Donker Modus</string>
+    <string name="pref_dark_mode_summary">Outomaties / Altyd lig / Altyd donker</string>
+    <string name="pref_category_links">Meer Inligting</string>
+    <string name="pref_other_apps_summary">Ontdek ons ander toepassings</string>
+    <string name="pref_privacy_summary">Lees ons privaatheidsbeleid</string>
+    <string name="pref_about_summary">Toepassing weergawe en inligting</string>
+    <string name="pref_follow_summary">Volg ons op Telegram</string>
+    <string name="pref_version_title">Weergawe</string>
+
+    <string name="menu_donate">Skenk</string>
+    <string name="menu_settings">Instellings</string>
+    <string name="menu_other_apps">Ander Toepassings</string>
+    <string name="menu_privacy">Privaatheidsbeleid</string>
+    <string name="menu_about">Oor Toep</string>
+    <string name="menu_follow">Volg Ons op Telegram</string>
+    <string name="title_activity_settings">Instellings</string>
+
+    <string name="cd_logo">Toep Logo</string>
+    <string name="cd_album_art">Albumkuns</string>
+    <string name="cd_more_options">Meer Opsies</string>
+    <string name="cd_previous">Vorige Snit</string>
+    <string name="cd_play_pause">Speel / Pouseer</string>
+    <string name="cd_next">Volgende Snit</string>
+    <string name="loading">Laai tans...</string>
+    <string name="error_loading">Kon nie musiek laai nie.</string>
+    <string name="no_music_found">Geen musiek gevind nie.</string>
+    <string name="permission_rationale">Toestemming tot stoorspasie word benodig om musiek te vertoon.</string>
+    <string name="permission_denied_message">Toestemming tot musieklêers is noodsaaklik.</string>
+    <string name="channel_name">Musiek Afspeel</string>
+    <string name="channel_description">Kennisgewings vir agtergrondmusiek afspeel</string>
+    <string name="unknown_song">Onbekende Liedjie</string>
+    <string name="unknown_artist">Onbekende Kunstenaar</string>
+
+    <string name="setting_theme_dialog_title">Kies Tema</string>
+    <string name="confirm">Bevestig</string>
+
+    <string name="theme_entry_system">Toestelmodus (Verstek)</string>
+    <string name="theme_entry_light">Ligmodus</string>
+    <string name="theme_entry_dark">Donkermodus</string>
+    <string name="theme_entry_blue">Blou Tema</string>
+    <string name="theme_entry_green">Groen Tema</string>
+    <string name="theme_entry_pink">Pienk Tema</string>
+    <string name="theme_entry_purple">Pers Tema</string>
+    <string name="theme_entry_orange">Oranje Tema</string>
+    <string name="theme_entry_red">Rooi Tema</string>
+
+    <string name="notification_title">Musiek speel tans</string>
+    <string name="notification_text">Diens is aktief</string>
+
+    <string name="theme_status_system">Stelsel Verstek</string>
+    <string name="theme_status_light">Lig</string>
+    <string name="theme_status_dark">Donker</string>
+    <string name="theme_status_blue">Blou</string>
+    <string name="theme_status_green">Groen</string>
+    <string name="theme_status_pink">Pienk</string>
+    <string name="theme_status_purple">Pers</string>
+    <string name="theme_status_orange">Oranje</string>
+    <string name="theme_status_red">Rooi</string>
+
+    <string name="setting_share_app_title">Deel Toep</string>
+    <string name="setting_feedback_title">Stuur Terugvoer</string>
+    <string name="share_chooser_title">Deel via</string>
+    <string name="feedback_chooser_title">Stuur e-pos</string>
+    <string name="share_failed">Kon nie deel nie.</string>
+    <string name="feedback_failed_no_app">Geen e-pos toep gevind om terugvoer te stuur nie.</string>
+    <string name="feedback_failed_generic">Fout tydens stuur van e-pos.</string>
+    <string name="url_open_failed_no_app">Geen toep gevind om hierdie skakel oop te maak nie.</string>
+    <string name="url_open_failed_generic">Fout tydens oopmaak van skakel.</string>
+
+    <string name="setting_version_info_dynamic">Weergawe %s</string>
+    <string name="setting_version_info_static">Weergawe</string>
+
+    <string name="playback_error_message">Fout tydens speel van musiek</string>
+
+    <string name="setting_timer_dialog_title">Slaap Tydhouer</string>
+    <string name="timer_hour_label">uur</string>
+    <string name="timer_minute_label">min</string>
+    <string name="timer_set_button">Stel Tyd</string>
+    <string name="timer_reset_button">Herstel</string>
+    <string name="cancel">Kanselleer</string>
+
+    <string name="setting_playback_options_title">Afspeel Opsies</string>
+    <string name="playback_option_play_with_others">Speel met ander toeps</string>
+    <string name="playback_option_gapless">Deurlopende afspeel</string>
+    <string name="playback_option_crossfade">Oorkruisvervaag</string>
+    <string name="crossfade_value_seconds">%d sek</string>
+
+    <string name="search">Soek</string>
+    <string name="search_hint">Liedjie titel, kunstenaar, of album...</string>
+    <string name="sort">Sorteer</string>
+
+    <string name="sort_title">Sorteer Musiek</string>
+    <string name="sort_by_newest">Nuutste Eerste</string>
+    <string name="sort_by_most_played">Mees Gespeel</string>
+    <string name="sort_by_a_to_z">A tot Z</string>
+    <string name="sort_by_duration">Volgens Duur</string>
+
+    <string name="title_home">Tuis</string>
+    <string name="title_albums">Albums</string>
+    <string name="title_online">Aanlyn</string>
+
+    <string name="favorites_description">Jou gunsteling liedjies</string>
+    <string name="favorites_album_title">Gunstelinge</string>
+    <string name="favorites_album_description">Jou gunsteling liedjies</string>
+
+    <string name="cd_album_songs_list">Lys van liedjies in album</string>
+
+    <string name="action_delete_song">Skrap liedjie</string>
+    <string name="action_share_song">Deel liedjie</string>
+    <string name="action_set_as_ringtone">Stel as luitoon</string>
+    <string name="action_add_to_favorites">Voeg by gunstelinge</string>
+    <string name="action_remove_from_favorites">Verwyder van gunstelinge</string>
+    <string name="cd_song_options_delete">Skrap</string>
+    <string name="cd_song_options_share">Deel</string>
+    <string name="cd_song_options_ringtone">Luitoon</string>
+    <string name="cd_song_options_favorite">Voeg by/Verwyder van gunstelinge</string>
+
+    <string name="share_song_via">Deel liedjie via...</string>
+    <string name="no_app_to_share">Geen geskikte toep gevind om te deel nie.</string>
+    <string name="error_sharing_song">Fout tydens deel van liedjie.</string>
+
+    <string name="request_write_settings_permission">Laat toe om stelselinstellings te verander om luitoon te stel.</string>
+    <string name="write_settings_permission_denied">Toestemming geweier om luitoon te stel.</string>
+    <string name="ringtone_file_not_found">Liedjielêer nie gevind nie.</string>
+    <string name="set_as_ringtone_success">\'%1$s\' is as luitoon gestel.</string>
+    <string name="set_as_ringtone_failed">Fout tydens stel van luitoon.</string>
+
+    <string name="delete_song_confirmation_title">Skrap Liedjie</string>
+    <string name="delete_song_confirmation_message">Is jy seker jy wil \'%1$s\' van die toestel skrap?</string>
+    <string name="delete_song_success">\'%1$s\' suksesvol geskrap.</string>
+    <string name="delete_song_failed">Fout tydens skrap van \'%1$s\'.</string>
+    <string name="action_delete">Skrap</string>
+    <string name="action_cancel">Kanselleer</string>
+
+    <string name="album_info_songs">%d liedjies</string>
+
+    <string name="action_close_selection_mode">Sluit seleksiemodus</string>
+    <string name="action_select_all">Kies alles</string>
+    <string name="action_add_to_favorites_multiple">Voeg by gunstelinge</string>
+    <string name="action_share_multiple">Deel</string>
+    <string name="action_delete_multiple">Skrap</string>
+    <string name="selection_mode_title_selected">%d gekies</string>
+
+    <string name="share_songs_via">Deel liedjies via...</string>
+    <string name="delete_multiple_confirmation_title">Skrap Liedjies</string>
+    <string name="delete_multiple_confirmation_message">Is jy seker jy wil %d liedjies skrap?</string>
+
+    <string name="action_select_items">Kies items</string>
+
+    <string name="action_back">Terug</string>
+    <string name="cd_album_art_full">Volskerm albumkuns</string>
+    <string name="action_playback_speed">Afspeelspoed</string>
+    <string name="action_sleep_timer">Slaap Tydhouer</string>
+    <string name="service_not_connected">Nie gekoppel aan diens nie.</string>
+
+    <string name="action_repeat_one">Herhaal (huidige liedjie)</string>
+    <string name="action_repeat_all">Herhaal (hele lys)</string>
+    <string name="action_repeat_off">Herhaal (af)</string>
+    <string name="action_shuffle_on">Skuifel (Aan)</string>
+    <string name="action_shuffle_off">Skuifel (Af)</string>
+    <string name="deletion_confirmed_updating">Skrapping bevestig, lys word opgedateer...</string>
+    <string name="deletion_cancelled_or_error">Liedjie nie geskrap nie (gebruiker gekanselleer/fout).</string>
+    <string name="error_loading_queue_items">Kon nie liedjies in tou laai nie.</string>
+    <string name="error_creating_media_items">Fout tydens skep van musiekitems.</string>
+    <string name="error_restoring_queue_playback">Fout tydens herstel van afspeeltou.</string>
+    <string name="error_setting_playback_speed">Kon nie afspeelspoed verander nie.</string>
+    <string name="not_connected_error">Nie gekoppel aan diens nie. Probeer asseblief weer.</string>
+    <string name="error_setting_sleep_timer">Kon nie slaaptydhouer stel nie.</string>
+    <string name="sleep_timer_set_for_minutes">Slaaptydhouer gestel vir %1$d minute.</string>
+
+    <string name="connection_error_message">Kon nie aan afspeeldiens koppel nie.</string>
+
+    <string name="notification_channel_name">Musiek Afspeel</string>
+    <string name="notification_channel_description">Kanaal vir musiekafspeelkontroles en inligting</string>
+
+    <string name="music_widget_description">Beheer musiek vanaf jou tuisskerm</string>
+    <string name="widget_default_title">Snit Titel</string>
+    <string name="widget_default_artist">Kunstenaar Naam</string>
+
+    //yeni
+    <string name="search_language_hint">Soek taal...</string>
+    <string name="select_language_title">Kies Taal</string>
+    <string name="cd_language_flag">Taalvlag</string>
+    <string name="cd_language_selected">Gekose taal</string>
+    <string name="system_language">Stelseltaal</string>
+    <string name="selected_language_prefix">Gekies: %1$s</string>
+    <string name="share_app_subject">Deel %1$s Toep</string>
+    <string name="feedback_subject">%1$s - Terugvoer</string>
+    <string name="sleep_timer_set_for_minutes_toast">Sal oor %1$d minute stop</string>
+    <string name="sleep_timer_reset_toast">Tydhouer herstel</string>
+
+    <string name="title_podcasts">Potgooi</string>
+    <string name="title_radio">Radio</string>
+
+</resources>

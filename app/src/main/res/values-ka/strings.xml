@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">მარტივი მუსიკალური პლეერი</string>
+
+    <string name="cd_donate">შემოწირულობა</string>
+    <string name="cd_settings">პარამეტრები</string>
+
+    <string name="cd_music_list">მუსიკის სია</string>
+    <string name="cd_podcast_thumbnail">პოდკასტის ესკიზი</string>
+    <string name="filter_all_sources">ყველა</string>
+    <string name="cd_blurred_background_art">გაბუნდოვანებული ფონის სურათი</string>
+    <string name="cd_rewind_10_seconds">10 წამით უკან</string>
+    <string name="cd_forward_10_seconds">10 წამით წინ</string>
+    <string name="cd_expand_player">დაკვრის გაფართოება</string>
+    <string name="cd_collapse_player">დაკვრის შეკუმშვა</string>
+    <string name="cd_open_in_browser">ბრაუზერში გახსნა</string>
+    <string name="unknown_title">სათაურის გარეშე</string>
+    <string name="online_player_notification_title">ონლაინ დამკვრელი</string>
+    <string name="online_audio_notification_channel_name">ონლაინ აუდიო ნაკადი</string>
+    <string name="online_audio_notification_channel_desc">ფონური აუდიო დაკვრის სერვისი პოდკასტებისა და რადიოსთვის</string>
+    <string name="now_playing">ამჟამად უკრავს</string>
+    <string name="paused_playback">დაპაუზებულია</string>
+    <string name="action_play">დაკვრა</string>
+    <string name="action_pause">პაუზა</string>
+    <string name="action_stop">შეჩერება</string>
+    <string name="error_url_not_found">ბმულის URL ვერ მოიძებნა.</string>
+    <string name="error_no_app_to_open_link">ამ ბმულის გასახსნელად შესაფერისი აპლიკაცია ვერ მოიძებნა.</string>
+    <string name="error_opening_link">ბმულის გახსნისას მოხდა შეცდომა.</string>
+    <string name="message_no_podcasts_found">პოდკასტები ვერ მოიძებნა.</string>
+    <string name="message_unknown_error">მოხდა უცნობი შეცდომა. გთხოვთ, სცადოთ მოგვიანებით.</string>
+    <string name="share_audio_title">აუდიოს გაზიარება</string>
+    <string name="error_no_app_for_sharing">გაზიარებისთვის შესაფერისი აპლიკაცია ვერ მოიძებნა.</string>
+    <string name="message_no_podcasts_found_for_query">შედეგები ვერ მოიძებნა \'%1$s\'-სთვის.</string>
+    <string name="radio_station_artwork_description">რადიოსადგურის სურათი</string>
+    <string name="play_pause_button_description">დაკვრის ან პაუზის ღილაკი</string>
+    <string name="message_no_radio_stations_found">რადიოსადგურები ვერ მოიძებნა</string>
+    <string name="play_this_station_description">ამ სადგურის დაკვრა</string>
+    <string name="no_station_selected">რადიო არ არის</string>
+    <string name="radio_notification_channel_name">რადიოს დაკვრა</string>
+    <string name="radio_notification_channel_desc">შეტყობინების არხი რადიოსადგურებისთვის</string>
+    <string name="unknown_radio_station">უცნობი რადიოსადგური</string>
+    <string name="unknown_broadcaster">უცნობი მაუწყებელი</string>
+    <string name="now_playing_radio">ამჟამად უკრავს (რადიო)</string>
+    <string name="paused_radio">რადიო დაპაუზებულია</string>
+    <string name="radio_player_notification_title">რადიო დამკვრელი</string>
+    <string name="buffering">იტვირთება...</string>
+    <string name="radio_is_playing">რადიო უკრავს</string>
+    <string name="radio_mini_player_default_title">რადიო ცარიელია</string>
+    <string name="unknown_radio_station_name">უსათაურო</string>
+    <string name="setting_appearance_title">გარეგნობის პარამეტრები</string>
+    <string name="tab_themes">თემები</string>
+    <string name="tab_backgrounds">ფონები</string>
+    <string name="cd_gallery_indicator">გალერეიდან დამატებული სურათის ინდიკატორი</string>
+    <string name="error_copying_image">სურათის კოპირება ვერ მოხერხდა</string>
+    <string name="error_opening_image_picker">სურათის ამომრჩევის გახსნა ვერ მოხერხდა</string>
+    <string name="add_from_gallery">გალერეიდან დამატება</string>
+    <string name="setting_background_blur_label">ფონის გაბუნდოვნება</string>
+    <string name="setting_background_blur_description">ფონის სურათის გაბუნდოვნების დონის რეგულირება</string>
+    <string name="label_blur_value_dynamic">გაბუნდოვნება: %d</string>
+    <string name="toast_blur_applied_restarting">გაბუნდოვნება %d გამოყენებულია. თავიდან იწყება...</string>
+    <string name="setting_show_album_art_in_list">ალბომის სურათების ჩვენება სიაში</string>
+    <string name="theme_entry_cosmic_night_dark">კოსმოსური ღამე (მუქი)</string>
+    <string name="theme_entry_morning_fog_light">დილის ნისლი (ღია)</string>
+    <string name="theme_entry_green_harmony_light">მწვანე ჰარმონია (ღია)</string>
+    <string name="theme_entry_green_harmony_dark">მწვანე ჰარმონია (მუქი)</string>
+    <string name="theme_entry_golden_dawn_light">ოქროს განთიადი (ღია)</string>
+    <string name="theme_entry_deep_waters_dark">ღრმა წყლები (მუქი)</string>
+    <string name="social">გამოგვყევით!</string>
+    <string name="setting_theme_title">თემა</string>
+    <string name="setting_theme_status_default">სისტემის მიხედვით</string>
+    <string name="setting_timer_title">ძილის ტაიმერი</string>
+    <string name="setting_timer_status_off">გამორთული</string>
+    <string name="title_podcasts">პოდკასტი</string>
+    <string name="title_radio">რადიო</string>
+    <string name="setting_language_title">ენა</string>
+    <string name="setting_playback_time_text">დაკვრის დრო</string>
+    <string name="setting_hidden_files_text">დამალული ფაილები</string>
+    <string name="setting_recently_deleted_text">ახლახანს წაშლილები</string>
+    <string name="setting_playback_settings_title">დაკვრის პარამეტრები</string>
+
+    <string name="setting_category_more">მეტი</string>
+
+    <string name="setting_version_info">ვერსია</string>
+
+    <string name="pref_category_appearance">გარეგნობა</string>
+    <string name="pref_dark_mode_title">მუქი რეჟიმი</string>
+    <string name="pref_dark_mode_summary">ავტომატური / ყოველთვის ღია / ყოველთვის მუქი</string>
+    <string name="pref_category_links">დამატებითი ინფორმაცია</string>
+    <string name="pref_other_apps_summary">აღმოაჩინეთ ჩვენი სხვა აპლიკაციები</string>
+    <string name="pref_privacy_summary">წაიკითხეთ ჩვენი კონფიდენციალურობის პოლიტიკა</string>
+    <string name="pref_about_summary">აპლიკაციის ვერსია და ინფორმაცია</string>
+    <string name="pref_follow_summary">გამოგვყევით Telegram-ზე</string>
+    <string name="pref_version_title">ვერსია</string>
+
+    <string name="menu_donate">შემოწირულობა</string>
+    <string name="menu_settings">პარამეტრები</string>
+    <string name="menu_other_apps">სხვა აპლიკაციები</string>
+    <string name="menu_privacy">კონფიდენციალურობის პოლიტიკა</string>
+    <string name="menu_about">აპლიკაციის შესახებ</string>
+    <string name="menu_follow">გამოგვყევით Telegram-ზე</string>
+    <string name="title_activity_settings">პარამეტრები</string>
+
+    <string name="cd_logo">აპლიკაციის ლოგო</string>
+    <string name="cd_album_art">ალბომის სურათი</string>
+    <string name="cd_more_options">მეტი არჩევანი</string>
+    <string name="cd_previous">წინა სიმღერა</string>
+    <string name="cd_play_pause">დაკვრა / პაუზა</string>
+    <string name="cd_next">შემდეგი სიმღერა</string>
+    <string name="loading">იტვირთება...</string>
+    <string name="error_loading">მუსიკის ჩატვირთვა ვერ მოხერხდა.</string>
+    <string name="no_music_found">მუსიკა არ მოიძებნა.</string>
+    <string name="permission_rationale">მუსიკის საჩვენებლად საჭიროა ფაილებზე წვდომის ნებართვა.</string>
+    <string name="permission_denied_message">მუსიკალურ ფაილებზე წვდომის ნებართვა აუცილებელია.</string>
+    <string name="channel_name">მუსიკის დაკვრა</string>
+    <string name="channel_description">ფონური მუსიკის დაკვრის შეტყობინებები</string>
+    <string name="unknown_song">უცნობი სიმღერა</string>
+    <string name="unknown_artist">უცნობი შემსრულებელი</string>
+
+    <string name="setting_theme_dialog_title">აირჩიეთ თემა</string>
+    <string name="confirm">დადასტურება</string>
+
+    <string name="theme_entry_system">მოწყობილობის რეჟიმი (ნაგულისხმევი)</string>
+    <string name="theme_entry_light">ღია რეჟიმი</string>
+    <string name="theme_entry_dark">მუქი რეჟიმი</string>
+    <string name="theme_entry_blue">ლურჯი თემა</string>
+    <string name="theme_entry_green">მწვანე თემა</string>
+    <string name="theme_entry_pink">ვარდისფერი თემა</string>
+    <string name="theme_entry_purple">იასამნისფერი თემა</string>
+    <string name="theme_entry_orange">ნარინჯისფერი თემა</string>
+    <string name="theme_entry_red">წითელი თემა</string>
+
+    <string name="notification_title">მუსიკა უკრავს</string>
+    <string name="notification_text">სერვისი აქტიურია</string>
+
+    <string name="theme_status_system">სისტემის მიხედვით</string>
+    <string name="theme_status_light">ღია</string>
+    <string name="theme_status_dark">მუქი</string>
+    <string name="theme_status_blue">ლურჯი</string>
+    <string name="theme_status_green">მწვანე</string>
+    <string name="theme_status_pink">ვარდისფერი</string>
+    <string name="theme_status_purple">იასამნისფერი</string>
+    <string name="theme_status_orange">ნარინჯისფერი</string>
+    <string name="theme_status_red">წითელი</string>
+
+    <string name="setting_share_app_title">აპლიკაციის გაზიარება</string>
+    <string name="setting_feedback_title">უკუკავშირის გაგზავნა</string>
+    <string name="share_chooser_title">გაზიარება...</string>
+    <string name="feedback_chooser_title">ელ.ფოსტის გაგზავნა</string>
+    <string name="share_failed">გაზიარება ვერ მოხერხდა.</string>
+    <string name="feedback_failed_no_app">უკუკავშირის გასაგზავნად ელ.ფოსტის აპლიკაცია ვერ მოიძებნა.</string>
+    <string name="feedback_failed_generic">ელ.ფოსტის გაგზავნისას მოხდა შეცდომა.</string>
+    <string name="url_open_failed_no_app">ამ ბმულის გასახსნელად აპლიკაცია ვერ მოიძებნა.</string>
+    <string name="url_open_failed_generic">ბმულის გახსნისას მოხდა შეცდომა.</string>
+
+    <string name="setting_version_info_dynamic">ვერსია %s</string>
+    <string name="setting_version_info_static">ვერსია</string>
+
+    <string name="playback_error_message">მუსიკის დაკვრისას მოხდა შეცდომა</string>
+
+    <string name="setting_timer_dialog_title">ძილის ტაიმერი</string>
+    <string name="timer_hour_label">სთ</string>
+    <string name="timer_minute_label">წთ</string>
+    <string name="timer_set_button">დროის დაყენება</string>
+    <string name="timer_reset_button">თავიდან დაყენება</string>
+    <string name="cancel">გაუქმება</string>
+
+    <string name="setting_playback_options_title">დაკვრის პარამეტრები</string>
+    <string name="playback_option_play_with_others">სხვა აპლიკაციებთან ერთად დაკვრა</string>
+    <string name="playback_option_gapless">შეწყვეტის გარეშე დაკვრა</string>
+    <string name="playback_option_crossfade">გადასვლა</string>
+    <string name="crossfade_value_seconds">%d წმ</string>
+
+    <string name="search">ძიება</string>
+    <string name="search_hint">სიმღერის სათაური, შემსრულებელი, ან ალბომი...</string>
+    <string name="sort">დალაგება</string>
+
+    <string name="sort_title">მუსიკის დალაგება</string>
+    <string name="sort_by_newest">უახლესი პირველი</string>
+    <string name="sort_by_most_played">ყველაზე ხშირად დაკრული</string>
+    <string name="sort_by_a_to_z">ა-დან ჰ-მდე</string>
+    <string name="sort_by_duration">ხანგრძლივობის მიხედვით</string>
+
+    <string name="title_home">მთავარი</string>
+    <string name="title_albums">ალბომები</string>
+    <string name="title_online">ონლაინ</string>
+
+    <string name="favorites_description">თქვენი საყვარელი სიმღერები</string>
+    <string name="favorites_album_title">რჩეულები</string>
+    <string name="favorites_album_description">თქვენი საყვარელი სიმღერები</string>
+
+    <string name="cd_album_songs_list">ალბომში არსებული სიმღერების სია</string>
+
+    <string name="action_delete_song">სიმღერის წაშლა</string>
+    <string name="action_share_song">სიმღერის გაზიარება</string>
+    <string name="action_set_as_ringtone">ზარის მელოდიად დაყენება</string>
+    <string name="action_add_to_favorites">რჩეულებში დამატება</string>
+    <string name="action_remove_from_favorites">რჩეულებიდან წაშლა</string>
+    <string name="cd_song_options_delete">წაშლა</string>
+    <string name="cd_song_options_share">გაზიარება</string>
+    <string name="cd_song_options_ringtone">ზარის მელოდია</string>
+    <string name="cd_song_options_favorite">რჩეულებში დამატება/წაშლა</string>
+
+    <string name="share_song_via">სიმღერის გაზიარება...</string>
+    <string name="no_app_to_share">გასაზიარებლად შესაფერისი აპლიკაცია ვერ მოიძებნა.</string>
+    <string name="error_sharing_song">სიმღერის გაზიარებისას მოხდა შეცდომა.</string>
+
+    <string name="request_write_settings_permission">ზარის მელოდიის დასაყენებლად სისტემის პარამეტრების შეცვლის ნებართვა მიეცით.</string>
+    <string name="write_settings_permission_denied">ზარის მელოდიის დაყენების ნებართვა უარყოფილია.</string>
+    <string name="ringtone_file_not_found">სიმღერის ფაილი ვერ მოიძებნა.</string>
+    <string name="set_as_ringtone_success">\'%1$s\' წარმატებით დაყენდა ზარის მელოდიად.</string>
+    <string name="set_as_ringtone_failed">ზარის მელოდიის დაყენებისას მოხდა შეცდომა.</string>
+
+    <string name="delete_song_confirmation_title">სიმღერის წაშლა</string>
+    <string name="delete_song_confirmation_message">დარწმუნებული ხართ, რომ გსურთ \'%1$s\' მოწყობილობიდან წაშალოთ?</string>
+    <string name="delete_song_success">\'%1$s\' წარმატებით წაიშალა.</string>
+    <string name="delete_song_failed">\'%1$s\' წაშლისას მოხდა შეცდომა.</string>
+    <string name="action_delete">წაშლა</string>
+    <string name="action_cancel">გაუქმება</string>
+
+    <string name="album_info_songs">%d სიმღერა</string>
+
+    <string name="action_close_selection_mode">არჩევის რეჟიმის დახურვა</string>
+    <string name="action_select_all">ყველას არჩევა</string>
+    <string name="action_add_to_favorites_multiple">რჩეულებში დამატება</string>
+    <string name="action_share_multiple">გაზიარება</string>
+    <string name="action_delete_multiple">წაშლა</string>
+    <string name="selection_mode_title_selected">%d არჩეულია</string>
+
+    <string name="share_songs_via">სიმღერების გაზიარება...</string>
+    <string name="delete_multiple_confirmation_title">სიმღერების წაშლა</string>
+    <string name="delete_multiple_confirmation_message">დარწმუნებული ხართ, რომ გსურთ %d სიმღერის წაშლა?</string>
+
+    <string name="action_select_items">აირჩიეთ ელემენტები</string>
+
+    <string name="action_back">უკან</string>
+    <string name="cd_album_art_full">ალბომის სრული სურათი</string>
+    <string name="action_playback_speed">დაკვრის სიჩქარე</string>
+    <string name="action_sleep_timer">ძილის ტაიმერი</string>
+    <string name="service_not_connected">სერვისთან კავშირი არ არის.</string>
+
+    <string name="action_repeat_one">გამეორება (მიმდინარე სიმღერა)</string>
+    <string name="action_repeat_all">გამეორება (მთელი სია)</string>
+    <string name="action_repeat_off">გამეორება (გამორთული)</string>
+    <string name="action_shuffle_on">შერევა (ჩართული)</string>
+    <string name="action_shuffle_off">შერევა (გამორთული)</string>
+    <string name="deletion_confirmed_updating">წაშლა დადასტურებულია, სია ახლდება...</string>
+    <string name="deletion_cancelled_or_error">სიმღერა არ წაიშალა (მომხმარებელმა გააუქმა/შეცდომა).</string>
+    <string name="error_loading_queue_items">რიგში არსებული სიმღერების ჩატვირთვა ვერ მოხერხდა.</string>
+    <string name="error_creating_media_items">მუსიკალური ელემენტების შექმნისას მოხდა შეცდომა.</string>
+    <string name="error_restoring_queue_playback">დაკვრის რიგის აღდგენისას მოხდა შეცდომა.</string>
+    <string name="error_setting_playback_speed">დაკვრის სიჩქარის შეცვლა ვერ მოხერხდა.</string>
+    <string name="not_connected_error">სერვისთან კავშირი არ არის. გთხოვთ, სცადოთ ხელახლა.</string>
+    <string name="error_setting_sleep_timer">ძილის ტაიმერის დაყენება ვერ მოხერხდა.</string>
+    <string name="sleep_timer_set_for_minutes">ძილის ტაიმერი დაყენებულია %1$d წუთზე.</string>
+
+    <string name="connection_error_message">დაკვრის სერვისთან დაკავშირება ვერ მოხერხდა.</string>
+
+    <string name="notification_channel_name">მუსიკის დაკვრა</string>
+    <string name="notification_channel_description">არხი მუსიკის დაკვრის კონტროლისა და ინფორმაციისთვის</string>
+
+    <string name="music_widget_description">აკონტროლეთ მუსიკა თქვენი საწყისი ეკრანიდან</string>
+    <string name="widget_default_title">სიმღერის სათაური</string>
+    <string name="widget_default_artist">შემსრულებლის სახელი</string>
+
+    <string name="search_language_hint">ენის ძებნა...</string>
+    <string name="select_language_title">აირჩიეთ ენა</string>
+    <string name="cd_language_flag">ენის დროშა</string>
+    <string name="cd_language_selected">არჩეული ენა</string>
+    <string name="system_language">სისტემის ენა</string>
+    <string name="selected_language_prefix">არჩეულია: %1$s</string>
+    <string name="share_app_subject">აპლიკაციის %1$s გაზიარება</string>
+    <string name="feedback_subject">%1$s - უკუკავშირი</string>
+    <string name="sleep_timer_set_for_minutes_toast">შეჩერდება %1$d წუთში</string>
+    <string name="sleep_timer_reset_toast">ტაიმერი განულებულია</string>
+
+</resources>
